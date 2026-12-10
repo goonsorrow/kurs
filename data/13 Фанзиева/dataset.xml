@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName>Фанзиева</lastName>
+		<firstName>Камилла</firstName>
+		<middleName>Залимовна</middleName>
+		<fullName>Фанзиева Камилла Залимовна</fullName>
+		<shortName>Фанзиева К.З.</shortName>
+		<gender>женский</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Зерновой Дом</name>
+		<shortName>ООО «Зерновой Дом»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Зерновой Дом»</fullName>
+		<prefix>ЗД</prefix>
+		<activityProduction>Производство муки и хлебобулочных смесей</activityProduction>
+		<activityRetail>Розничная торговля мукой, крупами и хлебными смесями</activityRetail>
+		<inn>7703210117</inn>
+		<kpp>770301001</kpp>
+		<ogrn>1132177461052</ogrn>
+		<okpo>10321000</okpo>
+		<okato>45204358859</okato>
+		<okonh>10321</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087321100963</pfr>
+		<fss>773211000032097</fss>
+		<taxOfficeCode>7709</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 9 по г. Москве</taxOfficeName>
+		<legalAddress>115409, Москва г, ул. Каширское шоссе, дом № 61</legalAddress>
+		<actualAddress>115409, Москва г, ул. Каширское шоссе, дом № 61</actualAddress>
+		<phone>8-495-389-27-51</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281031000321000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName>Фанзиева Камилла Залимовна</fullName>
+		<inn>773210098062</inn>
+		<address>115409, Москва г, ул. Каширское шоссе, дом № 61</address>
+		<phone>8-495-389-27-51</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5300000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Женский" department="Дирекция" costAccount="26" sign="head">
+			<fullName>Фанзиева Камилла Залимовна</fullName>
+			<lastName>Фанзиева</lastName>
+			<firstName>Камилла</firstName>
+			<middleName>Залимовна</middleName>
+			<gender>женский</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2004-10-22</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7757</identitySeries>
+			<identityNumber>841999</identityNumber>
+			<identityIssued>2024-10-19</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-011</identityDepartment>
+			<identityRegistered>2024-10-28</identityRegistered>
+			<snils>931-799-409 61</snils>
+			<salary>360000</salary>
+			<ndfl>46800</ndfl>
+			<net>313200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Белякова Тамара Павловна</fullName>
+			<lastName>Белякова</lastName>
+			<firstName>Тамара</firstName>
+			<middleName>Павловна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1987-11-25</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7870</identitySeries>
+			<identityNumber>845570</identityNumber>
+			<identityIssued>2007-11-26</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-012</identityDepartment>
+			<identityRegistered>2007-11-28</identityRegistered>
+			<snils>948-822-440 68</snils>
+			<salary>115000</salary>
+			<ndfl>14950</ndfl>
+			<net>100050</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Воронин Станислав Сергеевич</fullName>
+			<lastName>Воронин</lastName>
+			<firstName>Станислав</firstName>
+			<middleName>Сергеевич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1994-12-01</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1683</identitySeries>
+			<identityNumber>849141</identityNumber>
+			<identityIssued>2014-12-06</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-013</identityDepartment>
+			<identityRegistered>2014-12-16</identityRegistered>
+			<snils>965-845-471 75</snils>
+			<salary>63000</salary>
+			<ndfl>8190</ndfl>
+			<net>54810</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Гришина Полина Игоревна</fullName>
+			<lastName>Гришина</lastName>
+			<firstName>Полина</firstName>
+			<middleName>Игоревна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1998-01-04</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3696</identitySeries>
+			<identityNumber>852712</identityNumber>
+			<identityIssued>2018-01-13</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-014</identityDepartment>
+			<identityRegistered>2018-01-23</identityRegistered>
+			<snils>982-868-502 82</snils>
+			<salary>66000</salary>
+			<ndfl>8580</ndfl>
+			<net>57420</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Долгов Артём Денисович</fullName>
+			<lastName>Долгов</lastName>
+			<firstName>Артём</firstName>
+			<middleName>Денисович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1991-02-07</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5209</identitySeries>
+			<identityNumber>856283</identityNumber>
+			<identityIssued>2011-02-20</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-015</identityDepartment>
+			<identityRegistered>2011-02-28</identityRegistered>
+			<snils>999-891-533 89</snils>
+			<salary>69000</salary>
+			<ndfl>8970</ndfl>
+			<net>60030</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Ермакова Вероника Олеговна</fullName>
+			<lastName>Ермакова</lastName>
+			<firstName>Вероника</firstName>
+			<middleName>Олеговна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1991-03-10</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7622</identitySeries>
+			<identityNumber>859854</identityNumber>
+			<identityIssued>2011-03-27</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-016</identityDepartment>
+			<identityRegistered>2011-03-28</identityRegistered>
+			<snils>116-914-564 96</snils>
+			<salary>95000</salary>
+			<ndfl>12350</ndfl>
+			<net>82650</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Зайцева Мирослава Андреевна</fullName>
+			<lastName>Зайцева</lastName>
+			<firstName>Мирослава</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Мельник</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1988-04-13</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7135</identitySeries>
+			<identityNumber>863425</identityNumber>
+			<identityIssued>2008-04-07</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-017</identityDepartment>
+			<identityRegistered>2008-04-17</identityRegistered>
+			<snils>133-937-595 13</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Исаев Роман Викторович</fullName>
+			<lastName>Исаев</lastName>
+			<firstName>Роман</firstName>
+			<middleName>Викторович</middleName>
+			<gender>мужской</gender>
+			<position>Мельник</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>2000-05-16</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2348</identitySeries>
+			<identityNumber>866996</identityNumber>
+			<identityIssued>2020-05-14</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-018</identityDepartment>
+			<identityRegistered>2020-05-24</identityRegistered>
+			<snils>150-960-626 20</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Калинина Есения Романовна</fullName>
+			<lastName>Калинина</lastName>
+			<firstName>Есения</firstName>
+			<middleName>Романовна</middleName>
+			<gender>женский</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1985-06-19</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6361</identitySeries>
+			<identityNumber>870567</identityNumber>
+			<identityIssued>2005-06-21</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-019</identityDepartment>
+			<identityRegistered>2005-06-28</identityRegistered>
+			<snils>167-983-657 27</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Лазарев Мирон Евгеньевич</fullName>
+			<lastName>Лазарев</lastName>
+			<firstName>Мирон</firstName>
+			<middleName>Евгеньевич</middleName>
+			<gender>мужской</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1984-07-22</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3574</identitySeries>
+			<identityNumber>874138</identityNumber>
+			<identityIssued>2004-07-01</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-020</identityDepartment>
+			<identityRegistered>2004-07-11</identityRegistered>
+			<snils>184-106-688 34</snils>
+			<salary>53000</salary>
+			<ndfl>6890</ndfl>
+			<net>46110</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Молчанова Ульяна Марковна</fullName>
+			<lastName>Молчанова</lastName>
+			<firstName>Ульяна</firstName>
+			<middleName>Марковна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1996-08-25</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7787</identitySeries>
+			<identityNumber>877709</identityNumber>
+			<identityIssued>2016-08-08</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-021</identityDepartment>
+			<identityRegistered>2016-08-18</identityRegistered>
+			<snils>201-129-719 41</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Носков Тимофей Ильич</fullName>
+			<lastName>Носков</lastName>
+			<firstName>Тимофей</firstName>
+			<middleName>Ильич</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1999-09-01</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6900</identitySeries>
+			<identityNumber>881280</identityNumber>
+			<identityIssued>2019-09-15</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-022</identityDepartment>
+			<identityRegistered>2019-09-25</identityRegistered>
+			<snils>218-152-750 48</snils>
+			<salary>42000</salary>
+			<ndfl>5460</ndfl>
+			<net>36540</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Орехова Злата Борисовна</fullName>
+			<lastName>Орехова</lastName>
+			<firstName>Злата</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1993-10-04</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6213</identitySeries>
+			<identityNumber>884851</identityNumber>
+			<identityIssued>2013-10-22</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-023</identityDepartment>
+			<identityRegistered>2013-10-28</identityRegistered>
+			<snils>235-175-781 55</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Панов Фёдор Тихонович</fullName>
+			<lastName>Панов</lastName>
+			<firstName>Фёдор</firstName>
+			<middleName>Тихонович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1993-11-07</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6726</identitySeries>
+			<identityNumber>888422</identityNumber>
+			<identityIssued>2013-11-02</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-024</identityDepartment>
+			<identityRegistered>2013-11-12</identityRegistered>
+			<snils>252-198-812 62</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Рыжова Василиса Артёмовна</fullName>
+			<lastName>Рыжова</lastName>
+			<firstName>Василиса</firstName>
+			<middleName>Артёмовна</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1989-12-10</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3339</identitySeries>
+			<identityNumber>891993</identityNumber>
+			<identityIssued>2009-12-09</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-025</identityDepartment>
+			<identityRegistered>2009-12-19</identityRegistered>
+			<snils>269-221-843 69</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1195000</accrued>
+		<ndfl>155350</ndfl>
+		<net>1039650</net>
+		<pfrInsurance20>239000</pfrInsurance20>
+		<pfrAccumulative6>71700</pfrAccumulative6>
+		<fss29>34655</fss29>
+		<ffoms21>25095</ffoms21>
+		<tfoms3>35850</tfoms3>
+		<accident06>7170</accident06>
+		<department name="Дирекция">
+			<accrued>673000</accrued>
+			<ndfl>87490</ndfl>
+			<net>585510</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>295000</accrued>
+			<ndfl>38350</ndfl>
+			<net>256650</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>227000</accrued>
+			<ndfl>29510</ndfl>
+			<net>197490</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="кг">
+			<name>Зерно пшеничное</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="кг">
+			<name>Зерно ржаное</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="кг">
+			<name>Улучшитель муки</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="шт">
+			<name>Мешок бумажный</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="шт">
+			<name>Этикетка крафт</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="шт">
+			<name>Сито мельничное</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="м">
+			<name>Плёнка упаковочная</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Мука пшеничная 2 кг</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Мука ржаная 1 кг</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Крупа гречневая 0,8 кг</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Смесь «Хлеб дома»</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Овсяные хлопья 0,5 кг</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Манная крупа</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Пшено шлифованное</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Смесь «Семейный хлеб»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Мука премиум «Дом»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Набор круп «Зерно»</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Отруби пшеничные</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Смесь блинная</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Мельница Волга»</name>
+			<fullName>ООО «Мельница Волга»</fullName>
+			<inn>7703211488</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321000</okpo>
+			<address>105457, г. Казань, ул. Ленина, д. 4</address>
+			<account>4070281021000321037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Зерно Поволжья»</name>
+			<fullName>ООО «Зерно Поволжья»</fullName>
+			<inn>7703212851</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321097</okpo>
+			<address>105548, г. Самара, ул. Советская, д. 9</address>
+			<account>4070281011000321074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Улучшитель Муки»</name>
+			<fullName>ООО «Улучшитель Муки»</fullName>
+			<inn>7703214224</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321194</okpo>
+			<address>105639, г. Ярославль, ул. Мира, д. 14</address>
+			<account>4070281001000321111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Мешок Крафт»</name>
+			<fullName>ООО «Мешок Крафт»</fullName>
+			<inn>7703215595</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321291</okpo>
+			<address>105730, г. Нижний Новгород, пр-кт Победы, д. 19</address>
+			<account>4070281091000321148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Северное Зерно»</name>
+			<fullName>ООО «Северное Зерно»</fullName>
+			<inn>7703216969</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321388</okpo>
+			<address>105821, г. Тула, ул. Садовая, д. 24</address>
+			<account>4070281081000321185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Пшеница Юг»</name>
+			<fullName>ООО «Пшеница Юг»</fullName>
+			<inn>7703218331</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321485</okpo>
+			<address>105912, г. Воронеж, ул. Гагарина, д. 29</address>
+			<account>4070281071000321222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Этикетка Зерно»</name>
+			<fullName>ООО «Этикетка Зерно»</fullName>
+			<inn>7703219705</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321582</okpo>
+			<address>106003, г. Тверь, ул. Ленина, д. 34</address>
+			<account>4070281061000321259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Мучной Склад»</name>
+			<fullName>ООО «Мучной Склад»</fullName>
+			<inn>7703221077</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321679</okpo>
+			<address>106094, г. Рязань, ул. Советская, д. 39</address>
+			<account>4070281051000321296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Крупа Маркет»</name>
+			<fullName>ООО «Крупа Маркет»</fullName>
+			<inn>7703222440</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321776</okpo>
+			<address>106185, г. Иваново, ул. Мира, д. 44</address>
+			<account>4070281041000321333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашний Хлеб»</name>
+			<fullName>ООО «Домашний Хлеб»</fullName>
+			<inn>7703223814</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321873</okpo>
+			<address>106276, г. Москва, пр-кт Победы, д. 49</address>
+			<account>4070281031000321370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Овсянка»</name>
+			<fullName>ООО «Овсянка»</fullName>
+			<inn>7703225184</inn>
+			<kpp>770301001</kpp>
+			<okpo>10321970</okpo>
+			<address>106367, г. Казань, ул. Садовая, д. 54</address>
+			<account>4070281021000321407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Манка Юг»</name>
+			<fullName>ООО «Манка Юг»</fullName>
+			<inn>7703226558</inn>
+			<kpp>770301001</kpp>
+			<okpo>10322067</okpo>
+			<address>106458, г. Самара, ул. Гагарина, д. 59</address>
+			<account>4070281011000321444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Зерновая База»</name>
+			<fullName>ООО «Зерновая База»</fullName>
+			<inn>7703227921</inn>
+			<kpp>770301001</kpp>
+			<okpo>10322164</okpo>
+			<address>106549, г. Ярославль, ул. Ленина, д. 64</address>
+			<account>4070281001000321481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Пекарня Центр»</name>
+			<fullName>ООО «Пекарня Центр»</fullName>
+			<inn>7703229291</inn>
+			<kpp>770301001</kpp>
+			<okpo>10322261</okpo>
+			<address>106640, г. Нижний Новгород, ул. Советская, д. 69</address>
+			<account>4070281091000321518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «СибМука»</name>
+			<fullName>ООО «СибМука»</fullName>
+			<inn>7703230667</inn>
+			<kpp>770301001</kpp>
+			<okpo>10322358</okpo>
+			<address>106731, г. Тула, ул. Мира, д. 74</address>
+			<account>4070281081000321555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Хлебница»</name>
+			<fullName>ООО «Хлебница»</fullName>
+			<inn>7703232030</inn>
+			<kpp>770301001</kpp>
+			<okpo>10322455</okpo>
+			<address>106822, г. Воронеж, пр-кт Победы, д. 79</address>
+			<account>4070281071000321592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Мукомол»</name>
+			<fullName>ООО «Мукомол»</fullName>
+			<inn>7703233403</inn>
+			<kpp>770301001</kpp>
+			<okpo>10322552</okpo>
+			<address>106913, г. Тверь, ул. Садовая, д. 4</address>
+			<account>4070281061000321629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Крупа База»</name>
+			<fullName>ООО «Крупа База»</fullName>
+			<inn>7703234774</inn>
+			<kpp>770301001</kpp>
+			<okpo>10322649</okpo>
+			<address>107004, г. Рязань, ул. Гагарина, д. 9</address>
+			<account>4070281051000321666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 9 по г. Москве</name>
+			<fullName>ИФНС России № 9 по г. Москве</fullName>
+			<inn>7709100321</inn>
+			<kpp>770901001</kpp>
+			<okpo>10322746</okpo>
+			<address>109147, г. Москва, ул. Марксистская, д. 34</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-235" account="41.01" net="121367.00" vat="24273.40" gross="145640.40">
+			<line ref="g1" qty="73" price="341" amount="24893" vat="4978.60">Мука пшеничная 2 кг</line>
+			<line ref="g2" qty="37" price="621" amount="22977" vat="4595.40">Мука ржаная 1 кг</line>
+			<line ref="g3" qty="88" price="181" amount="15928" vat="3185.60">Крупа гречневая 0,8 кг</line>
+			<line ref="g4" qty="44" price="501" amount="22044" vat="4408.80">Смесь «Хлеб дома»</line>
+			<line ref="g5" qty="25" price="1421" amount="35525" vat="7105.00">Овсяные хлопья 0,5 кг</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-239" account="41.01" net="127345.00" vat="25469.00" gross="152814.00">
+			<line ref="g1" qty="67" price="361" amount="24187" vat="4837.40">Мука пшеничная 2 кг</line>
+			<line ref="g2" qty="38" price="641" amount="24358" vat="4871.60">Мука ржаная 1 кг</line>
+			<line ref="g3" qty="89" price="201" amount="17889" vat="3577.80">Крупа гречневая 0,8 кг</line>
+			<line ref="g4" qty="45" price="521" amount="23445" vat="4689.00">Смесь «Хлеб дома»</line>
+			<line ref="g5" qty="26" price="1441" amount="37466" vat="7493.20">Овсяные хлопья 0,5 кг</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-242" account="41.01" net="135910.00" vat="27182.00" gross="163092.00">
+			<line ref="g1" qty="68" price="381" amount="25908" vat="5181.60">Мука пшеничная 2 кг</line>
+			<line ref="g2" qty="39" price="661" amount="25779" vat="5155.80">Мука ржаная 1 кг</line>
+			<line ref="g3" qty="90" price="221" amount="19890" vat="3978.00">Крупа гречневая 0,8 кг</line>
+			<line ref="g4" qty="46" price="541" amount="24886" vat="4977.20">Смесь «Хлеб дома»</line>
+			<line ref="g5" qty="27" price="1461" amount="39447" vat="7889.40">Овсяные хлопья 0,5 кг</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-18" account="10.01" net="112657.00" vat="22531.40" gross="135188.40">
+			<line ref="m1" qty="183" price="371" amount="67893" vat="13578.60">Зерно пшеничное</line>
+			<line ref="m2" qty="217" price="131" amount="28427" vat="5685.40">Зерно ржаное</line>
+			<line ref="m3" qty="38" price="241" amount="9158" vat="1831.60">Улучшитель муки</line>
+			<line ref="m4" qty="69" price="71" amount="4899" vat="979.80">Мешок бумажный</line>
+			<line ref="m5" qty="120" price="19" amount="2280" vat="456.00">Этикетка крафт</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="73">Зерно пшеничное</line>
+				<line ref="m2" qty="86">Зерно ржаное</line>
+				<line ref="m3" qty="15">Улучшитель муки</line>
+				<line ref="m4" qty="27">Мешок бумажный</line>
+				<line ref="m5" qty="48">Этикетка крафт</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-20" account="10.01" net="123393.00" vat="24678.60" gross="148071.60">
+			<line ref="m1" qty="177" price="391" amount="69207" vat="13841.40">Зерно пшеничное</line>
+			<line ref="m2" qty="218" price="151" amount="32918" vat="6583.60">Зерно ржаное</line>
+			<line ref="m3" qty="39" price="261" amount="10179" vat="2035.80">Улучшитель муки</line>
+			<line ref="m4" qty="70" price="91" amount="6370" vat="1274.00">Мешок бумажный</line>
+			<line ref="m5" qty="121" price="39" amount="4719" vat="943.80">Этикетка крафт</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="79">Зерно пшеничное</line>
+				<line ref="m2" qty="98">Зерно ржаное</line>
+				<line ref="m3" qty="17">Улучшитель муки</line>
+				<line ref="m4" qty="31">Мешок бумажный</line>
+				<line ref="m5" qty="54">Этикетка крафт</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-23" account="10.01" net="136926.00" vat="27385.20" gross="164311.20">
+			<line ref="m1" qty="178" price="411" amount="73158" vat="14631.60">Зерно пшеничное</line>
+			<line ref="m2" qty="219" price="171" amount="37449" vat="7489.80">Зерно ржаное</line>
+			<line ref="m3" qty="40" price="281" amount="11240" vat="2248.00">Улучшитель муки</line>
+			<line ref="m4" qty="71" price="111" amount="7881" vat="1576.20">Мешок бумажный</line>
+			<line ref="m5" qty="122" price="59" amount="7198" vat="1439.60">Этикетка крафт</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="89">Зерно пшеничное</line>
+				<line ref="m2" qty="109">Зерно ржаное</line>
+				<line ref="m3" qty="20">Улучшитель муки</line>
+				<line ref="m4" qty="35">Мешок бумажный</line>
+				<line ref="m5" qty="61">Этикетка крафт</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="273075.75" vatIncluded="45512.64">
+			<line ref="g1" qty="73" purchasePrice="341" retailPrice="767.25" amount="56009.25" vat="9334.88">Мука пшеничная 2 кг</line>
+			<line ref="g2" qty="37" purchasePrice="621" retailPrice="1397.25" amount="51698.25" vat="8616.38">Мука ржаная 1 кг</line>
+			<line ref="g3" qty="88" purchasePrice="181" retailPrice="407.25" amount="35838.00" vat="5973.00">Крупа гречневая 0,8 кг</line>
+			<line ref="g4" qty="44" purchasePrice="501" retailPrice="1127.25" amount="49599.00" vat="8266.50">Смесь «Хлеб дома»</line>
+			<line ref="g5" qty="25" purchasePrice="1421" retailPrice="3197.25" amount="79931.25" vat="13321.88">Овсяные хлопья 0,5 кг</line>
+		</sale>
+		<sale day="3" hour="18" amount="286526.25" vatIncluded="47754.38">
+			<line ref="g1" qty="67" purchasePrice="361" retailPrice="812.25" amount="54420.75" vat="9070.12">Мука пшеничная 2 кг</line>
+			<line ref="g2" qty="38" purchasePrice="641" retailPrice="1442.25" amount="54805.50" vat="9134.25">Мука ржаная 1 кг</line>
+			<line ref="g3" qty="89" purchasePrice="201" retailPrice="452.25" amount="40250.25" vat="6708.38">Крупа гречневая 0,8 кг</line>
+			<line ref="g4" qty="45" purchasePrice="521" retailPrice="1172.25" amount="52751.25" vat="8791.88">Смесь «Хлеб дома»</line>
+			<line ref="g5" qty="26" purchasePrice="1441" retailPrice="3242.25" amount="84298.50" vat="14049.75">Овсяные хлопья 0,5 кг</line>
+		</sale>
+		<sale day="4" hour="18" amount="305797.50" vatIncluded="50966.24">
+			<line ref="g1" qty="68" purchasePrice="381" retailPrice="857.25" amount="58293.00" vat="9715.50">Мука пшеничная 2 кг</line>
+			<line ref="g2" qty="39" purchasePrice="661" retailPrice="1487.25" amount="58002.75" vat="9667.12">Мука ржаная 1 кг</line>
+			<line ref="g3" qty="90" purchasePrice="221" retailPrice="497.25" amount="44752.50" vat="7458.75">Крупа гречневая 0,8 кг</line>
+			<line ref="g4" qty="46" purchasePrice="541" retailPrice="1217.25" amount="55993.50" vat="9332.25">Смесь «Хлеб дома»</line>
+			<line ref="g5" qty="27" purchasePrice="1461" retailPrice="3287.25" amount="88755.75" vat="14792.62">Овсяные хлопья 0,5 кг</line>
+		</sale>
+		<deposit day="4" hour="19" amount="865399.50" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="45000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="30000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="65000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="25000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="7000" spent="2203.20" returned="4796.80">
+			<line ref="o1" qty="36" price="51" amount="1836" vat="367.20">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="12000" spent="9349.20" returned="2650.80">
+			<line ref="o2" qty="21" price="371" amount="7791" vat="1558.20">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="12000" spent="8304.00" returned="3696.00">
+			<line ref="o3" qty="16" price="401" amount="6416" vat="1283.20">Бумага А4</line>
+			<line ref="o1" qty="9" price="56" amount="504" vat="100.80">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="45">Клей-карандаш</line>
+			<line ref="o2" qty="21">Степлер</line>
+			<line ref="o3" qty="16">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="18" plannedPrice="1680" amount="30240">Смесь «Семейный хлеб»</line>
+				<line ref="p2" qty="9" plannedPrice="1590" amount="14310">Мука премиум «Дом»</line>
+				<line ref="p3" qty="7" plannedPrice="1940" amount="13580">Набор круп «Зерно»</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Зерно пшеничное</line>
+				<line ref="m2" qty="25">Зерно ржаное</line>
+				<line ref="m3" qty="30">Улучшитель муки</line>
+				<line ref="m4" qty="35">Мешок бумажный</line>
+				<line ref="m5" qty="40">Этикетка крафт</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="138">Зерно пшеничное</line>
+				<line ref="m2" qty="168">Зерно ржаное</line>
+				<line ref="m3" qty="17">Улучшитель муки</line>
+				<line ref="m4" qty="41">Мешок бумажный</line>
+				<line ref="m5" qty="80">Этикетка крафт</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="139">Зерно пшеничное</line>
+				<line ref="m2" qty="168">Зерно ржаное</line>
+				<line ref="m3" qty="18">Улучшитель муки</line>
+				<line ref="m4" qty="41">Мешок бумажный</line>
+				<line ref="m5" qty="80">Этикетка крафт</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="18" price="1680" amount="30240" vat="6048">Смесь «Семейный хлеб»</line>
+		<line ref="p2" qty="9" price="1590" amount="14310" vat="2862">Мука премиум «Дом»</line>
+		<line ref="p3" qty="7" price="1940" amount="13580" vat="2716">Набор круп «Зерно»</line>
+		<total net="58130.00" vat="11626.00" gross="69756.00"/>
+		<payment day="10" hour="18" purpose="Оплата за муку и смеси"/>
+	</wholesale>
+	<vatPayment amount="1030" account="68.02" kbk="10310301000011000110" output="155859.26" input="154829.00"/>
+	<cheque series="ЧЕ 4004186" amount="25000" day="20" recipientTab="0000000012" recipient="Носков Тимофей Ильич" basis="Выдача на хозяйственные расходы"/>
+</dataset>

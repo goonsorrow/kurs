@@ -1,0 +1,923 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName>Жигалов</lastName>
+		<firstName>Андрей</firstName>
+		<middleName>Дмитриевич</middleName>
+		<fullName>Жигалов Андрей Дмитриевич</fullName>
+		<shortName>Жигалов А.Д.</shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Огородный Край</name>
+		<shortName>ООО «Огородный Край»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Огородный Край»</fullName>
+		<prefix>ОК</prefix>
+		<activityProduction>Производство овощных консервов и соусов</activityProduction>
+		<activityRetail>Розничная торговля соусами, аджикой и овощными закусками</activityRetail>
+		<inn>7701510010</inn>
+		<kpp>770101001</kpp>
+		<ogrn>1115177461024</ogrn>
+		<okpo>10151000</okpo>
+		<okato>45202050429</okato>
+		<okonh>10151</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087151100453</pfr>
+		<fss>771511000015098</fss>
+		<taxOfficeCode>7701</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 9 по г. Москве</taxOfficeName>
+		<legalAddress>111399, Москва г, ул. Молостовых, дом № 5</legalAddress>
+		<actualAddress>111399, Москва г, ул. Молостовых, дом № 5</actualAddress>
+		<phone>8-495-409-61-18</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281031000151000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName>Жигалов Андрей Дмитриевич</fullName>
+		<inn>770015100403</inn>
+		<address>111399, Москва г, ул. Молостовых, дом № 5</address>
+		<phone>8-495-409-61-18</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5100000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName>Жигалов Андрей Дмитриевич</fullName>
+			<lastName>Жигалов</lastName>
+			<firstName>Андрей</firstName>
+			<middleName>Дмитриевич</middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2003-08-06</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7767</identitySeries>
+			<identityNumber>395769</identityNumber>
+			<identityIssued>2023-08-22</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-081</identityDepartment>
+			<identityRegistered>2023-08-28</identityRegistered>
+			<snils>861-269-879 71</snils>
+			<salary>420000</salary>
+			<ndfl>54600</ndfl>
+			<net>365400</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Крылова Наталья Ивановна</fullName>
+			<lastName>Крылова</lastName>
+			<firstName>Наталья</firstName>
+			<middleName>Ивановна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1986-09-09</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7880</identitySeries>
+			<identityNumber>399340</identityNumber>
+			<identityIssued>2006-09-02</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-082</identityDepartment>
+			<identityRegistered>2006-09-12</identityRegistered>
+			<snils>878-292-910 78</snils>
+			<salary>115000</salary>
+			<ndfl>14950</ndfl>
+			<net>100050</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Демидов Олег Сергеевич</fullName>
+			<lastName>Демидов</lastName>
+			<firstName>Олег</firstName>
+			<middleName>Сергеевич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1993-10-12</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1693</identitySeries>
+			<identityNumber>402911</identityNumber>
+			<identityIssued>2013-10-09</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-083</identityDepartment>
+			<identityRegistered>2013-10-19</identityRegistered>
+			<snils>895-315-941 85</snils>
+			<salary>69000</salary>
+			<ndfl>8970</ndfl>
+			<net>60030</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Шишкина Вероника Петровна</fullName>
+			<lastName>Шишкина</lastName>
+			<firstName>Вероника</firstName>
+			<middleName>Петровна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1997-11-15</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3606</identitySeries>
+			<identityNumber>406482</identityNumber>
+			<identityIssued>2017-11-16</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-084</identityDepartment>
+			<identityRegistered>2017-11-26</identityRegistered>
+			<snils>912-338-972 92</snils>
+			<salary>60000</salary>
+			<ndfl>7800</ndfl>
+			<net>52200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Мартынов Илья Вадимович</fullName>
+			<lastName>Мартынов</lastName>
+			<firstName>Илья</firstName>
+			<middleName>Вадимович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1990-12-18</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5219</identitySeries>
+			<identityNumber>410053</identityNumber>
+			<identityIssued>2010-12-23</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-085</identityDepartment>
+			<identityRegistered>2010-12-28</identityRegistered>
+			<snils>929-361-103 99</snils>
+			<salary>63000</salary>
+			<ndfl>8190</ndfl>
+			<net>54810</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Гордеева Маргарита Львовна</fullName>
+			<lastName>Гордеева</lastName>
+			<firstName>Маргарита</firstName>
+			<middleName>Львовна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1990-01-21</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7632</identitySeries>
+			<identityNumber>413624</identityNumber>
+			<identityIssued>2010-01-03</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-086</identityDepartment>
+			<identityRegistered>2010-01-13</identityRegistered>
+			<snils>946-384-134 16</snils>
+			<salary>105000</salary>
+			<ndfl>13650</ndfl>
+			<net>91350</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Алексеева София Тимуровна</fullName>
+			<lastName>Алексеева</lastName>
+			<firstName>София</firstName>
+			<middleName>Тимуровна</middleName>
+			<gender>женский</gender>
+			<position>Оператор линии</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1987-02-24</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7145</identitySeries>
+			<identityNumber>417195</identityNumber>
+			<identityIssued>2007-02-10</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-087</identityDepartment>
+			<identityRegistered>2007-02-20</identityRegistered>
+			<snils>963-407-165 23</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Борисов Ярослав Денисович</fullName>
+			<lastName>Борисов</lastName>
+			<firstName>Ярослав</firstName>
+			<middleName>Денисович</middleName>
+			<gender>мужской</gender>
+			<position>Оператор линии</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>1999-03-27</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2358</identitySeries>
+			<identityNumber>420766</identityNumber>
+			<identityIssued>2019-03-17</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-088</identityDepartment>
+			<identityRegistered>2019-03-27</identityRegistered>
+			<snils>980-430-196 30</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Ефимова Арина Олеговна</fullName>
+			<lastName>Ефимова</lastName>
+			<firstName>Арина</firstName>
+			<middleName>Олеговна</middleName>
+			<gender>женский</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1984-04-03</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6371</identitySeries>
+			<identityNumber>424337</identityNumber>
+			<identityIssued>2004-04-24</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-089</identityDepartment>
+			<identityRegistered>2004-04-28</identityRegistered>
+			<snils>997-453-227 37</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Тарасов Мирон Игоревич</fullName>
+			<lastName>Тарасов</lastName>
+			<firstName>Мирон</firstName>
+			<middleName>Игоревич</middleName>
+			<gender>мужской</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1983-05-06</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3584</identitySeries>
+			<identityNumber>427908</identityNumber>
+			<identityIssued>2003-05-04</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-010</identityDepartment>
+			<identityRegistered>2003-05-14</identityRegistered>
+			<snils>114-476-258 44</snils>
+			<salary>53000</salary>
+			<ndfl>6890</ndfl>
+			<net>46110</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Панфилова Ева Романовна</fullName>
+			<lastName>Панфилова</lastName>
+			<firstName>Ева</firstName>
+			<middleName>Романовна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1995-06-09</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7797</identitySeries>
+			<identityNumber>431479</identityNumber>
+			<identityIssued>2015-06-11</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-011</identityDepartment>
+			<identityRegistered>2015-06-21</identityRegistered>
+			<snils>131-499-289 51</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Суханов Лев Артёмович</fullName>
+			<lastName>Суханов</lastName>
+			<firstName>Лев</firstName>
+			<middleName>Артёмович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1998-07-12</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6910</identitySeries>
+			<identityNumber>435050</identityNumber>
+			<identityIssued>2018-07-18</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-012</identityDepartment>
+			<identityRegistered>2018-07-28</identityRegistered>
+			<snils>148-522-320 58</snils>
+			<salary>42000</salary>
+			<ndfl>5460</ndfl>
+			<net>36540</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Рябова Алиса Борисовна</fullName>
+			<lastName>Рябова</lastName>
+			<firstName>Алиса</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1992-08-15</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6223</identitySeries>
+			<identityNumber>438621</identityNumber>
+			<identityIssued>2012-08-25</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-013</identityDepartment>
+			<identityRegistered>2012-08-28</identityRegistered>
+			<snils>165-545-351 65</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Калинин Матвей Евгеньевич</fullName>
+			<lastName>Калинин</lastName>
+			<firstName>Матвей</firstName>
+			<middleName>Евгеньевич</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1992-09-18</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6736</identitySeries>
+			<identityNumber>442192</identityNumber>
+			<identityIssued>2012-09-05</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-014</identityDepartment>
+			<identityRegistered>2012-09-15</identityRegistered>
+			<snils>182-568-382 72</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Новикова Ульяна Максимовна</fullName>
+			<lastName>Новикова</lastName>
+			<firstName>Ульяна</firstName>
+			<middleName>Максимовна</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1988-10-21</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3349</identitySeries>
+			<identityNumber>445763</identityNumber>
+			<identityIssued>2008-10-12</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-015</identityDepartment>
+			<identityRegistered>2008-10-22</identityRegistered>
+			<snils>199-591-413 79</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1263000</accrued>
+		<ndfl>164190</ndfl>
+		<net>1098810</net>
+		<pfrInsurance20>252600</pfrInsurance20>
+		<pfrAccumulative6>75780</pfrAccumulative6>
+		<fss29>36627</fss29>
+		<ffoms21>26523</ffoms21>
+		<tfoms3>37890</tfoms3>
+		<accident06>7578</accident06>
+		<department name="Дирекция">
+			<accrued>727000</accrued>
+			<ndfl>94510</ndfl>
+			<net>632490</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>305000</accrued>
+			<ndfl>39650</ndfl>
+			<net>265350</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>231000</accrued>
+			<ndfl>30030</ndfl>
+			<net>200970</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="кг">
+			<name>Томаты свежие</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="кг">
+			<name>Перец болгарский</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="кг">
+			<name>Соль поваренная</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="кг">
+			<name>Сахар-песок</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="шт">
+			<name>Банка стеклянная</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="шт">
+			<name>Крышка закаточная</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="л">
+			<name>Уксусная кислота</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Аджика «Домашняя» 250 г</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Соус томатный «Классика»</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Лечо «Лето» 500 г</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Икра кабачковая 450 г</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Соус острый «Восток»</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Корнишоны 500 г</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Огурцы маринованные</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Набор консервов «Семейный»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Соус фирменный «Край»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Аджика премиум 500 г</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Томатная паста</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Закуска овощная</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Полянка»</name>
+			<fullName>ООО «Полянка»</fullName>
+			<inn>7701510147</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151000</okpo>
+			<address>102567, г. Казань, ул. Ленина, д. 54</address>
+			<account>4070281021000151037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Южный Огород»</name>
+			<fullName>ООО «Южный Огород»</fullName>
+			<inn>7701510281</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151097</okpo>
+			<address>102658, г. Самара, ул. Советская, д. 59</address>
+			<account>4070281011000151074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «СольВолга»</name>
+			<fullName>ООО «СольВолга»</fullName>
+			<inn>7701510429</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151194</okpo>
+			<address>102749, г. Ярославль, ул. Мира, д. 64</address>
+			<account>4070281001000151111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Стеклотара Юг»</name>
+			<fullName>ООО «Стеклотара Юг»</fullName>
+			<inn>7701510556</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151291</okpo>
+			<address>102840, г. Нижний Новгород, пр-кт Победы, д. 69</address>
+			<account>4070281091000151148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Овощной Терминал»</name>
+			<fullName>ООО «Овощной Терминал»</fullName>
+			<inn>7701510690</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151388</okpo>
+			<address>102931, г. Тула, ул. Садовая, д. 74</address>
+			<account>4070281081000151185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Перец Кавказа»</name>
+			<fullName>ООО «Перец Кавказа»</fullName>
+			<inn>7701510838</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151485</okpo>
+			<address>103022, г. Воронеж, ул. Гагарина, д. 79</address>
+			<account>4070281071000151222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Банка Закатка»</name>
+			<fullName>ООО «Банка Закатка»</fullName>
+			<inn>7701510972</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151582</okpo>
+			<address>103113, г. Тверь, ул. Ленина, д. 4</address>
+			<account>4070281061000151259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Вкусный Погреб»</name>
+			<fullName>ООО «Вкусный Погреб»</fullName>
+			<inn>7701511101</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151679</okpo>
+			<address>103204, г. Рязань, ул. Советская, д. 9</address>
+			<account>4070281051000151296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Аджика Маркет»</name>
+			<fullName>ООО «Аджика Маркет»</fullName>
+			<inn>7701511246</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151776</okpo>
+			<address>103295, г. Иваново, ул. Мира, д. 14</address>
+			<account>4070281041000151333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашняя Консерва»</name>
+			<fullName>ООО «Домашняя Консерва»</fullName>
+			<inn>7701511380</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151873</okpo>
+			<address>103386, г. Москва, пр-кт Победы, д. 19</address>
+			<account>4070281031000151370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Лечо Юг»</name>
+			<fullName>ООО «Лечо Юг»</fullName>
+			<inn>7701511510</inn>
+			<kpp>770101001</kpp>
+			<okpo>10151970</okpo>
+			<address>103477, г. Казань, ул. Садовая, д. 24</address>
+			<account>4070281021000151407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Банка Урожай»</name>
+			<fullName>ООО «Банка Урожай»</fullName>
+			<inn>7701511655</inn>
+			<kpp>770101001</kpp>
+			<okpo>10152067</okpo>
+			<address>103568, г. Самара, ул. Гагарина, д. 29</address>
+			<account>4070281011000151444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Овощная База»</name>
+			<fullName>ООО «Овощная База»</fullName>
+			<inn>7701511790</inn>
+			<kpp>770101001</kpp>
+			<okpo>10152164</okpo>
+			<address>103659, г. Ярославль, ул. Ленина, д. 34</address>
+			<account>4070281001000151481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Кухня Региона»</name>
+			<fullName>ООО «Кухня Региона»</fullName>
+			<inn>7701511920</inn>
+			<kpp>770101001</kpp>
+			<okpo>10152261</okpo>
+			<address>103750, г. Нижний Новгород, ул. Советская, д. 39</address>
+			<account>4070281091000151518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «СибКонсерв»</name>
+			<fullName>ООО «СибКонсерв»</fullName>
+			<inn>7701512063</inn>
+			<kpp>770101001</kpp>
+			<okpo>10152358</okpo>
+			<address>103841, г. Тула, ул. Мира, д. 44</address>
+			<account>4070281081000151555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Консерв Юг»</name>
+			<fullName>ООО «Консерв Юг»</fullName>
+			<inn>7701512200</inn>
+			<kpp>770101001</kpp>
+			<okpo>10152455</okpo>
+			<address>103932, г. Воронеж, пр-кт Победы, д. 49</address>
+			<account>4070281071000151592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Погребок»</name>
+			<fullName>ООО «Погребок»</fullName>
+			<inn>7701512345</inn>
+			<kpp>770101001</kpp>
+			<okpo>10152552</okpo>
+			<address>104023, г. Тверь, ул. Садовая, д. 54</address>
+			<account>4070281061000151629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Томатная Линия»</name>
+			<fullName>ООО «Томатная Линия»</fullName>
+			<inn>7701512472</inn>
+			<kpp>770101001</kpp>
+			<okpo>10152649</okpo>
+			<address>104114, г. Рязань, ул. Гагарина, д. 59</address>
+			<account>4070281051000151666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 9 по г. Москве</name>
+			<fullName>ИФНС России № 9 по г. Москве</fullName>
+			<inn>7709100150</inn>
+			<kpp>770901001</kpp>
+			<okpo>10152746</okpo>
+			<address>109147, г. Москва, ул. Марксистская, д. 34</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-215" account="41.01" net="122231.00" vat="24446.20" gross="146677.20">
+			<line ref="g1" qty="71" price="371" amount="26341" vat="5268.20">Аджика «Домашняя» 250 г</line>
+			<line ref="g2" qty="42" price="601" amount="25242" vat="5048.40">Соус томатный «Классика»</line>
+			<line ref="g3" qty="93" price="161" amount="14973" vat="2994.60">Лечо «Лето» 500 г</line>
+			<line ref="g4" qty="42" price="531" amount="22302" vat="4460.40">Икра кабачковая 450 г</line>
+			<line ref="g5" qty="23" price="1451" amount="33373" vat="6674.60">Соус острый «Восток»</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-219" account="41.01" net="129599.00" vat="25919.80" gross="155518.80">
+			<line ref="g1" qty="72" price="391" amount="28152" vat="5630.40">Аджика «Домашняя» 250 г</line>
+			<line ref="g2" qty="43" price="621" amount="26703" vat="5340.60">Соус томатный «Классика»</line>
+			<line ref="g3" qty="87" price="181" amount="15747" vat="3149.40">Лечо «Лето» 500 г</line>
+			<line ref="g4" qty="43" price="551" amount="23693" vat="4738.60">Икра кабачковая 450 г</line>
+			<line ref="g5" qty="24" price="1471" amount="35304" vat="7060.80">Соус острый «Восток»</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-222" account="41.01" net="133807.00" vat="26761.40" gross="160568.40">
+			<line ref="g1" qty="73" price="411" amount="30003" vat="6000.60">Аджика «Домашняя» 250 г</line>
+			<line ref="g2" qty="37" price="641" amount="23717" vat="4743.40">Соус томатный «Классика»</line>
+			<line ref="g3" qty="88" price="201" amount="17688" vat="3537.60">Лечо «Лето» 500 г</line>
+			<line ref="g4" qty="44" price="571" amount="25124" vat="5024.80">Икра кабачковая 450 г</line>
+			<line ref="g5" qty="25" price="1491" amount="37275" vat="7455.00">Соус острый «Восток»</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-18" account="10.01" net="121055.00" vat="24211.00" gross="145266.00">
+			<line ref="m1" qty="181" price="401" amount="72581" vat="14516.20">Томаты свежие</line>
+			<line ref="m2" qty="222" price="141" amount="31302" vat="6260.40">Перец болгарский</line>
+			<line ref="m3" qty="43" price="221" amount="9503" vat="1900.60">Соль поваренная</line>
+			<line ref="m4" qty="67" price="81" amount="5427" vat="1085.40">Сахар-песок</line>
+			<line ref="m5" qty="118" price="19" amount="2242" vat="448.40">Банка стеклянная</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="72">Томаты свежие</line>
+				<line ref="m2" qty="88">Перец болгарский</line>
+				<line ref="m3" qty="17">Соль поваренная</line>
+				<line ref="m4" qty="26">Сахар-песок</line>
+				<line ref="m5" qty="47">Банка стеклянная</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-20" account="10.01" net="132951.00" vat="26590.20" gross="159541.20">
+			<line ref="m1" qty="182" price="421" amount="76622" vat="15324.40">Томаты свежие</line>
+			<line ref="m2" qty="223" price="161" amount="35903" vat="7180.60">Перец болгарский</line>
+			<line ref="m3" qty="37" price="241" amount="8917" vat="1783.40">Соль поваренная</line>
+			<line ref="m4" qty="68" price="101" amount="6868" vat="1373.60">Сахар-песок</line>
+			<line ref="m5" qty="119" price="39" amount="4641" vat="928.20">Банка стеклянная</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="81">Томаты свежие</line>
+				<line ref="m2" qty="100">Перец болгарский</line>
+				<line ref="m3" qty="16">Соль поваренная</line>
+				<line ref="m4" qty="30">Сахар-песок</line>
+				<line ref="m5" qty="53">Банка стеклянная</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-23" account="10.01" net="145327.00" vat="29065.40" gross="174392.40">
+			<line ref="m1" qty="183" price="441" amount="80703" vat="16140.60">Томаты свежие</line>
+			<line ref="m2" qty="217" price="181" amount="39277" vat="7855.40">Перец болгарский</line>
+			<line ref="m3" qty="38" price="261" amount="9918" vat="1983.60">Соль поваренная</line>
+			<line ref="m4" qty="69" price="121" amount="8349" vat="1669.80">Сахар-песок</line>
+			<line ref="m5" qty="120" price="59" amount="7080" vat="1416.00">Банка стеклянная</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="91">Томаты свежие</line>
+				<line ref="m2" qty="108">Перец болгарский</line>
+				<line ref="m3" qty="19">Соль поваренная</line>
+				<line ref="m4" qty="34">Сахар-песок</line>
+				<line ref="m5" qty="60">Банка стеклянная</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="275019.75" vatIncluded="45836.64">
+			<line ref="g1" qty="71" purchasePrice="371" retailPrice="834.75" amount="59267.25" vat="9877.88">Аджика «Домашняя» 250 г</line>
+			<line ref="g2" qty="42" purchasePrice="601" retailPrice="1352.25" amount="56794.50" vat="9465.75">Соус томатный «Классика»</line>
+			<line ref="g3" qty="93" purchasePrice="161" retailPrice="362.25" amount="33689.25" vat="5614.88">Лечо «Лето» 500 г</line>
+			<line ref="g4" qty="42" purchasePrice="531" retailPrice="1194.75" amount="50179.50" vat="8363.25">Икра кабачковая 450 г</line>
+			<line ref="g5" qty="23" purchasePrice="1451" retailPrice="3264.75" amount="75089.25" vat="12514.88">Соус острый «Восток»</line>
+		</sale>
+		<sale day="3" hour="18" amount="291597.75" vatIncluded="48599.62">
+			<line ref="g1" qty="72" purchasePrice="391" retailPrice="879.75" amount="63342.00" vat="10557.00">Аджика «Домашняя» 250 г</line>
+			<line ref="g2" qty="43" purchasePrice="621" retailPrice="1397.25" amount="60081.75" vat="10013.62">Соус томатный «Классика»</line>
+			<line ref="g3" qty="87" purchasePrice="181" retailPrice="407.25" amount="35430.75" vat="5905.12">Лечо «Лето» 500 г</line>
+			<line ref="g4" qty="43" purchasePrice="551" retailPrice="1239.75" amount="53309.25" vat="8884.88">Икра кабачковая 450 г</line>
+			<line ref="g5" qty="24" purchasePrice="1471" retailPrice="3309.75" amount="79434.00" vat="13239.00">Соус острый «Восток»</line>
+		</sale>
+		<sale day="4" hour="18" amount="301065.75" vatIncluded="50177.62">
+			<line ref="g1" qty="73" purchasePrice="411" retailPrice="924.75" amount="67506.75" vat="11251.12">Аджика «Домашняя» 250 г</line>
+			<line ref="g2" qty="37" purchasePrice="641" retailPrice="1442.25" amount="53363.25" vat="8893.88">Соус томатный «Классика»</line>
+			<line ref="g3" qty="88" purchasePrice="201" retailPrice="452.25" amount="39798.00" vat="6633.00">Лечо «Лето» 500 г</line>
+			<line ref="g4" qty="44" purchasePrice="571" retailPrice="1284.75" amount="56529.00" vat="9421.50">Икра кабачковая 450 г</line>
+			<line ref="g5" qty="25" purchasePrice="1491" retailPrice="3354.75" amount="83868.75" vat="13978.12">Соус острый «Восток»</line>
+		</sale>
+		<deposit day="4" hour="19" amount="867683.25" basis="Взнос выручки от розничной продажи" />
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="45000" basis="Получение наличных в банке на хозяйственные расходы" />
+		<withdrawal day="11" hour="13" amount="40000" basis="Получение наличных в банке на хозяйственные расходы" />
+		<withdrawal day="12" hour="14" amount="55000" basis="Получение наличных в банке на хозяйственные расходы" />
+		<withdrawal day="20" hour="11" amount="25000" basis="Выдача на хозяйственные расходы" />
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="7000" spent="2269.20" returned="4730.80">
+			<line ref="o1" qty="31" price="61" amount="1891" vat="378.20">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="11000" spent="8845.20" returned="2154.80">
+			<line ref="o2" qty="21" price="351" amount="7371" vat="1474.20">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="15000" spent="11929.20" returned="3070.80">
+			<line ref="o3" qty="22" price="431" amount="9482" vat="1896.40">Бумага А4</line>
+			<line ref="o1" qty="9" price="51" amount="459" vat="91.80">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="40">Клей-карандаш</line>
+			<line ref="o2" qty="21">Степлер</line>
+			<line ref="o3" qty="22">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="16" plannedPrice="3200" amount="51200">Набор консервов «Семейный»</line>
+				<line ref="p2" qty="11" plannedPrice="2400" amount="26400">Соус фирменный «Край»</line>
+				<line ref="p3" qty="9" plannedPrice="2800" amount="25200">Аджика премиум 500 г</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Томаты свежие</line>
+				<line ref="m2" qty="25">Перец болгарский</line>
+				<line ref="m3" qty="30">Соль поваренная</line>
+				<line ref="m4" qty="35">Сахар-песок</line>
+				<line ref="m5" qty="40">Банка стеклянная</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="141">Томаты свежие</line>
+				<line ref="m2" qty="170">Перец болгарский</line>
+				<line ref="m3" qty="18">Соль поваренная</line>
+				<line ref="m4" qty="39">Сахар-песок</line>
+				<line ref="m5" qty="78">Банка стеклянная</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="141">Томаты свежие</line>
+				<line ref="m2" qty="171">Перец болгарский</line>
+				<line ref="m3" qty="18">Соль поваренная</line>
+				<line ref="m4" qty="40">Сахар-песок</line>
+				<line ref="m5" qty="79">Банка стеклянная</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="16" price="3200" amount="51200" vat="10240.00">Набор консервов «Семейный»</line>
+		<line ref="p2" qty="11" price="2400" amount="26400" vat="5280.00">Соус фирменный «Край»</line>
+		<line ref="p3" qty="9" price="2800" amount="25200" vat="5040.00">Аджика премиум 500 г</line>
+		<total net="102800.00" vat="20560.00" gross="123360.00" />
+		<payment day="10" hour="18" purpose="Оплата за овощные консервы" />
+	</wholesale>
+	<vatPayment amount="4339" account="68.02" kbk="10310301000011000110" output="165173.88" input="160834.60" />
+	<cheque series="ЧЕ 4001966" amount="25000" day="20" recipientTab="0000000012" recipient="Суханов Лев Артёмович" basis="Выдача на хозяйственные расходы" />
+</dataset>

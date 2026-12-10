@@ -1,0 +1,285 @@
+{
+  "description": "Подстановки для template_gost.docx. В сам документ значения не вставлены: в тексте остаются метки {{КЛЮЧ}}. Поле value — готовая строка для замены, включая падежи, которых нет в dataset.xml. Пустое value значит, что в dataset.xml этого нет.",
+  "source": "dataset.xml",
+  "replace": "Каждая метка {{КЛЮЧ}} заменяется на value целиком, без дополнительных кавычек.",
+  "patterns": {
+    "counterparty": "Информация о контрагенте – {роль} «{название}»:",
+    "employee": "Информация о сотруднике – {ФИО}:",
+    "roles": {
+      "CAP_MATERIAL_SUPPLIER": "поставщик материалов",
+      "CAP_GOODS_SUPPLIER": "поставщик товаров",
+      "CAP_BUYER": "покупатель",
+      "CAP_TAX": "налоговый орган"
+    }
+  },
+  "placeholders": {
+    "ACCOUNTABLE_FIO_DATIVE": {
+      "value": "Осипову Всеволоду Ильичу",
+      "note": "Дательный падеж получателя чека. В dataset.xml только именительный: cheque/@recipient."
+    },
+    "ACCOUNTABLE_SHORT_DATIVE": {
+      "value": "Осипову В.И.",
+      "note": "Краткое ФИО получателя чека в дательном падеже."
+    },
+    "BANK_NAME": {
+      "value": "Банк ВТБ (ПАО)",
+      "note": ""
+    },
+    "CAP_BUYER": {
+      "value": "Дом Заварки",
+      "note": "Текст внутри кавычек подписи покупателя."
+    },
+    "CAP_GOODS_SUPPLIER": {
+      "value": "Чайный Дом",
+      "note": "Текст внутри кавычек подписи поставщика товаров."
+    },
+    "CAP_MATERIAL_SUPPLIER": {
+      "value": "Плантация Юга",
+      "note": "Текст внутри кавычек подписи. Шаблон сам ставит кавычки: «{{CAP_MATERIAL_SUPPLIER}}»."
+    },
+    "CAP_TAX": {
+      "value": "ИФНС России № 26 по г. Москве",
+      "note": "Наименование налогового органа внутри кавычек подписи."
+    },
+    "CASH_EXPENSE": {
+      "value": "40 000",
+      "note": "Сумма чека cheque/@amount. Та же сумма у снятия наличных cash/withdrawal day=20."
+    },
+    "CASH_WITHDRAW": {
+      "value": "40 000",
+      "note": ""
+    },
+    "CASH_WITHDRAW_WORDS": {
+      "value": "Сорок тысяч",
+      "note": "Сумма чека прописью. Число — cheque/@amount."
+    },
+    "CHEQUE_BASIS": {
+      "value": "Выдача на хозяйственные расходы",
+      "note": ""
+    },
+    "CHEQUE_CASH_ORDER_DAY": {
+      "value": "20",
+      "note": "День документа, из которого взята CASH_EXPENSE: cash/withdrawal на сумму чека, day=20."
+    },
+    "CHEQUE_CASH_ORDER_NO": {
+      "value": "",
+      "note": "Номер кассового ордера заполняется вручную: в 1С он присваивается автоматически."
+    },
+    "CHEQUE_DAY": {
+      "value": "20",
+      "note": ""
+    },
+    "CHEQUE_PAY_DAY": {
+      "value": "20",
+      "note": "Тот же день, что CHEQUE_CASH_ORDER_DAY."
+    },
+    "CHEQUE_PLACE": {
+      "value": "г. Москва",
+      "note": ""
+    },
+    "CHEQUE_SERIES": {
+      "value": "ЧЕ 4002854",
+      "note": ""
+    },
+    "CITY": {
+      "value": "Москва",
+      "note": "Константа титула, не берётся из адреса организации."
+    },
+    "DEPOSIT_BASIS": {
+      "value": "Взнос выручки от розничной продажи",
+      "note": ""
+    },
+    "DEPOSIT_DAY": {
+      "value": "4",
+      "note": ""
+    },
+    "DEPOSIT_ORDER_NO": {
+      "value": "1",
+      "note": "Номер ордера на бланке объявления. В dataset.xml нет, для бланка курсовой всегда 1."
+    },
+    "DEPT_ADMIN": {
+      "value": "Дирекция",
+      "note": ""
+    },
+    "DEPT_PRODUCTION": {
+      "value": "Основное производство",
+      "note": ""
+    },
+    "DEPT_SHOP": {
+      "value": "Розничный магазин",
+      "note": ""
+    },
+    "DIRECTOR_FIO": {
+      "value": "",
+      "note": "ФИО студента заполняется позже."
+    },
+    "DIRECTOR_SHORT": {
+      "value": "",
+      "note": "ФИО студента заполняется позже."
+    },
+    "EMPLOYEE_CARD_FIO": {
+      "value": "",
+      "note": "ФИО студента заполняется позже."
+    },
+    "GOODS_ASSORTMENT_SENTENCE": {
+      "value": "Фирма закупает чай, чайники и кружки разных сортов.",
+      "note": "Фраза про ассортимент."
+    },
+    "GOODS_NAME": {
+      "value": "чаем, чайниками и кружками",
+      "note": "Творительный падеж после «Розничной торговлей»."
+    },
+    "GOODS_NAME_GENITIVE": {
+      "value": "чая, чайников и кружек",
+      "note": "Родительный падеж после «в виде»."
+    },
+    "GOODS_TRAITS": {
+      "value": "разных сортов и фасовок",
+      "note": "Однородное определение к розничным товарам."
+    },
+    "HEADCOUNT": {
+      "value": "15",
+      "note": ""
+    },
+    "MONTH_NAME": {
+      "value": "декабря",
+      "note": "Месяц учёта в родительном падеже."
+    },
+    "ORG_ACCOUNT": {
+      "value": "4070281071000219000",
+      "note": ""
+    },
+    "ORG_ADDRESS": {
+      "value": "105066, Москва г, ул. Нижняя Красносельская, дом № 12",
+      "note": ""
+    },
+    "ORG_BIK": {
+      "value": "044525187",
+      "note": ""
+    },
+    "ORG_CORR_ACCOUNT": {
+      "value": "30101810700000000187",
+      "note": ""
+    },
+    "ORG_FSS": {
+      "value": "772191000021898",
+      "note": ""
+    },
+    "ORG_FULL_NAME": {
+      "value": "Общество с ограниченной ответственностью «Чайный Лист»",
+      "note": "Полное наименование в таблице реквизитов."
+    },
+    "ORG_INN": {
+      "value": "7702190010",
+      "note": ""
+    },
+    "ORG_KPP": {
+      "value": "770201001",
+      "note": ""
+    },
+    "ORG_NAME": {
+      "value": "ООО «Чайный Лист»",
+      "note": "Краткое наименование с организационно-правовой формой."
+    },
+    "ORG_OGRN": {
+      "value": "1121977461033",
+      "note": ""
+    },
+    "ORG_OKATO": {
+      "value": "45202973801",
+      "note": "organization/okato."
+    },
+    "ORG_OKONH": {
+      "value": "10219",
+      "note": ""
+    },
+    "ORG_OKPO": {
+      "value": "10219000",
+      "note": ""
+    },
+    "ORG_PFR": {
+      "value": "087219100657",
+      "note": ""
+    },
+    "ORG_PHONE": {
+      "value": "8-495-261-77-02",
+      "note": ""
+    },
+    "ORG_REG_DATE": {
+      "value": "01.12.2026",
+      "note": ""
+    },
+    "ORG_SHORT": {
+      "value": "Чайный Лист",
+      "note": "Название без «ООО» и без кавычек."
+    },
+    "PASSPORT_CITY": {
+      "value": "г. Москва",
+      "note": "Только report_fill.json, в dataset.xml паспорта чека нет. Каждый раз новый комплект."
+    },
+    "PASSPORT_DAY": {
+      "value": "16",
+      "note": "День выдачи. Только report_fill.json."
+    },
+    "PASSPORT_ISSUER": {
+      "value": "ГУ МВД России по Тверской области",
+      "note": "Кем выдан. Только report_fill.json."
+    },
+    "PASSPORT_MONTH": {
+      "value": "сентября",
+      "note": "Месяц выдачи прописью, родительный падеж."
+    },
+    "PASSPORT_NUMBER": {
+      "value": "783740",
+      "note": "Шесть цифр. Только report_fill.json."
+    },
+    "PASSPORT_SERIES": {
+      "value": "6960",
+      "note": "Четыре цифры. Только report_fill.json."
+    },
+    "PASSPORT_YEAR_YY": {
+      "value": "18",
+      "note": "Две цифры года выдачи."
+    },
+    "PERIOD_NAME": {
+      "value": "декабрь 2026 года",
+      "note": "Именительный падеж."
+    },
+    "PRODUCT_NAME": {
+      "value": "чайных смесей и травяных купажей",
+      "note": "Родительный падеж."
+    },
+    "RETAIL_CASH_AMOUNT": {
+      "value": "986177,25",
+      "note": ""
+    },
+    "RETAIL_CASH_WORDS": {
+      "value": "Девятьсот восемьдесят шесть тысяч сто семьдесят семь",
+      "note": "Сумма взноса прописью."
+    },
+    "REVIEWER_FIO": {
+      "value": "Соколова И.И.",
+      "note": "Константа. В dataset.xml нет."
+    },
+    "STUDENT_FIO": {
+      "value": "",
+      "note": "ФИО студента заполняется позже."
+    },
+    "STUDENT_GROUP": {
+      "value": "ЭПИ-412",
+      "note": ""
+    },
+    "WAREHOUSE_MAIN": {
+      "value": "Основной склад",
+      "note": ""
+    },
+    "YEAR": {
+      "value": "2026",
+      "note": "Константа титула."
+    },
+    "YEAR_YY": {
+      "value": "26",
+      "note": "Две последние цифры года."
+    }
+  }
+}

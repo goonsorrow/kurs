@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName></lastName>
+		<firstName></firstName>
+		<middleName></middleName>
+		<fullName></fullName>
+		<shortName></shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Стальная Кухня</name>
+		<shortName>ООО «Стальная Кухня»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Стальная Кухня»</fullName>
+		<prefix>СУ</prefix>
+		<activityProduction>Производство кухонной утвари из нержавеющей стали</activityProduction>
+		<activityRetail>Розничная торговля кастрюлями, сковородами и кухонными наборами</activityRetail>
+		<inn>7702870110</inn>
+		<kpp>770201001</kpp>
+		<ogrn>1128777461042</ogrn>
+		<okpo>10287000</okpo>
+		<okato>45203897173</okato>
+		<okonh>10287</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087287100861</pfr>
+		<fss>772871000028697</fss>
+		<taxOfficeCode>7743</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 43 по г. Москве</taxOfficeName>
+		<legalAddress>127591, Москва г, ул. Дубнинская, дом № 14</legalAddress>
+		<actualAddress>127591, Москва г, ул. Дубнинская, дом № 14</actualAddress>
+		<phone>8-495-482-19-37</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281011000287000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName></fullName>
+		<inn>772870087820</inn>
+		<address>127591, Москва г, ул. Дубнинская, дом № 14</address>
+		<phone>8-495-482-19-37</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5500000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName></fullName>
+			<lastName></lastName>
+			<firstName></firstName>
+			<middleName></middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2002-12-08</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7779</identitySeries>
+			<identityNumber>572753</identityNumber>
+			<identityIssued>2022-12-25</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-057</identityDepartment>
+			<identityRegistered>2022-12-28</identityRegistered>
+			<snils>557-153-323 27</snils>
+			<salary>420000</salary>
+			<ndfl>54600</ndfl>
+			<net>365400</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Астахова Лидия Николаевна</fullName>
+			<lastName>Астахова</lastName>
+			<firstName>Лидия</firstName>
+			<middleName>Николаевна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1985-01-11</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7892</identitySeries>
+			<identityNumber>576324</identityNumber>
+			<identityIssued>2005-01-05</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-058</identityDepartment>
+			<identityRegistered>2005-01-15</identityRegistered>
+			<snils>574-176-354 34</snils>
+			<salary>120000</salary>
+			<ndfl>15600</ndfl>
+			<net>104400</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Богданов Егор Павлович</fullName>
+			<lastName>Богданов</lastName>
+			<firstName>Егор</firstName>
+			<middleName>Павлович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1992-02-14</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1605</identitySeries>
+			<identityNumber>579895</identityNumber>
+			<identityIssued>2012-02-12</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-059</identityDepartment>
+			<identityRegistered>2012-02-22</identityRegistered>
+			<snils>591-199-385 41</snils>
+			<salary>69000</salary>
+			<ndfl>8970</ndfl>
+			<net>60030</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Васильева Ксения Игоревна</fullName>
+			<lastName>Васильева</lastName>
+			<firstName>Ксения</firstName>
+			<middleName>Игоревна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1996-03-17</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3618</identitySeries>
+			<identityNumber>583466</identityNumber>
+			<identityIssued>2016-03-19</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-060</identityDepartment>
+			<identityRegistered>2016-03-28</identityRegistered>
+			<snils>608-222-416 48</snils>
+			<salary>60000</salary>
+			<ndfl>7800</ndfl>
+			<net>52200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Горшков Дамир Сергеевич</fullName>
+			<lastName>Горшков</lastName>
+			<firstName>Дамир</firstName>
+			<middleName>Сергеевич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1989-04-20</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5231</identitySeries>
+			<identityNumber>587037</identityNumber>
+			<identityIssued>2009-04-26</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-061</identityDepartment>
+			<identityRegistered>2009-04-28</identityRegistered>
+			<snils>625-245-447 55</snils>
+			<salary>63000</salary>
+			<ndfl>8190</ndfl>
+			<net>54810</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Денисова Ярослава Олеговна</fullName>
+			<lastName>Денисова</lastName>
+			<firstName>Ярослава</firstName>
+			<middleName>Олеговна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1989-05-23</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7644</identitySeries>
+			<identityNumber>590608</identityNumber>
+			<identityIssued>2009-05-06</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-062</identityDepartment>
+			<identityRegistered>2009-05-16</identityRegistered>
+			<snils>642-268-478 62</snils>
+			<salary>105000</salary>
+			<ndfl>13650</ndfl>
+			<net>91350</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Елисеева Милана Артёмовна</fullName>
+			<lastName>Елисеева</lastName>
+			<firstName>Милана</firstName>
+			<middleName>Артёмовна</middleName>
+			<gender>женский</gender>
+			<position>Штамповщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1986-06-26</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7157</identitySeries>
+			<identityNumber>594179</identityNumber>
+			<identityIssued>2006-06-13</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-063</identityDepartment>
+			<identityRegistered>2006-06-23</identityRegistered>
+			<snils>659-291-509 69</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Журавлёв Тихон Викторович</fullName>
+			<lastName>Журавлёв</lastName>
+			<firstName>Тихон</firstName>
+			<middleName>Викторович</middleName>
+			<gender>мужской</gender>
+			<position>Штамповщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>1998-07-02</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2370</identitySeries>
+			<identityNumber>597750</identityNumber>
+			<identityIssued>2018-07-20</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-064</identityDepartment>
+			<identityRegistered>2018-07-28</identityRegistered>
+			<snils>676-314-540 76</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Зимина Арина Романовна</fullName>
+			<lastName>Зимина</lastName>
+			<firstName>Арина</firstName>
+			<middleName>Романовна</middleName>
+			<gender>женский</gender>
+			<position>Сборщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1983-08-05</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6383</identitySeries>
+			<identityNumber>601321</identityNumber>
+			<identityIssued>2003-08-27</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-065</identityDepartment>
+			<identityRegistered>2003-08-28</identityRegistered>
+			<snils>693-337-571 83</snils>
+			<salary>53000</salary>
+			<ndfl>6890</ndfl>
+			<net>46110</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Игнатов Савелий Евгеньевич</fullName>
+			<lastName>Игнатов</lastName>
+			<firstName>Савелий</firstName>
+			<middleName>Евгеньевич</middleName>
+			<gender>мужской</gender>
+			<position>Сборщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1982-09-08</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3596</identitySeries>
+			<identityNumber>604892</identityNumber>
+			<identityIssued>2002-09-07</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-066</identityDepartment>
+			<identityRegistered>2002-09-17</identityRegistered>
+			<snils>710-360-602 90</snils>
+			<salary>45000</salary>
+			<ndfl>5850</ndfl>
+			<net>39150</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Королёва Софья Марковна</fullName>
+			<lastName>Королёва</lastName>
+			<firstName>Софья</firstName>
+			<middleName>Марковна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1994-10-11</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7709</identitySeries>
+			<identityNumber>608463</identityNumber>
+			<identityIssued>2014-10-14</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-067</identityDepartment>
+			<identityRegistered>2014-10-24</identityRegistered>
+			<snils>727-383-633 97</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Лобанов Макар Ильич</fullName>
+			<lastName>Лобанов</lastName>
+			<firstName>Макар</firstName>
+			<middleName>Ильич</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1997-11-14</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6922</identitySeries>
+			<identityNumber>612034</identityNumber>
+			<identityIssued>2017-11-21</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-068</identityDepartment>
+			<identityRegistered>2017-11-28</identityRegistered>
+			<snils>744-406-664 14</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Мухина Виктория Борисовна</fullName>
+			<lastName>Мухина</lastName>
+			<firstName>Виктория</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1991-12-17</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6235</identitySeries>
+			<identityNumber>615605</identityNumber>
+			<identityIssued>2011-12-01</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-069</identityDepartment>
+			<identityRegistered>2011-12-11</identityRegistered>
+			<snils>761-429-695 21</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Назаров Платон Тихонович</fullName>
+			<lastName>Назаров</lastName>
+			<firstName>Платон</firstName>
+			<middleName>Тихонович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1991-01-20</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6748</identitySeries>
+			<identityNumber>619176</identityNumber>
+			<identityIssued>2011-01-08</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-070</identityDepartment>
+			<identityRegistered>2011-01-18</identityRegistered>
+			<snils>778-452-726 28</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Орлова Ева Андреевна</fullName>
+			<lastName>Орлова</lastName>
+			<firstName>Ева</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1987-02-23</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3361</identitySeries>
+			<identityNumber>622747</identityNumber>
+			<identityIssued>2007-02-15</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-071</identityDepartment>
+			<identityRegistered>2007-02-25</identityRegistered>
+			<snils>795-475-757 35</snils>
+			<salary>40000</salary>
+			<ndfl>5200</ndfl>
+			<net>34800</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1264000</accrued>
+		<ndfl>164320</ndfl>
+		<net>1099680</net>
+		<pfrInsurance20>252800</pfrInsurance20>
+		<pfrAccumulative6>75840</pfrAccumulative6>
+		<fss29>36656</fss29>
+		<ffoms21>26544</ffoms21>
+		<tfoms3>37920</tfoms3>
+		<accident06>7584</accident06>
+		<department name="Дирекция">
+			<accrued>732000</accrued>
+			<ndfl>95160</ndfl>
+			<net>636840</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>303000</accrued>
+			<ndfl>39390</ndfl>
+			<net>263610</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>229000</accrued>
+			<ndfl>29770</ndfl>
+			<net>199230</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="кг">
+			<name>Лист нержавеющий</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="шт">
+			<name>Ручка бакелитовая</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="шт">
+			<name>Клёпка стальная</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="л">
+			<name>Покрытие антипригарное</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="м">
+			<name>Уплотнитель силиконовый</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="шт">
+			<name>Шлифовальный круг</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="л">
+			<name>Полироль металла</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Кастрюля «Дом» 3 л</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Сковорода «Утро» 24 см</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Ковш «Север» 1,5 л</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Набор «Кухня» 5 пр.</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Миска стальная 2 л</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Шумовка</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Половник</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Набор кастрюль «Семейный»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Сковорода премиум «Сталь»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Казан «Кухня» 5 л</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Крышка универсальная</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Форма для выпечки</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Нержавейка Урал»</name>
+			<fullName>ООО «Нержавейка Урал»</fullName>
+			<inn>7702871481</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287000</okpo>
+			<address>104879, г. Тверь, ул. Ленина, д. 62</address>
+			<account>4070281001000287037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Металл Поволжья»</name>
+			<fullName>ООО «Металл Поволжья»</fullName>
+			<inn>7702872855</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287097</okpo>
+			<address>104970, г. Рязань, ул. Советская, д. 67</address>
+			<account>4070281091000287074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Бакелит Ручка»</name>
+			<fullName>ООО «Бакелит Ручка»</fullName>
+			<inn>7702874228</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287194</okpo>
+			<address>105061, г. Иваново, ул. Мира, д. 72</address>
+			<account>4070281081000287111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Антипригар Юг»</name>
+			<fullName>ООО «Антипригар Юг»</fullName>
+			<inn>7702875599</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287291</okpo>
+			<address>105152, г. Москва, пр-кт Победы, д. 77</address>
+			<account>4070281071000287148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Северная Сталь»</name>
+			<fullName>ООО «Северная Сталь»</fullName>
+			<inn>7702876962</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287388</okpo>
+			<address>105243, г. Казань, ул. Садовая, д. 2</address>
+			<account>4070281061000287185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Листовой Прокат»</name>
+			<fullName>ООО «Листовой Прокат»</fullName>
+			<inn>7702878335</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287485</okpo>
+			<address>105334, г. Самара, ул. Гагарина, д. 7</address>
+			<account>4070281051000287222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Клёпка Мастер»</name>
+			<fullName>ООО «Клёпка Мастер»</fullName>
+			<inn>7702879709</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287582</okpo>
+			<address>105425, г. Ярославль, ул. Ленина, д. 12</address>
+			<account>4070281041000287259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Кухонный Металл»</name>
+			<fullName>ООО «Кухонный Металл»</fullName>
+			<inn>7702881070</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287679</okpo>
+			<address>105516, г. Нижний Новгород, ул. Советская, д. 17</address>
+			<account>4070281031000287296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Кастрюля Маркет»</name>
+			<fullName>ООО «Кастрюля Маркет»</fullName>
+			<inn>7702882444</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287776</okpo>
+			<address>105607, г. Тула, ул. Мира, д. 22</address>
+			<account>4070281021000287333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашний Металл»</name>
+			<fullName>ООО «Домашний Металл»</fullName>
+			<inn>7702883818</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287873</okpo>
+			<address>105698, г. Воронеж, пр-кт Победы, д. 27</address>
+			<account>4070281011000287370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Казан Урал»</name>
+			<fullName>ООО «Казан Урал»</fullName>
+			<inn>7702885188</inn>
+			<kpp>770201001</kpp>
+			<okpo>10287970</okpo>
+			<address>105789, г. Тверь, ул. Садовая, д. 32</address>
+			<account>4070281001000287407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Миска Сталь»</name>
+			<fullName>ООО «Миска Сталь»</fullName>
+			<inn>7702886551</inn>
+			<kpp>770201001</kpp>
+			<okpo>10288067</okpo>
+			<address>105880, г. Рязань, ул. Гагарина, д. 37</address>
+			<account>4070281091000287444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Утварь Мастер»</name>
+			<fullName>ООО «Утварь Мастер»</fullName>
+			<inn>7702887925</inn>
+			<kpp>770201001</kpp>
+			<okpo>10288164</okpo>
+			<address>105971, г. Иваново, ул. Ленина, д. 42</address>
+			<account>4070281081000287481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Ресторан Хоум»</name>
+			<fullName>ООО «Ресторан Хоум»</fullName>
+			<inn>7702889295</inn>
+			<kpp>770201001</kpp>
+			<okpo>10288261</okpo>
+			<address>106062, г. Москва, ул. Советская, д. 47</address>
+			<account>4070281071000287518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «УралПосуда»</name>
+			<fullName>ООО «УралПосуда»</fullName>
+			<inn>7702890660</inn>
+			<kpp>770201001</kpp>
+			<okpo>10288358</okpo>
+			<address>106153, г. Казань, ул. Мира, д. 52</address>
+			<account>4070281061000287555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Шеф Посуда»</name>
+			<fullName>ООО «Шеф Посуда»</fullName>
+			<inn>7702892033</inn>
+			<kpp>770201001</kpp>
+			<okpo>10288455</okpo>
+			<address>106244, г. Самара, пр-кт Победы, д. 57</address>
+			<account>4070281051000287592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Нержавейка Хоум»</name>
+			<fullName>ООО «Нержавейка Хоум»</fullName>
+			<inn>7702893407</inn>
+			<kpp>770201001</kpp>
+			<okpo>10288552</okpo>
+			<address>106335, г. Ярославль, ул. Садовая, д. 62</address>
+			<account>4070281041000287629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Крышка Универсал»</name>
+			<fullName>ООО «Крышка Универсал»</fullName>
+			<inn>7702894778</inn>
+			<kpp>770201001</kpp>
+			<okpo>10288649</okpo>
+			<address>106426, г. Нижний Новгород, ул. Гагарина, д. 67</address>
+			<account>4070281031000287666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 43 по г. Москве</name>
+			<fullName>ИФНС России № 43 по г. Москве</fullName>
+			<inn>7743100287</inn>
+			<kpp>774301001</kpp>
+			<okpo>10288746</okpo>
+			<address>109387, г. Москва, ул. Люблинская, д. 113</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-251" account="41.01" net="129985.00" vat="25997.00" gross="155982.00">
+			<line ref="g1" qty="67" price="367" amount="24589" vat="4917.80">Кастрюля «Дом» 3 л</line>
+			<line ref="g2" qty="38" price="657" amount="24966" vat="4993.20">Сковорода «Утро» 24 см</line>
+			<line ref="g3" qty="89" price="197" amount="17533" vat="3506.60">Ковш «Север» 1,5 л</line>
+			<line ref="g4" qty="45" price="527" amount="23715" vat="4743.00">Набор «Кухня» 5 пр.</line>
+			<line ref="g5" qty="26" price="1507" amount="39182" vat="7836.40">Миска стальная 2 л</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-255" account="41.01" net="138640.00" vat="27728.00" gross="166368.00">
+			<line ref="g1" qty="68" price="387" amount="26316" vat="5263.20">Кастрюля «Дом» 3 л</line>
+			<line ref="g2" qty="39" price="677" amount="26403" vat="5280.60">Сковорода «Утро» 24 см</line>
+			<line ref="g3" qty="90" price="217" amount="19530" vat="3906.00">Ковш «Север» 1,5 л</line>
+			<line ref="g4" qty="46" price="547" amount="25162" vat="5032.40">Набор «Кухня» 5 пр.</line>
+			<line ref="g5" qty="27" price="1527" amount="41229" vat="8245.80">Миска стальная 2 л</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-258" account="41.01" net="147495.00" vat="29499.00" gross="176994.00">
+			<line ref="g1" qty="69" price="407" amount="28083" vat="5616.60">Кастрюля «Дом» 3 л</line>
+			<line ref="g2" qty="40" price="697" amount="27880" vat="5576.00">Сковорода «Утро» 24 см</line>
+			<line ref="g3" qty="91" price="237" amount="21567" vat="4313.40">Ковш «Север» 1,5 л</line>
+			<line ref="g4" qty="47" price="567" amount="26649" vat="5329.80">Набор «Кухня» 5 пр.</line>
+			<line ref="g5" qty="28" price="1547" amount="43316" vat="8663.20">Миска стальная 2 л</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-24" account="10.01" net="126753.00" vat="25350.60" gross="152103.60">
+			<line ref="m1" qty="177" price="397" amount="70269" vat="14053.80">Лист нержавеющий</line>
+			<line ref="m2" qty="218" price="157" amount="34226" vat="6845.20">Ручка бакелитовая</line>
+			<line ref="m3" qty="39" price="257" amount="10023" vat="2004.60">Клёпка стальная</line>
+			<line ref="m4" qty="70" price="97" amount="6790" vat="1358.00">Покрытие антипригарное</line>
+			<line ref="m5" qty="121" price="45" amount="5445" vat="1089.00">Уплотнитель силиконовый</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="70">Лист нержавеющий</line>
+				<line ref="m2" qty="87">Ручка бакелитовая</line>
+				<line ref="m3" qty="15">Клёпка стальная</line>
+				<line ref="m4" qty="28">Покрытие антипригарное</line>
+				<line ref="m5" qty="48">Уплотнитель силиконовый</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-26" account="10.01" net="140306.00" vat="28061.20" gross="168367.20">
+			<line ref="m1" qty="178" price="417" amount="74226" vat="14845.20">Лист нержавеющий</line>
+			<line ref="m2" qty="219" price="177" amount="38763" vat="7752.60">Ручка бакелитовая</line>
+			<line ref="m3" qty="40" price="277" amount="11080" vat="2216.00">Клёпка стальная</line>
+			<line ref="m4" qty="71" price="117" amount="8307" vat="1661.40">Покрытие антипригарное</line>
+			<line ref="m5" qty="122" price="65" amount="7930" vat="1586.00">Уплотнитель силиконовый</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="80">Лист нержавеющий</line>
+				<line ref="m2" qty="98">Ручка бакелитовая</line>
+				<line ref="m3" qty="18">Клёпка стальная</line>
+				<line ref="m4" qty="31">Покрытие антипригарное</line>
+				<line ref="m5" qty="54">Уплотнитель силиконовый</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-29" account="10.01" net="154059.00" vat="30811.80" gross="184870.80">
+			<line ref="m1" qty="179" price="437" amount="78223" vat="15644.60">Лист нержавеющий</line>
+			<line ref="m2" qty="220" price="197" amount="43340" vat="8668.00">Ручка бакелитовая</line>
+			<line ref="m3" qty="41" price="297" amount="12177" vat="2435.40">Клёпка стальная</line>
+			<line ref="m4" qty="72" price="137" amount="9864" vat="1972.80">Покрытие антипригарное</line>
+			<line ref="m5" qty="123" price="85" amount="10455" vat="2091.00">Уплотнитель силиконовый</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="89">Лист нержавеющий</line>
+				<line ref="m2" qty="110">Ручка бакелитовая</line>
+				<line ref="m3" qty="20">Клёпка стальная</line>
+				<line ref="m4" qty="36">Покрытие антипригарное</line>
+				<line ref="m5" qty="61">Уплотнитель силиконовый</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="292466.25" vatIncluded="48744.38">
+			<line ref="g1" qty="67" purchasePrice="367" retailPrice="825.75" amount="55325.25" vat="9220.88">Кастрюля «Дом» 3 л</line>
+			<line ref="g2" qty="38" purchasePrice="657" retailPrice="1478.25" amount="56173.50" vat="9362.25">Сковорода «Утро» 24 см</line>
+			<line ref="g3" qty="89" purchasePrice="197" retailPrice="443.25" amount="39449.25" vat="6574.88">Ковш «Север» 1,5 л</line>
+			<line ref="g4" qty="45" purchasePrice="527" retailPrice="1185.75" amount="53358.75" vat="8893.12">Набор «Кухня» 5 пр.</line>
+			<line ref="g5" qty="26" purchasePrice="1507" retailPrice="3390.75" amount="88159.50" vat="14693.25">Миска стальная 2 л</line>
+		</sale>
+		<sale day="3" hour="18" amount="311940.00" vatIncluded="51990.00">
+			<line ref="g1" qty="68" purchasePrice="387" retailPrice="870.75" amount="59211.00" vat="9868.50">Кастрюля «Дом» 3 л</line>
+			<line ref="g2" qty="39" purchasePrice="677" retailPrice="1523.25" amount="59406.75" vat="9901.12">Сковорода «Утро» 24 см</line>
+			<line ref="g3" qty="90" purchasePrice="217" retailPrice="488.25" amount="43942.50" vat="7323.75">Ковш «Север» 1,5 л</line>
+			<line ref="g4" qty="46" purchasePrice="547" retailPrice="1230.75" amount="56614.50" vat="9435.75">Набор «Кухня» 5 пр.</line>
+			<line ref="g5" qty="27" purchasePrice="1527" retailPrice="3435.75" amount="92765.25" vat="15460.88">Миска стальная 2 л</line>
+		</sale>
+		<sale day="4" hour="18" amount="331863.75" vatIncluded="55310.62">
+			<line ref="g1" qty="69" purchasePrice="407" retailPrice="915.75" amount="63186.75" vat="10531.12">Кастрюля «Дом» 3 л</line>
+			<line ref="g2" qty="40" purchasePrice="697" retailPrice="1568.25" amount="62730.00" vat="10455.00">Сковорода «Утро» 24 см</line>
+			<line ref="g3" qty="91" purchasePrice="237" retailPrice="533.25" amount="48525.75" vat="8087.62">Ковш «Север» 1,5 л</line>
+			<line ref="g4" qty="47" purchasePrice="567" retailPrice="1275.75" amount="59960.25" vat="9993.38">Набор «Кухня» 5 пр.</line>
+			<line ref="g5" qty="28" purchasePrice="1547" retailPrice="3480.75" amount="97461.00" vat="16243.50">Миска стальная 2 л</line>
+		</sale>
+		<deposit day="4" hour="19" amount="936270.00" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="50000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="40000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="75000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="30000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="7000" spent="2188.80" returned="4811.20">
+			<line ref="o1" qty="32" price="57" amount="1824" vat="364.80">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="15000" spent="12538.80" returned="2461.20">
+			<line ref="o2" qty="27" price="387" amount="10449" vat="2089.80">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="15000" spent="11368.80" returned="3631.20">
+			<line ref="o3" qty="22" price="407" amount="8954" vat="1790.80">Бумага А4</line>
+			<line ref="o1" qty="10" price="52" amount="520" vat="104.00">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="42">Клей-карандаш</line>
+			<line ref="o2" qty="27">Степлер</line>
+			<line ref="o3" qty="22">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="20" plannedPrice="7000" amount="140000">Набор кастрюль «Семейный»</line>
+				<line ref="p2" qty="11" plannedPrice="3400" amount="37400">Сковорода премиум «Сталь»</line>
+				<line ref="p3" qty="9" plannedPrice="5600" amount="50400">Казан «Кухня» 5 л</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Лист нержавеющий</line>
+				<line ref="m2" qty="25">Ручка бакелитовая</line>
+				<line ref="m3" qty="30">Клёпка стальная</line>
+				<line ref="m4" qty="35">Покрытие антипригарное</line>
+				<line ref="m5" qty="40">Уплотнитель силиконовый</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="137">Лист нержавеющий</line>
+				<line ref="m2" qty="168">Ручка бакелитовая</line>
+				<line ref="m3" qty="18">Клёпка стальная</line>
+				<line ref="m4" qty="41">Покрытие антипригарное</line>
+				<line ref="m5" qty="81">Уплотнитель силиконовый</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="138">Лист нержавеющий</line>
+				<line ref="m2" qty="169">Ручка бакелитовая</line>
+				<line ref="m3" qty="19">Клёпка стальная</line>
+				<line ref="m4" qty="42">Покрытие антипригарное</line>
+				<line ref="m5" qty="82">Уплотнитель силиконовый</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="20" price="7000" amount="140000" vat="28000">Набор кастрюль «Семейный»</line>
+		<line ref="p2" qty="11" price="3400" amount="37400" vat="7480">Сковорода премиум «Сталь»</line>
+		<line ref="p3" qty="9" price="5600" amount="50400" vat="10080">Казан «Кухня» 5 л</line>
+		<total net="227800.00" vat="45560.00" gross="273360.00"/>
+		<payment day="10" hour="18" purpose="Оплата за кухонную утварь"/>
+	</wholesale>
+	<vatPayment amount="29808" account="68.02" kbk="10310301000011000110" output="201605.00" input="171797.00"/>
+	<cheque series="ЧЕ 4003742" amount="30000" day="20" recipientTab="0000000012" recipient="Лобанов Макар Ильич" basis="Выдача на хозяйственные расходы"/>
+</dataset>

@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName></lastName>
+		<firstName></firstName>
+		<middleName></middleName>
+		<fullName></fullName>
+		<shortName></shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Каменный Дом</name>
+		<shortName>ООО «Каменный Дом»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Каменный Дом»</fullName>
+		<prefix>КД</prefix>
+		<activityProduction>Производство облицовочной плитки из натурального камня</activityProduction>
+		<activityRetail>Розничная торговля плиткой, бордюрами и мозаикой</activityRetail>
+		<inn>7704230116</inn>
+		<kpp>770401001</kpp>
+		<ogrn>1142377461071</ogrn>
+		<okpo>10423000</okpo>
+		<okato>45205743917</okato>
+		<okonh>10423</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087423101269</pfr>
+		<fss>774231000042296</fss>
+		<taxOfficeCode>7715</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 15 по г. Москве</taxOfficeName>
+		<legalAddress>109377, Москва г, ул. Академика Скрябина, дом № 5</legalAddress>
+		<actualAddress>109377, Москва г, ул. Академика Скрябина, дом № 5</actualAddress>
+		<phone>8-495-371-59-84</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281091000423000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName></fullName>
+		<inn>774230128616</inn>
+		<address>109377, Москва г, ул. Академика Скрябина, дом № 5</address>
+		<phone>8-495-371-59-84</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5300000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName></fullName>
+			<lastName></lastName>
+			<firstName></firstName>
+			<middleName></middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2004-04-10</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7791</identitySeries>
+			<identityNumber>749737</identityNumber>
+			<identityIssued>2024-04-01</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-033</identityDepartment>
+			<identityRegistered>2024-04-11</identityRegistered>
+			<snils>253-937-667 73</snils>
+			<salary>420000</salary>
+			<ndfl>54600</ndfl>
+			<net>365400</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Жданова Клавдия Павловна</fullName>
+			<lastName>Жданова</lastName>
+			<firstName>Клавдия</firstName>
+			<middleName>Павловна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1987-05-13</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7804</identitySeries>
+			<identityNumber>753308</identityNumber>
+			<identityIssued>2007-05-08</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-034</identityDepartment>
+			<identityRegistered>2007-05-18</identityRegistered>
+			<snils>270-960-698 80</snils>
+			<salary>125000</salary>
+			<ndfl>16250</ndfl>
+			<net>108750</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Захаров Фёдор Сергеевич</fullName>
+			<lastName>Захаров</lastName>
+			<firstName>Фёдор</firstName>
+			<middleName>Сергеевич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1994-06-16</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1617</identitySeries>
+			<identityNumber>756879</identityNumber>
+			<identityIssued>2014-06-15</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-035</identityDepartment>
+			<identityRegistered>2014-06-25</identityRegistered>
+			<snils>287-983-729 87</snils>
+			<salary>69000</salary>
+			<ndfl>8970</ndfl>
+			<net>60030</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Исаева Лилия Игоревна</fullName>
+			<lastName>Исаева</lastName>
+			<firstName>Лилия</firstName>
+			<middleName>Игоревна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1998-07-19</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3630</identitySeries>
+			<identityNumber>760450</identityNumber>
+			<identityIssued>2018-07-22</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-036</identityDepartment>
+			<identityRegistered>2018-07-28</identityRegistered>
+			<snils>304-106-760 94</snils>
+			<salary>60000</salary>
+			<ndfl>7800</ndfl>
+			<net>52200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Карпов Даниил Денисович</fullName>
+			<lastName>Карпов</lastName>
+			<firstName>Даниил</firstName>
+			<middleName>Денисович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1991-08-22</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5243</identitySeries>
+			<identityNumber>764021</identityNumber>
+			<identityIssued>2011-08-02</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-037</identityDepartment>
+			<identityRegistered>2011-08-12</identityRegistered>
+			<snils>321-129-791 11</snils>
+			<salary>63000</salary>
+			<ndfl>8190</ndfl>
+			<net>54810</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Лапина Валерия Олеговна</fullName>
+			<lastName>Лапина</lastName>
+			<firstName>Валерия</firstName>
+			<middleName>Олеговна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1991-09-25</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7656</identitySeries>
+			<identityNumber>767592</identityNumber>
+			<identityIssued>2011-09-09</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-038</identityDepartment>
+			<identityRegistered>2011-09-19</identityRegistered>
+			<snils>338-152-822 18</snils>
+			<salary>105000</salary>
+			<ndfl>13650</ndfl>
+			<net>91350</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Медведева Ангелина Андреевна</fullName>
+			<lastName>Медведева</lastName>
+			<firstName>Ангелина</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Камнетес</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1988-10-01</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7169</identitySeries>
+			<identityNumber>771163</identityNumber>
+			<identityIssued>2008-10-16</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-039</identityDepartment>
+			<identityRegistered>2008-10-26</identityRegistered>
+			<snils>355-175-853 25</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Новиков Кирилл Викторович</fullName>
+			<lastName>Новиков</lastName>
+			<firstName>Кирилл</firstName>
+			<middleName>Викторович</middleName>
+			<gender>мужской</gender>
+			<position>Камнетес</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>2000-11-04</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2382</identitySeries>
+			<identityNumber>774734</identityNumber>
+			<identityIssued>2020-11-23</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-040</identityDepartment>
+			<identityRegistered>2020-11-28</identityRegistered>
+			<snils>372-198-884 32</snils>
+			<salary>53000</salary>
+			<ndfl>6890</ndfl>
+			<net>46110</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Орлова Мирослава Романовна</fullName>
+			<lastName>Орлова</lastName>
+			<firstName>Мирослава</firstName>
+			<middleName>Романовна</middleName>
+			<gender>женский</gender>
+			<position>Шлифовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1985-12-07</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6395</identitySeries>
+			<identityNumber>778305</identityNumber>
+			<identityIssued>2005-12-03</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-041</identityDepartment>
+			<identityRegistered>2005-12-13</identityRegistered>
+			<snils>389-221-915 39</snils>
+			<salary>45000</salary>
+			<ndfl>5850</ndfl>
+			<net>39150</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Павлов Платон Евгеньевич</fullName>
+			<lastName>Павлов</lastName>
+			<firstName>Платон</firstName>
+			<middleName>Евгеньевич</middleName>
+			<gender>мужской</gender>
+			<position>Шлифовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1984-01-10</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3508</identitySeries>
+			<identityNumber>781876</identityNumber>
+			<identityIssued>2004-01-10</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-042</identityDepartment>
+			<identityRegistered>2004-01-20</identityRegistered>
+			<snils>406-244-946 46</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Родина Таисия Марковна</fullName>
+			<lastName>Родина</lastName>
+			<firstName>Таисия</firstName>
+			<middleName>Марковна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1996-02-13</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7721</identitySeries>
+			<identityNumber>785447</identityNumber>
+			<identityIssued>2016-02-17</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-043</identityDepartment>
+			<identityRegistered>2016-02-27</identityRegistered>
+			<snils>423-267-977 53</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Соколов Елисей Ильич</fullName>
+			<lastName>Соколов</lastName>
+			<firstName>Елисей</firstName>
+			<middleName>Ильич</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1999-03-16</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6934</identitySeries>
+			<identityNumber>789018</identityNumber>
+			<identityIssued>2019-03-24</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-044</identityDepartment>
+			<identityRegistered>2019-03-28</identityRegistered>
+			<snils>440-290-108 60</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Титова Агата Борисовна</fullName>
+			<lastName>Титова</lastName>
+			<firstName>Агата</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1993-04-19</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6247</identitySeries>
+			<identityNumber>792589</identityNumber>
+			<identityIssued>2013-04-04</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-045</identityDepartment>
+			<identityRegistered>2013-04-14</identityRegistered>
+			<snils>457-313-139 67</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Устинов Прохор Тихонович</fullName>
+			<lastName>Устинов</lastName>
+			<firstName>Прохор</firstName>
+			<middleName>Тихонович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1993-05-22</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6760</identitySeries>
+			<identityNumber>796160</identityNumber>
+			<identityIssued>2013-05-11</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-046</identityDepartment>
+			<identityRegistered>2013-05-21</identityRegistered>
+			<snils>474-336-170 74</snils>
+			<salary>40000</salary>
+			<ndfl>5200</ndfl>
+			<net>34800</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Фомина Кира Артёмовна</fullName>
+			<lastName>Фомина</lastName>
+			<firstName>Кира</firstName>
+			<middleName>Артёмовна</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1989-06-25</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3373</identitySeries>
+			<identityNumber>799731</identityNumber>
+			<identityIssued>2009-06-18</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-047</identityDepartment>
+			<identityRegistered>2009-06-28</identityRegistered>
+			<snils>491-359-201 81</snils>
+			<salary>42000</salary>
+			<ndfl>5460</ndfl>
+			<net>36540</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1265000</accrued>
+		<ndfl>164450</ndfl>
+		<net>1100550</net>
+		<pfrInsurance20>253000</pfrInsurance20>
+		<pfrAccumulative6>75900</pfrAccumulative6>
+		<fss29>36685</fss29>
+		<ffoms21>26565</ffoms21>
+		<tfoms3>37950</tfoms3>
+		<accident06>7590</accident06>
+		<department name="Дирекция">
+			<accrued>737000</accrued>
+			<ndfl>95810</ndfl>
+			<net>641190</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>301000</accrued>
+			<ndfl>39130</ndfl>
+			<net>261870</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>227000</accrued>
+			<ndfl>29510</ndfl>
+			<net>197490</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="м2">
+			<name>Плита известняковая</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="м2">
+			<name>Плита гранитная</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="кг">
+			<name>Клей плиточный</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="кг">
+			<name>Затирка швов</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="шт">
+			<name>Диск алмазный</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="м2">
+			<name>Подложка демпферная</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="шт">
+			<name>Упаковочная лента</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Плитка «Дом» 30×30</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Бордюр «Камень»</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Мозаика «Ритм»</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Набор «Облицовка»</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Плитка ступень</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Уголок каменный</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Плитка мини</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Комплект плитки «Семейный»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Мозаика премиум «Камень»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Бордюр коллекция «Дом»</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Плитка декор</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Вставка мозаика</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Карьер Гранит»</name>
+			<fullName>ООО «Карьер Гранит»</fullName>
+			<inn>7704231487</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423000</okpo>
+			<address>107191, г. Ярославль, ул. Ленина, д. 70</address>
+			<account>4070281081000423037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Камень Поволжья»</name>
+			<fullName>ООО «Камень Поволжья»</fullName>
+			<inn>7704232850</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423097</okpo>
+			<address>107282, г. Нижний Новгород, ул. Советская, д. 75</address>
+			<account>4070281071000423074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Клей Затирка»</name>
+			<fullName>ООО «Клей Затирка»</fullName>
+			<inn>7704234223</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423194</okpo>
+			<address>107373, г. Тула, ул. Мира, д. 80</address>
+			<account>4070281061000423111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Алмазный Диск»</name>
+			<fullName>ООО «Алмазный Диск»</fullName>
+			<inn>7704235594</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423291</okpo>
+			<address>107464, г. Воронеж, пр-кт Победы, д. 5</address>
+			<account>4070281051000423148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Северный Камень»</name>
+			<fullName>ООО «Северный Камень»</fullName>
+			<inn>7704236968</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423388</okpo>
+			<address>107555, г. Тверь, ул. Садовая, д. 10</address>
+			<account>4070281041000423185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Известняк Плита»</name>
+			<fullName>ООО «Известняк Плита»</fullName>
+			<inn>7704238330</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423485</okpo>
+			<address>107646, г. Рязань, ул. Гагарина, д. 15</address>
+			<account>4070281031000423222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Затирка Шов»</name>
+			<fullName>ООО «Затирка Шов»</fullName>
+			<inn>7704239704</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423582</okpo>
+			<address>107737, г. Иваново, ул. Ленина, д. 20</address>
+			<account>4070281021000423259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Плитка Камень»</name>
+			<fullName>ООО «Плитка Камень»</fullName>
+			<inn>7704241076</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423679</okpo>
+			<address>107828, г. Москва, ул. Советская, д. 25</address>
+			<account>4070281011000423296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Бордюр Маркет»</name>
+			<fullName>ООО «Бордюр Маркет»</fullName>
+			<inn>7704242440</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423776</okpo>
+			<address>107919, г. Казань, ул. Мира, д. 30</address>
+			<account>4070281001000423333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашний Камень»</name>
+			<fullName>ООО «Домашний Камень»</fullName>
+			<inn>7704243813</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423873</okpo>
+			<address>108010, г. Самара, пр-кт Победы, д. 35</address>
+			<account>4070281091000423370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Ступень»</name>
+			<fullName>ООО «Ступень»</fullName>
+			<inn>7704245183</inn>
+			<kpp>770401001</kpp>
+			<okpo>10423970</okpo>
+			<address>108101, г. Ярославль, ул. Садовая, д. 40</address>
+			<account>4070281081000423407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Декор Плитка»</name>
+			<fullName>ООО «Декор Плитка»</fullName>
+			<inn>7704246557</inn>
+			<kpp>770401001</kpp>
+			<okpo>10424067</okpo>
+			<address>108192, г. Нижний Новгород, ул. Гагарина, д. 45</address>
+			<account>4070281071000423444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Камнеобработка»</name>
+			<fullName>ООО «Камнеобработка»</fullName>
+			<inn>7704247920</inn>
+			<kpp>770401001</kpp>
+			<okpo>10424164</okpo>
+			<address>108283, г. Тула, ул. Ленина, д. 50</address>
+			<account>4070281061000423481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Облицовка Про»</name>
+			<fullName>ООО «Облицовка Про»</fullName>
+			<inn>7704249290</inn>
+			<kpp>770401001</kpp>
+			<okpo>10424261</okpo>
+			<address>108374, г. Воронеж, ул. Советская, д. 55</address>
+			<account>4070281051000423518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «УралПлитка»</name>
+			<fullName>ООО «УралПлитка»</fullName>
+			<inn>7704250666</inn>
+			<kpp>770401001</kpp>
+			<okpo>10424358</okpo>
+			<address>108465, г. Тверь, ул. Мира, д. 60</address>
+			<account>4070281041000423555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Мозаика Арт»</name>
+			<fullName>ООО «Мозаика Арт»</fullName>
+			<inn>7704252039</inn>
+			<kpp>770401001</kpp>
+			<okpo>10424455</okpo>
+			<address>108556, г. Рязань, пр-кт Победы, д. 65</address>
+			<account>4070281031000423592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Гранит Хоум»</name>
+			<fullName>ООО «Гранит Хоум»</fullName>
+			<inn>7704253402</inn>
+			<kpp>770401001</kpp>
+			<okpo>10424552</okpo>
+			<address>108647, г. Иваново, ул. Садовая, д. 70</address>
+			<account>4070281021000423629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Фасад Камень»</name>
+			<fullName>ООО «Фасад Камень»</fullName>
+			<inn>7704254773</inn>
+			<kpp>770401001</kpp>
+			<okpo>10424649</okpo>
+			<address>108738, г. Москва, ул. Гагарина, д. 75</address>
+			<account>4070281011000423666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 15 по г. Москве</name>
+			<fullName>ИФНС России № 15 по г. Москве</fullName>
+			<inn>7715100423</inn>
+			<kpp>771501001</kpp>
+			<okpo>10424746</okpo>
+			<address>127018, г. Москва, ул. Сущевский Вал, д. 31</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-237" account="41.01" net="133279.00" vat="26655.80" gross="159934.80">
+			<line ref="g1" qty="70" price="403" amount="28210" vat="5642.00">Плитка «Дом» 30×30</line>
+			<line ref="g2" qty="41" price="663" amount="27183" vat="5436.60">Бордюр «Камень»</line>
+			<line ref="g3" qty="92" price="203" amount="18676" vat="3735.20">Мозаика «Ритм»</line>
+			<line ref="g4" qty="48" price="563" amount="27024" vat="5404.80">Набор «Облицовка»</line>
+			<line ref="g5" qty="22" price="1463" amount="32186" vat="6437.20">Плитка ступень</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-241" account="41.01" net="138053.00" vat="27610.60" gross="165663.60">
+			<line ref="g1" qty="71" price="423" amount="30033" vat="6006.60">Плитка «Дом» 30×30</line>
+			<line ref="g2" qty="42" price="683" amount="28686" vat="5737.20">Бордюр «Камень»</line>
+			<line ref="g3" qty="93" price="223" amount="20739" vat="4147.80">Мозаика «Ритм»</line>
+			<line ref="g4" qty="42" price="583" amount="24486" vat="4897.20">Набор «Облицовка»</line>
+			<line ref="g5" qty="23" price="1483" amount="34109" vat="6821.80">Плитка ступень</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-244" account="41.01" net="145267.00" vat="29053.40" gross="174320.40">
+			<line ref="g1" qty="72" price="443" amount="31896" vat="6379.20">Плитка «Дом» 30×30</line>
+			<line ref="g2" qty="43" price="703" amount="30229" vat="6045.80">Бордюр «Камень»</line>
+			<line ref="g3" qty="87" price="243" amount="21141" vat="4228.20">Мозаика «Ритм»</line>
+			<line ref="g4" qty="43" price="603" amount="25929" vat="5185.80">Набор «Облицовка»</line>
+			<line ref="g5" qty="24" price="1503" amount="36072" vat="7214.40">Плитка ступень</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-20" account="10.01" net="142605.00" vat="28521.00" gross="171126.00">
+			<line ref="m1" qty="180" price="433" amount="77940" vat="15588.00">Плита известняковая</line>
+			<line ref="m2" qty="221" price="173" amount="38233" vat="7646.60">Плита гранитная</line>
+			<line ref="m3" qty="42" price="263" amount="11046" vat="2209.20">Клей плиточный</line>
+			<line ref="m4" qty="73" price="113" amount="8249" vat="1649.80">Затирка швов</line>
+			<line ref="m5" qty="117" price="61" amount="7137" vat="1427.40">Диск алмазный</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="72">Плита известняковая</line>
+				<line ref="m2" qty="88">Плита гранитная</line>
+				<line ref="m3" qty="16">Клей плиточный</line>
+				<line ref="m4" qty="29">Затирка швов</line>
+				<line ref="m5" qty="46">Диск алмазный</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-22" account="10.01" net="155477.00" vat="31095.40" gross="186572.40">
+			<line ref="m1" qty="181" price="453" amount="81993" vat="16398.60">Плита известняковая</line>
+			<line ref="m2" qty="222" price="193" amount="42846" vat="8569.20">Плита гранитная</line>
+			<line ref="m3" qty="43" price="283" amount="12169" vat="2433.80">Клей плиточный</line>
+			<line ref="m4" qty="67" price="133" amount="8911" vat="1782.20">Затирка швов</line>
+			<line ref="m5" qty="118" price="81" amount="9558" vat="1911.60">Диск алмазный</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="81">Плита известняковая</line>
+				<line ref="m2" qty="99">Плита гранитная</line>
+				<line ref="m3" qty="19">Клей плиточный</line>
+				<line ref="m4" qty="30">Затирка швов</line>
+				<line ref="m5" qty="53">Диск алмазный</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-25" account="10.01" net="167219.00" vat="33443.80" gross="200662.80">
+			<line ref="m1" qty="182" price="473" amount="86086" vat="17217.20">Плита известняковая</line>
+			<line ref="m2" qty="223" price="213" amount="47499" vat="9499.80">Плита гранитная</line>
+			<line ref="m3" qty="37" price="303" amount="11211" vat="2242.20">Клей плиточный</line>
+			<line ref="m4" qty="68" price="153" amount="10404" vat="2080.80">Затирка швов</line>
+			<line ref="m5" qty="119" price="101" amount="12019" vat="2403.80">Диск алмазный</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="91">Плита известняковая</line>
+				<line ref="m2" qty="111">Плита гранитная</line>
+				<line ref="m3" qty="18">Клей плиточный</line>
+				<line ref="m4" qty="34">Затирка швов</line>
+				<line ref="m5" qty="59">Диск алмазный</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="299877.75" vatIncluded="49979.62">
+			<line ref="g1" qty="70" purchasePrice="403" retailPrice="906.75" amount="63472.50" vat="10578.75">Плитка «Дом» 30×30</line>
+			<line ref="g2" qty="41" purchasePrice="663" retailPrice="1491.75" amount="61161.75" vat="10193.62">Бордюр «Камень»</line>
+			<line ref="g3" qty="92" purchasePrice="203" retailPrice="456.75" amount="42021.00" vat="7003.50">Мозаика «Ритм»</line>
+			<line ref="g4" qty="48" purchasePrice="563" retailPrice="1266.75" amount="60804.00" vat="10134.00">Набор «Облицовка»</line>
+			<line ref="g5" qty="22" purchasePrice="1463" retailPrice="3291.75" amount="72418.50" vat="12069.75">Плитка ступень</line>
+		</sale>
+		<sale day="3" hour="18" amount="310619.25" vatIncluded="51769.88">
+			<line ref="g1" qty="71" purchasePrice="423" retailPrice="951.75" amount="67574.25" vat="11262.38">Плитка «Дом» 30×30</line>
+			<line ref="g2" qty="42" purchasePrice="683" retailPrice="1536.75" amount="64543.50" vat="10757.25">Бордюр «Камень»</line>
+			<line ref="g3" qty="93" purchasePrice="223" retailPrice="501.75" amount="46662.75" vat="7777.12">Мозаика «Ритм»</line>
+			<line ref="g4" qty="42" purchasePrice="583" retailPrice="1311.75" amount="55093.50" vat="9182.25">Набор «Облицовка»</line>
+			<line ref="g5" qty="23" purchasePrice="1483" retailPrice="3336.75" amount="76745.25" vat="12790.88">Плитка ступень</line>
+		</sale>
+		<sale day="4" hour="18" amount="326850.75" vatIncluded="54475.14">
+			<line ref="g1" qty="72" purchasePrice="443" retailPrice="996.75" amount="71766.00" vat="11961.00">Плитка «Дом» 30×30</line>
+			<line ref="g2" qty="43" purchasePrice="703" retailPrice="1581.75" amount="68015.25" vat="11335.88">Бордюр «Камень»</line>
+			<line ref="g3" qty="87" purchasePrice="243" retailPrice="546.75" amount="47567.25" vat="7927.88">Мозаика «Ритм»</line>
+			<line ref="g4" qty="43" purchasePrice="603" retailPrice="1356.75" amount="58340.25" vat="9723.38">Набор «Облицовка»</line>
+			<line ref="g5" qty="24" purchasePrice="1503" retailPrice="3381.75" amount="81162.00" vat="13527.00">Плитка ступень</line>
+		</sale>
+		<deposit day="4" hour="19" amount="937347.75" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="55000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="40000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="65000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="35000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="7000" spent="2098.80" returned="4901.20">
+			<line ref="o1" qty="33" price="53" amount="1749" vat="349.80">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="13000" spent="10294.80" returned="2705.20">
+			<line ref="o2" qty="23" price="373" amount="8579" vat="1715.80">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="15000" spent="11866.80" returned="3133.20">
+			<line ref="o3" qty="22" price="423" amount="9306" vat="1861.20">Бумага А4</line>
+			<line ref="o1" qty="11" price="53" amount="583" vat="116.60">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="44">Клей-карандаш</line>
+			<line ref="o2" qty="23">Степлер</line>
+			<line ref="o3" qty="22">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="18" plannedPrice="12800" amount="230400">Комплект плитки «Семейный»</line>
+				<line ref="p2" qty="11" plannedPrice="8900" amount="97900">Мозаика премиум «Камень»</line>
+				<line ref="p3" qty="9" plannedPrice="4500" amount="40500">Бордюр коллекция «Дом»</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Плита известняковая</line>
+				<line ref="m2" qty="25">Плита гранитная</line>
+				<line ref="m3" qty="30">Клей плиточный</line>
+				<line ref="m4" qty="35">Затирка швов</line>
+				<line ref="m5" qty="40">Диск алмазный</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="139">Плита известняковая</line>
+				<line ref="m2" qty="171">Плита гранитная</line>
+				<line ref="m3" qty="19">Клей плиточный</line>
+				<line ref="m4" qty="40">Затирка швов</line>
+				<line ref="m5" qty="78">Диск алмазный</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="140">Плита известняковая</line>
+				<line ref="m2" qty="172">Плита гранитная</line>
+				<line ref="m3" qty="20">Клей плиточный</line>
+				<line ref="m4" qty="40">Затирка швов</line>
+				<line ref="m5" qty="78">Диск алмазный</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="18" price="12800" amount="230400" vat="46080">Комплект плитки «Семейный»</line>
+		<line ref="p2" qty="11" price="8900" amount="97900" vat="19580">Мозаика премиум «Камень»</line>
+		<line ref="p3" qty="9" price="4500" amount="40500" vat="8100">Бордюр коллекция «Дом»</line>
+		<total net="368800.00" vat="73760.00" gross="442560.00"/>
+		<payment day="10" hour="18" purpose="Оплата за каменную плитку"/>
+	</wholesale>
+	<vatPayment amount="49561" account="68.02" kbk="10310301000011000110" output="229984.64" input="180423.40"/>
+	<cheque series="ЧЕ 4005518" amount="35000" day="20" recipientTab="0000000012" recipient="Соколов Елисей Ильич" basis="Выдача на хозяйственные расходы"/>
+</dataset>

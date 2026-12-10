@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName></lastName>
+		<firstName></firstName>
+		<middleName></middleName>
+		<fullName></fullName>
+		<shortName></shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Чайный Лист</name>
+		<shortName>ООО «Чайный Лист»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Чайный Лист»</fullName>
+		<prefix>ЧЛ</prefix>
+		<activityProduction>Производство чайных смесей и травяных купажей</activityProduction>
+		<activityRetail>Розничная торговля чаем, чайниками и кружками</activityRetail>
+		<inn>7702190010</inn>
+		<kpp>770201001</kpp>
+		<ogrn>1121977461033</ogrn>
+		<okpo>10219000</okpo>
+		<okato>45202973801</okato>
+		<okonh>10219</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087219100657</pfr>
+		<fss>772191000021898</fss>
+		<taxOfficeCode>7702</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 26 по г. Москве</taxOfficeName>
+		<legalAddress>105066, Москва г, ул. Нижняя Красносельская, дом № 12</legalAddress>
+		<actualAddress>105066, Москва г, ул. Нижняя Красносельская, дом № 12</actualAddress>
+		<phone>8-495-261-77-02</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281071000219000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName></fullName>
+		<inn>770021900655</inn>
+		<address>105066, Москва г, ул. Нижняя Красносельская, дом № 12</address>
+		<phone>8-495-261-77-02</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5300000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName></fullName>
+			<lastName></lastName>
+			<firstName></firstName>
+			<middleName></middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2004-04-07</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7723</identitySeries>
+			<identityNumber>934261</identityNumber>
+			<identityIssued>2024-04-10</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-069</identityDepartment>
+			<identityRegistered>2024-04-20</identityRegistered>
+			<snils>709-661-151 49</snils>
+			<salary>380000</salary>
+			<ndfl>49400</ndfl>
+			<net>330600</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Родионова Евгения Павловна</fullName>
+			<lastName>Родионова</lastName>
+			<firstName>Евгения</firstName>
+			<middleName>Павловна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1987-05-10</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7836</identitySeries>
+			<identityNumber>937832</identityNumber>
+			<identityIssued>2007-05-17</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-070</identityDepartment>
+			<identityRegistered>2007-05-27</identityRegistered>
+			<snils>726-684-182 56</snils>
+			<salary>130000</salary>
+			<ndfl>16900</ndfl>
+			<net>113100</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Афанасьев Константин Сергеевич</fullName>
+			<lastName>Афанасьев</lastName>
+			<firstName>Константин</firstName>
+			<middleName>Сергеевич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1994-06-13</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1649</identitySeries>
+			<identityNumber>941403</identityNumber>
+			<identityIssued>2014-06-24</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-071</identityDepartment>
+			<identityRegistered>2014-06-28</identityRegistered>
+			<snils>743-707-213 63</snils>
+			<salary>69000</salary>
+			<ndfl>8970</ndfl>
+			<net>60030</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Герасимова Надежда Игоревна</fullName>
+			<lastName>Герасимова</lastName>
+			<firstName>Надежда</firstName>
+			<middleName>Игоревна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1998-07-16</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3662</identitySeries>
+			<identityNumber>944974</identityNumber>
+			<identityIssued>2018-07-04</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-072</identityDepartment>
+			<identityRegistered>2018-07-14</identityRegistered>
+			<snils>760-730-244 70</snils>
+			<salary>60000</salary>
+			<ndfl>7800</ndfl>
+			<net>52200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Ермолаев Владислав Денисович</fullName>
+			<lastName>Ермолаев</lastName>
+			<firstName>Владислав</firstName>
+			<middleName>Денисович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1991-08-19</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5275</identitySeries>
+			<identityNumber>948545</identityNumber>
+			<identityIssued>2011-08-11</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-073</identityDepartment>
+			<identityRegistered>2011-08-21</identityRegistered>
+			<snils>777-753-275 77</snils>
+			<salary>63000</salary>
+			<ndfl>8190</ndfl>
+			<net>54810</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Зуева Снежана Олеговна</fullName>
+			<lastName>Зуева</lastName>
+			<firstName>Снежана</firstName>
+			<middleName>Олеговна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1991-09-22</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7688</identitySeries>
+			<identityNumber>952116</identityNumber>
+			<identityIssued>2011-09-18</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-074</identityDepartment>
+			<identityRegistered>2011-09-28</identityRegistered>
+			<snils>794-776-306 84</snils>
+			<salary>105000</salary>
+			<ndfl>13650</ndfl>
+			<net>91350</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Ильина Марина Андреевна</fullName>
+			<lastName>Ильина</lastName>
+			<firstName>Марина</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Купажист</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1988-10-25</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7101</identitySeries>
+			<identityNumber>955687</identityNumber>
+			<identityIssued>2008-10-25</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-075</identityDepartment>
+			<identityRegistered>2008-10-28</identityRegistered>
+			<snils>811-799-337 91</snils>
+			<salary>53000</salary>
+			<ndfl>6890</ndfl>
+			<net>46110</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Киселёв Руслан Викторович</fullName>
+			<lastName>Киселёв</lastName>
+			<firstName>Руслан</firstName>
+			<middleName>Викторович</middleName>
+			<gender>мужской</gender>
+			<position>Купажист</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>2000-11-01</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2314</identitySeries>
+			<identityNumber>959258</identityNumber>
+			<identityIssued>2020-11-05</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-076</identityDepartment>
+			<identityRegistered>2020-11-15</identityRegistered>
+			<snils>828-822-368 98</snils>
+			<salary>45000</salary>
+			<ndfl>5850</ndfl>
+			<net>39150</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Логинова Татьяна Романовна</fullName>
+			<lastName>Логинова</lastName>
+			<firstName>Татьяна</firstName>
+			<middleName>Романовна</middleName>
+			<gender>женский</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1985-12-04</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6327</identitySeries>
+			<identityNumber>962829</identityNumber>
+			<identityIssued>2005-12-12</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-077</identityDepartment>
+			<identityRegistered>2005-12-22</identityRegistered>
+			<snils>845-845-399 15</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Матвеев Богдан Евгеньевич</fullName>
+			<lastName>Матвеев</lastName>
+			<firstName>Богдан</firstName>
+			<middleName>Евгеньевич</middleName>
+			<gender>мужской</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1984-01-07</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3540</identitySeries>
+			<identityNumber>966400</identityNumber>
+			<identityIssued>2004-01-19</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-078</identityDepartment>
+			<identityRegistered>2004-01-28</identityRegistered>
+			<snils>862-868-430 22</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Нестерова Алёна Марковна</fullName>
+			<lastName>Нестерова</lastName>
+			<firstName>Алёна</firstName>
+			<middleName>Марковна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1996-02-10</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7753</identitySeries>
+			<identityNumber>969971</identityNumber>
+			<identityIssued>2016-02-26</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-079</identityDepartment>
+			<identityRegistered>2016-02-28</identityRegistered>
+			<snils>879-891-461 29</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Осипов Всеволод Ильич</fullName>
+			<lastName>Осипов</lastName>
+			<firstName>Всеволод</firstName>
+			<middleName>Ильич</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1999-03-13</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6966</identitySeries>
+			<identityNumber>973542</identityNumber>
+			<identityIssued>2019-03-06</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-080</identityDepartment>
+			<identityRegistered>2019-03-16</identityRegistered>
+			<snils>896-914-492 36</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Прохорова Елизавета Борисовна</fullName>
+			<lastName>Прохорова</lastName>
+			<firstName>Елизавета</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1993-04-16</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6279</identitySeries>
+			<identityNumber>977113</identityNumber>
+			<identityIssued>2013-04-13</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-081</identityDepartment>
+			<identityRegistered>2013-04-23</identityRegistered>
+			<snils>913-937-523 43</snils>
+			<salary>40000</salary>
+			<ndfl>5200</ndfl>
+			<net>34800</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Румянцев Михаил Тихонович</fullName>
+			<lastName>Румянцев</lastName>
+			<firstName>Михаил</firstName>
+			<middleName>Тихонович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1993-05-19</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6792</identitySeries>
+			<identityNumber>980684</identityNumber>
+			<identityIssued>2013-05-20</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-082</identityDepartment>
+			<identityRegistered>2013-05-28</identityRegistered>
+			<snils>930-960-554 50</snils>
+			<salary>42000</salary>
+			<ndfl>5460</ndfl>
+			<net>36540</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Степанова Варвара Артёмовна</fullName>
+			<lastName>Степанова</lastName>
+			<firstName>Варвара</firstName>
+			<middleName>Артёмовна</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1989-06-22</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3305</identitySeries>
+			<identityNumber>984255</identityNumber>
+			<identityIssued>2009-06-27</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-083</identityDepartment>
+			<identityRegistered>2009-06-28</identityRegistered>
+			<snils>947-983-585 57</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1226000</accrued>
+		<ndfl>159380</ndfl>
+		<net>1066620</net>
+		<pfrInsurance20>245200</pfrInsurance20>
+		<pfrAccumulative6>73560</pfrAccumulative6>
+		<fss29>35554</fss29>
+		<ffoms21>25746</ffoms21>
+		<tfoms3>36780</tfoms3>
+		<accident06>7356</accident06>
+		<department name="Дирекция">
+			<accrued>702000</accrued>
+			<ndfl>91260</ndfl>
+			<net>610740</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>299000</accrued>
+			<ndfl>38870</ndfl>
+			<net>260130</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>225000</accrued>
+			<ndfl>29250</ndfl>
+			<net>195750</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="кг">
+			<name>Чай чёрный листовой</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="кг">
+			<name>Чай зелёный</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="кг">
+			<name>Травы сушёные</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="шт">
+			<name>Упаковка фольгированная</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="шт">
+			<name>Этикетка бумажная</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="шт">
+			<name>Банка жестяная</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="м">
+			<name>Шпагат упаковочный</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Чай «Утро» 100 г</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Чайник фарфоровый</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Кружка «Заварка»</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Набор «Семейный чай»</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Чай травяной «Лес»</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Ситечко металлическое</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Подставка под чайник</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Купаж «Северный» 500 г</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Купаж «Семейный» 1 кг</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Подарочный набор «Лист»</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Чай пакетированный</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Пробник 50 г</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Плантация Юга»</name>
+			<fullName>ООО «Плантация Юга»</fullName>
+			<inn>7702190147</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219000</okpo>
+			<address>103723, г. Иваново, ул. Ленина, д. 18</address>
+			<account>4070281061000219037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Краснодарский Чай»</name>
+			<fullName>ООО «Краснодарский Чай»</fullName>
+			<inn>7702190281</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219097</okpo>
+			<address>103814, г. Москва, ул. Советская, д. 23</address>
+			<account>4070281051000219074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Травы Кавказа»</name>
+			<fullName>ООО «Травы Кавказа»</fullName>
+			<inn>7702190429</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219194</okpo>
+			<address>103905, г. Казань, ул. Мира, д. 28</address>
+			<account>4070281041000219111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Фольга Упак»</name>
+			<fullName>ООО «Фольга Упак»</fullName>
+			<inn>7702190556</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219291</okpo>
+			<address>103996, г. Самара, пр-кт Победы, д. 33</address>
+			<account>4070281031000219148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Северный Купаж»</name>
+			<fullName>ООО «Северный Купаж»</fullName>
+			<inn>7702190690</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219388</okpo>
+			<address>104087, г. Ярославль, ул. Садовая, д. 38</address>
+			<account>4070281021000219185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Лист Байховый»</name>
+			<fullName>ООО «Лист Байховый»</fullName>
+			<inn>7702190838</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219485</okpo>
+			<address>104178, г. Нижний Новгород, ул. Гагарина, д. 43</address>
+			<account>4070281011000219222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Этикетка Чая»</name>
+			<fullName>ООО «Этикетка Чая»</fullName>
+			<inn>7702190972</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219582</okpo>
+			<address>104269, г. Тула, ул. Ленина, д. 48</address>
+			<account>4070281001000219259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Чайный Дом»</name>
+			<fullName>ООО «Чайный Дом»</fullName>
+			<inn>7702191101</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219679</okpo>
+			<address>104360, г. Воронеж, ул. Советская, д. 53</address>
+			<account>4070281091000219296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Заварка Маркет»</name>
+			<fullName>ООО «Заварка Маркет»</fullName>
+			<inn>7702191246</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219776</okpo>
+			<address>104451, г. Тверь, ул. Мира, д. 58</address>
+			<account>4070281081000219333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашний Чайник»</name>
+			<fullName>ООО «Домашний Чайник»</fullName>
+			<inn>7702191380</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219873</okpo>
+			<address>104542, г. Рязань, пр-кт Победы, д. 63</address>
+			<account>4070281071000219370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Ситечко»</name>
+			<fullName>ООО «Ситечко»</fullName>
+			<inn>7702191510</inn>
+			<kpp>770201001</kpp>
+			<okpo>10219970</okpo>
+			<address>104633, г. Иваново, ул. Садовая, д. 68</address>
+			<account>4070281061000219407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Фарфор Чай»</name>
+			<fullName>ООО «Фарфор Чай»</fullName>
+			<inn>7702191655</inn>
+			<kpp>770201001</kpp>
+			<okpo>10220067</okpo>
+			<address>104724, г. Москва, ул. Гагарина, д. 73</address>
+			<account>4070281051000219444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Купажная»</name>
+			<fullName>ООО «Купажная»</fullName>
+			<inn>7702191790</inn>
+			<kpp>770201001</kpp>
+			<okpo>10220164</okpo>
+			<address>104815, г. Казань, ул. Ленина, д. 78</address>
+			<account>4070281041000219481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Дом Заварки»</name>
+			<fullName>ООО «Дом Заварки»</fullName>
+			<inn>7702191920</inn>
+			<kpp>770201001</kpp>
+			<okpo>10220261</okpo>
+			<address>104906, г. Самара, ул. Советская, д. 3</address>
+			<account>4070281031000219518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «СибЧай»</name>
+			<fullName>ООО «СибЧай»</fullName>
+			<inn>7702192063</inn>
+			<kpp>770201001</kpp>
+			<okpo>10220358</okpo>
+			<address>104997, г. Ярославль, ул. Мира, д. 8</address>
+			<account>4070281021000219555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Байховый»</name>
+			<fullName>ООО «Байховый»</fullName>
+			<inn>7702192200</inn>
+			<kpp>770201001</kpp>
+			<okpo>10220455</okpo>
+			<address>105088, г. Нижний Новгород, пр-кт Победы, д. 13</address>
+			<account>4070281011000219592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Заварочный Круг»</name>
+			<fullName>ООО «Заварочный Круг»</fullName>
+			<inn>7702192345</inn>
+			<kpp>770201001</kpp>
+			<okpo>10220552</okpo>
+			<address>105179, г. Тула, ул. Садовая, д. 18</address>
+			<account>4070281001000219629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Листопад Чай»</name>
+			<fullName>ООО «Листопад Чай»</fullName>
+			<inn>7702192472</inn>
+			<kpp>770201001</kpp>
+			<okpo>10220649</okpo>
+			<address>105270, г. Воронеж, ул. Гагарина, д. 23</address>
+			<account>4070281091000219666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 26 по г. Москве</name>
+			<fullName>ИФНС России № 26 по г. Москве</fullName>
+			<inn>7726100216</inn>
+			<kpp>772601001</kpp>
+			<okpo>10220746</okpo>
+			<address>117105, г. Москва, Варшавское шоссе, д. 39</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-233" account="41.01" net="145535.00" vat="29107.00" gross="174642.00">
+			<line ref="g1" qty="69" price="419" amount="28911" vat="5782.20">Чай «Утро» 100 г</line>
+			<line ref="g2" qty="40" price="679" amount="27160" vat="5432.00">Чайник фарфоровый</line>
+			<line ref="g3" qty="91" price="229" amount="20839" vat="4167.80">Кружка «Заварка»</line>
+			<line ref="g4" qty="47" price="579" amount="27213" vat="5442.60">Набор «Семейный чай»</line>
+			<line ref="g5" qty="28" price="1479" amount="41412" vat="8282.40">Чай травяной «Лес»</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-237" account="41.01" net="144027.00" vat="28805.40" gross="172832.40">
+			<line ref="g1" qty="70" price="439" amount="30730" vat="6146.00">Чай «Утро» 100 г</line>
+			<line ref="g2" qty="41" price="699" amount="28659" vat="5731.80">Чайник фарфоровый</line>
+			<line ref="g3" qty="92" price="249" amount="22908" vat="4581.60">Кружка «Заварка»</line>
+			<line ref="g4" qty="48" price="599" amount="28752" vat="5750.40">Набор «Семейный чай»</line>
+			<line ref="g5" qty="22" price="1499" amount="32978" vat="6595.60">Чай травяной «Лес»</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-240" account="41.01" net="148739.00" vat="29747.80" gross="178486.80">
+			<line ref="g1" qty="71" price="459" amount="32589" vat="6517.80">Чай «Утро» 100 г</line>
+			<line ref="g2" qty="42" price="719" amount="30198" vat="6039.60">Чайник фарфоровый</line>
+			<line ref="g3" qty="93" price="269" amount="25017" vat="5003.40">Кружка «Заварка»</line>
+			<line ref="g4" qty="42" price="619" amount="25998" vat="5199.60">Набор «Семейный чай»</line>
+			<line ref="g5" qty="23" price="1519" amount="34937" vat="6987.40">Чай травяной «Лес»</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-26" account="10.01" net="159629.00" vat="31925.80" gross="191554.80">
+			<line ref="m1" qty="179" price="449" amount="80371" vat="16074.20">Чай чёрный листовой</line>
+			<line ref="m2" qty="220" price="209" amount="45980" vat="9196.00">Чай зелёный</line>
+			<line ref="m3" qty="41" price="289" amount="11849" vat="2369.80">Травы сушёные</line>
+			<line ref="m4" qty="72" price="149" amount="10728" vat="2145.60">Упаковка фольгированная</line>
+			<line ref="m5" qty="123" price="87" amount="10701" vat="2140.20">Этикетка бумажная</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="71">Чай чёрный листовой</line>
+				<line ref="m2" qty="88">Чай зелёный</line>
+				<line ref="m3" qty="16">Травы сушёные</line>
+				<line ref="m4" qty="28">Упаковка фольгированная</line>
+				<line ref="m5" qty="49">Этикетка бумажная</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-28" account="10.01" net="172863.00" vat="34572.60" gross="207435.60">
+			<line ref="m1" qty="180" price="469" amount="84420" vat="16884.00">Чай чёрный листовой</line>
+			<line ref="m2" qty="221" price="229" amount="50609" vat="10121.80">Чай зелёный</line>
+			<line ref="m3" qty="42" price="309" amount="12978" vat="2595.60">Травы сушёные</line>
+			<line ref="m4" qty="73" price="169" amount="12337" vat="2467.40">Упаковка фольгированная</line>
+			<line ref="m5" qty="117" price="107" amount="12519" vat="2503.80">Этикетка бумажная</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="81">Чай чёрный листовой</line>
+				<line ref="m2" qty="99">Чай зелёный</line>
+				<line ref="m3" qty="18">Травы сушёные</line>
+				<line ref="m4" qty="32">Упаковка фольгированная</line>
+				<line ref="m5" qty="52">Этикетка бумажная</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-31" account="10.01" net="185583.00" vat="37116.60" gross="222699.60">
+			<line ref="m1" qty="181" price="489" amount="88509" vat="17701.80">Чай чёрный листовой</line>
+			<line ref="m2" qty="222" price="249" amount="55278" vat="11055.60">Чай зелёный</line>
+			<line ref="m3" qty="43" price="329" amount="14147" vat="2829.40">Травы сушёные</line>
+			<line ref="m4" qty="67" price="189" amount="12663" vat="2532.60">Упаковка фольгированная</line>
+			<line ref="m5" qty="118" price="127" amount="14986" vat="2997.20">Этикетка бумажная</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="90">Чай чёрный листовой</line>
+				<line ref="m2" qty="111">Чай зелёный</line>
+				<line ref="m3" qty="21">Травы сушёные</line>
+				<line ref="m4" qty="33">Упаковка фольгированная</line>
+				<line ref="m5" qty="59">Этикетка бумажная</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="327453.75" vatIncluded="54575.62">
+			<line ref="g1" qty="69" purchasePrice="419" retailPrice="942.75" amount="65049.75" vat="10841.62">Чай «Утро» 100 г</line>
+			<line ref="g2" qty="40" purchasePrice="679" retailPrice="1527.75" amount="61110.00" vat="10185.00">Чайник фарфоровый</line>
+			<line ref="g3" qty="91" purchasePrice="229" retailPrice="515.25" amount="46887.75" vat="7814.62">Кружка «Заварка»</line>
+			<line ref="g4" qty="47" purchasePrice="579" retailPrice="1302.75" amount="61229.25" vat="10204.88">Набор «Семейный чай»</line>
+			<line ref="g5" qty="28" purchasePrice="1479" retailPrice="3327.75" amount="93177.00" vat="15529.50">Чай травяной «Лес»</line>
+		</sale>
+		<sale day="3" hour="18" amount="324060.75" vatIncluded="54010.12">
+			<line ref="g1" qty="70" purchasePrice="439" retailPrice="987.75" amount="69142.50" vat="11523.75">Чай «Утро» 100 г</line>
+			<line ref="g2" qty="41" purchasePrice="699" retailPrice="1572.75" amount="64482.75" vat="10747.12">Чайник фарфоровый</line>
+			<line ref="g3" qty="92" purchasePrice="249" retailPrice="560.25" amount="51543.00" vat="8590.50">Кружка «Заварка»</line>
+			<line ref="g4" qty="48" purchasePrice="599" retailPrice="1347.75" amount="64692.00" vat="10782.00">Набор «Семейный чай»</line>
+			<line ref="g5" qty="22" purchasePrice="1499" retailPrice="3372.75" amount="74200.50" vat="12366.75">Чай травяной «Лес»</line>
+		</sale>
+		<sale day="4" hour="18" amount="334662.75" vatIncluded="55777.14">
+			<line ref="g1" qty="71" purchasePrice="459" retailPrice="1032.75" amount="73325.25" vat="12220.88">Чай «Утро» 100 г</line>
+			<line ref="g2" qty="42" purchasePrice="719" retailPrice="1617.75" amount="67945.50" vat="11324.25">Чайник фарфоровый</line>
+			<line ref="g3" qty="93" purchasePrice="269" retailPrice="605.25" amount="56288.25" vat="9381.38">Кружка «Заварка»</line>
+			<line ref="g4" qty="42" purchasePrice="619" retailPrice="1392.75" amount="58495.50" vat="9749.25">Набор «Семейный чай»</line>
+			<line ref="g5" qty="23" purchasePrice="1519" retailPrice="3417.75" amount="78608.25" vat="13101.38">Чай травяной «Лес»</line>
+		</sale>
+		<deposit day="4" hour="19" amount="986177.25" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="60000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="40000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="65000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="40000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="8000" spent="3229.20" returned="4770.80">
+			<line ref="o1" qty="39" price="69" amount="2691" vat="538.20">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="15000" spent="12841.20" returned="2158.80">
+			<line ref="o2" qty="29" price="369" amount="10701" vat="2140.20">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="13000" spent="9900.00" returned="3100.00">
+			<line ref="o3" qty="18" price="419" amount="7542" vat="1508.40">Бумага А4</line>
+			<line ref="o1" qty="12" price="59" amount="708" vat="141.60">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="51">Клей-карандаш</line>
+			<line ref="o2" qty="29">Степлер</line>
+			<line ref="o3" qty="18">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="18" plannedPrice="2200" amount="39600">Купаж «Северный» 500 г</line>
+				<line ref="p2" qty="11" plannedPrice="3600" amount="39600">Купаж «Семейный» 1 кг</line>
+				<line ref="p3" qty="9" plannedPrice="4900" amount="44100">Подарочный набор «Лист»</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Чай чёрный листовой</line>
+				<line ref="m2" qty="25">Чай зелёный</line>
+				<line ref="m3" qty="30">Травы сушёные</line>
+				<line ref="m4" qty="35">Упаковка фольгированная</line>
+				<line ref="m5" qty="40">Этикетка бумажная</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="139">Чай чёрный листовой</line>
+				<line ref="m2" qty="170">Чай зелёный</line>
+				<line ref="m3" qty="20">Травы сушёные</line>
+				<line ref="m4" qty="42">Упаковка фольгированная</line>
+				<line ref="m5" qty="79">Этикетка бумажная</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="139">Чай чёрный листовой</line>
+				<line ref="m2" qty="170">Чай зелёный</line>
+				<line ref="m3" qty="21">Травы сушёные</line>
+				<line ref="m4" qty="42">Упаковка фольгированная</line>
+				<line ref="m5" qty="79">Этикетка бумажная</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="18" price="2200" amount="39600" vat="7920">Купаж «Северный» 500 г</line>
+		<line ref="p2" qty="11" price="3600" amount="39600" vat="7920">Купаж «Семейный» 1 кг</line>
+		<line ref="p3" qty="9" price="4900" amount="44100" vat="8820">Подарочный набор «Лист»</line>
+		<total net="123300.00" vat="24660.00" gross="147960.00"/>
+		<payment day="10" hour="18" purpose="Оплата за чайные смеси"/>
+	</wholesale>
+	<vatPayment amount="6581" account="68.02" kbk="10310301000011000110" output="189022.88" input="195603.60"/>
+	<cheque series="ЧЕ 4002854" amount="40000" day="20" recipientTab="0000000012" recipient="Осипов Всеволод Ильич" basis="Выдача на хозяйственные расходы"/>
+</dataset>

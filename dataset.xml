@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName>Овсянников</lastName>
+		<firstName>Артём</firstName>
+		<middleName>Юрьевич</middleName>
+		<fullName>Овсянников Артём Юрьевич</fullName>
+		<shortName>Овсянников А.Ю.</shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Северный Лён</name>
+		<shortName>ООО «Северный Лён»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Северный Лён»</fullName>
+		<prefix>СЛ</prefix>
+		<activityProduction>Производство комплектов постельного белья из льняных и бязевых тканей</activityProduction>
+		<activityRetail>Розничная торговля махровыми полотенцами, халатами и ковриками для ванной</activityRetail>
+		<inn>7743812051</inn>
+		<kpp>774301001</kpp>
+		<ogrn>1187746123454</ogrn>
+		<okpo>45821367</okpo>
+		<okato>45286585000</okato>
+		<okonh>17120</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087108034521</pfr>
+		<fss>770845612378901</fss>
+		<taxOfficeCode>7743</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 43 по г. Москве</taxOfficeName>
+		<legalAddress>117420, Москва г, ул. Намёткина, дом № 14</legalAddress>
+		<actualAddress>117420, Москва г, ул. Намёткина, дом № 14</actualAddress>
+		<phone>8-495-120-47-83</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>40702810538000021476</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName>Овсянников Артём Юрьевич</fullName>
+		<inn>774381205630</inn>
+		<address>117420, Москва г, ул. Намёткина, дом № 14</address>
+		<phone>8-495-120-47-83</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5500000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName>Овсянников Артём Юрьевич</fullName>
+			<lastName>Овсянников</lastName>
+			<firstName>Артём</firstName>
+			<middleName>Юрьевич</middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2004-05-15</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>4524</identitySeries>
+			<identityNumber>183746</identityNumber>
+			<identityIssued>2024-05-22</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-018</identityDepartment>
+			<identityRegistered>2024-06-04</identityRegistered>
+			<snils>142-583-671 69</snils>
+			<salary>400000</salary>
+			<ndfl>52000</ndfl>
+			<net>348000</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Сорокина Вера Павловна</fullName>
+			<lastName>Сорокина</lastName>
+			<firstName>Вера</firstName>
+			<middleName>Павловна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1986-02-17</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>4006</identitySeries>
+			<identityNumber>294851</identityNumber>
+			<identityIssued>2006-03-01</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-042</identityDepartment>
+			<identityRegistered>2006-03-20</identityRegistered>
+			<snils>153-204-986 46</snils>
+			<salary>120000</salary>
+			<ndfl>15600</ndfl>
+			<net>104400</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Ершов Кирилл Денисович</fullName>
+			<lastName>Ершов</lastName>
+			<firstName>Кирилл</firstName>
+			<middleName>Денисович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1994-11-03</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>9214</identitySeries>
+			<identityNumber>305962</identityNumber>
+			<identityIssued>2014-11-18</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-027</identityDepartment>
+			<identityRegistered>2014-12-03</identityRegistered>
+			<snils>167-845-210 00</snils>
+			<salary>65000</salary>
+			<ndfl>8450</ndfl>
+			<net>56550</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Лапина Ольга Игоревна</fullName>
+			<lastName>Лапина</lastName>
+			<firstName>Ольга</firstName>
+			<middleName>Игоревна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1997-06-21</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2017</identitySeries>
+			<identityNumber>416073</identityNumber>
+			<identityIssued>2017-07-05</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-015</identityDepartment>
+			<identityRegistered>2017-07-24</identityRegistered>
+			<snils>174-390-652 85</snils>
+			<salary>58000</salary>
+			<ndfl>7540</ndfl>
+			<net>50460</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Носов Глеб Артёмович</fullName>
+			<lastName>Носов</lastName>
+			<firstName>Глеб</firstName>
+			<middleName>Артёмович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1991-09-08</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2211</identitySeries>
+			<identityNumber>527184</identityNumber>
+			<identityIssued>2011-09-21</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-033</identityDepartment>
+			<identityRegistered>2011-10-06</identityRegistered>
+			<snils>186-027-413 69</snils>
+			<salary>72000</salary>
+			<ndfl>9360</ndfl>
+			<net>62640</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Захарова Милана Олеговна</fullName>
+			<lastName>Захарова</lastName>
+			<firstName>Милана</firstName>
+			<middleName>Олеговна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1990-01-29</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7810</identitySeries>
+			<identityNumber>638295</identityNumber>
+			<identityIssued>2010-02-11</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-008</identityDepartment>
+			<identityRegistered>2010-03-02</identityRegistered>
+			<snils>190-548-726 93</snils>
+			<salary>95000</salary>
+			<ndfl>12350</ndfl>
+			<net>82650</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Пахомова Нина Васильевна</fullName>
+			<lastName>Пахомова</lastName>
+			<firstName>Нина</firstName>
+			<middleName>Васильевна</middleName>
+			<gender>женский</gender>
+			<position>Швея</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1988-04-12</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7108</identitySeries>
+			<identityNumber>749306</identityNumber>
+			<identityIssued>2008-04-28</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-021</identityDepartment>
+			<identityRegistered>2008-05-16</identityRegistered>
+			<snils>203-671-845 50</snils>
+			<salary>52000</salary>
+			<ndfl>6760</ndfl>
+			<net>45240</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Кудрявцева Алина Сергеевна</fullName>
+			<lastName>Кудрявцева</lastName>
+			<firstName>Алина</firstName>
+			<middleName>Сергеевна</middleName>
+			<gender>женский</gender>
+			<position>Швея</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>1999-12-02</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>0319</identitySeries>
+			<identityNumber>850417</identityNumber>
+			<identityIssued>2019-12-17</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-054</identityDepartment>
+			<identityRegistered>2020-01-09</identityRegistered>
+			<snils>214-806-937 65</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Фомин Степан Ильич</fullName>
+			<lastName>Фомин</lastName>
+			<firstName>Степан</firstName>
+			<middleName>Ильич</middleName>
+			<gender>мужской</gender>
+			<position>Закройщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1985-07-19</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3605</identitySeries>
+			<identityNumber>961528</identityNumber>
+			<identityIssued>2005-08-02</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-016</identityDepartment>
+			<identityRegistered>2005-08-19</identityRegistered>
+			<snils>225-173-860 57</snils>
+			<salary>55000</salary>
+			<ndfl>7150</ndfl>
+			<net>47850</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Баранова Тамара Петровна</fullName>
+			<lastName>Баранова</lastName>
+			<firstName>Тамара</firstName>
+			<middleName>Петровна</middleName>
+			<gender>женский</gender>
+			<position>Швея</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1983-03-25</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1903</identitySeries>
+			<identityNumber>172639</identityNumber>
+			<identityIssued>2003-04-09</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-011</identityDepartment>
+			<identityRegistered>2003-04-28</identityRegistered>
+			<snils>236-490-178 77</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Синицына Дарья Романовна</fullName>
+			<lastName>Синицына</lastName>
+			<firstName>Дарья</firstName>
+			<middleName>Романовна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1996-08-14</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>4516</identitySeries>
+			<identityNumber>283740</identityNumber>
+			<identityIssued>2016-08-26</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-063</identityDepartment>
+			<identityRegistered>2016-09-09</identityRegistered>
+			<snils>247-815-309 89</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Громов Назар Евгеньевич</fullName>
+			<lastName>Громов</lastName>
+			<firstName>Назар</firstName>
+			<middleName>Евгеньевич</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1998-10-30</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2818</identitySeries>
+			<identityNumber>394851</identityNumber>
+			<identityIssued>2018-11-13</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-019</identityDepartment>
+			<identityRegistered>2018-11-29</identityRegistered>
+			<snils>258-036-421 69</snils>
+			<salary>42000</salary>
+			<ndfl>5460</ndfl>
+			<net>36540</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Кожевникова Лидия Марковна</fullName>
+			<lastName>Кожевникова</lastName>
+			<firstName>Лидия</firstName>
+			<middleName>Марковна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1993-05-06</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6113</identitySeries>
+			<identityNumber>405962</identityNumber>
+			<identityIssued>2013-05-20</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-007</identityDepartment>
+			<identityRegistered>2013-06-05</identityRegistered>
+			<snils>269-147-532 04</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Устинов Тихон Борисович</fullName>
+			<lastName>Устинов</lastName>
+			<firstName>Тихон</firstName>
+			<middleName>Борисович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1992-01-11</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6612</identitySeries>
+			<identityNumber>516073</identityNumber>
+			<identityIssued>2012-01-25</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-014</identityDepartment>
+			<identityRegistered>2012-02-10</identityRegistered>
+			<snils>270-258-643 71</snils>
+			<salary>40000</salary>
+			<ndfl>5200</ndfl>
+			<net>34800</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Мельникова Зоя Андреевна</fullName>
+			<lastName>Мельникова</lastName>
+			<firstName>Зоя</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1989-11-27</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1709</identitySeries>
+			<identityNumber>627184</identityNumber>
+			<identityIssued>2009-12-10</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-022</identityDepartment>
+			<identityRegistered>2009-12-28</identityRegistered>
+			<snils>281-369-754 06</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1235000</accrued>
+		<ndfl>160550</ndfl>
+		<net>1074450</net>
+		<pfrInsurance20>247000</pfrInsurance20>
+		<pfrAccumulative6>74100</pfrAccumulative6>
+		<fss29>35815</fss29>
+		<ffoms21>25935</ffoms21>
+		<tfoms3>37050</tfoms3>
+		<accident06>7410</accident06>
+		<department name="Дирекция">
+			<accrued>715000</accrued>
+			<ndfl>92950</ndfl>
+			<net>622050</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>296000</accrued>
+			<ndfl>38480</ndfl>
+			<net>257520</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>224000</accrued>
+			<ndfl>29120</ndfl>
+			<net>194880</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="м">
+			<name>Ткань льняная</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="м">
+			<name>Ткань бязевая</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="кг">
+			<name>Синтепон</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="шт">
+			<name>Нитки швейные</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="шт">
+			<name>Пуговица бельевая</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="м">
+			<name>Лента отделочная</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="м">
+			<name>Кружево хлопковое</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Полотенце махровое «Речной бриз» 50×90</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Полотенце банное «Волжский край» 70×140</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Полотенце для рук «Лён и хлопок»</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Коврик для ванной «Тёплый пол»</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Халат махровый «Домашний»</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Тапочки махровые «Домашние»</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Салфетка махровая «Чайная»</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Комплект постельного белья «Семейный лён»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Комплект постельного белья «Двуспальный»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Комплект постельного белья «Евро»</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Наволочка льняная 50×70</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Пододеяльник льняной полутораспальный</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Ткацкая слобода»</name>
+			<fullName>ООО «Ткацкая слобода»</fullName>
+			<inn>7705123406</inn>
+			<kpp>770501001</kpp>
+			<okpo>38421567</okpo>
+			<address>127055, г. Москва, ул. Бутырский Вал, д. 22</address>
+			<account>40702810338000011017</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Льнокомбинат Поволжья»</name>
+			<fullName>ООО «Льнокомбинат Поволжья»</fullName>
+			<inn>5260456700</inn>
+			<kpp>526001001</kpp>
+			<okpo>51227834</okpo>
+			<address>603000, г. Нижний Новгород, ул. Рождественская, д. 18</address>
+			<account>40702810629000022034</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Пряжа и холст»</name>
+			<fullName>ООО «Пряжа и холст»</fullName>
+			<inn>3702458904</inn>
+			<kpp>370201001</kpp>
+			<okpo>44719025</okpo>
+			<address>153000, г. Иваново, ул. Батурина, д. 9</address>
+			<account>40702810917000033058</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Фурнитура Швейная»</name>
+			<fullName>ООО «Фурнитура Швейная»</fullName>
+			<inn>7728451202</inn>
+			<kpp>772801001</kpp>
+			<okpo>62033481</okpo>
+			<address>109029, г. Москва, ул. Скотопрогонная, д. 31</address>
+			<account>40702810238000044071</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Ивановский Текстиль»</name>
+			<fullName>ООО «Ивановский Текстиль»</fullName>
+			<inn>3702678106</inn>
+			<kpp>370201001</kpp>
+			<okpo>33890126</okpo>
+			<address>153002, г. Иваново, пр-кт Ленина, д. 44</address>
+			<account>40702810529000055086</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Костромской Лён»</name>
+			<fullName>ООО «Костромской Лён»</fullName>
+			<inn>4401123409</inn>
+			<kpp>440101001</kpp>
+			<okpo>27564093</okpo>
+			<address>156000, г. Кострома, ул. Советская, д. 6</address>
+			<account>40702810817000066014</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Нижегородские Нити»</name>
+			<fullName>ООО «Нижегородские Нити»</fullName>
+			<inn>5260789107</inn>
+			<kpp>526001001</kpp>
+			<okpo>80917264</okpo>
+			<address>603001, г. Нижний Новгород, ул. Ильинская, д. 27</address>
+			<account>40702810138000077029</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Махра Опт»</name>
+			<fullName>ООО «Махра Опт»</fullName>
+			<inn>7710457806</inn>
+			<kpp>771001001</kpp>
+			<okpo>15678230</okpo>
+			<address>115114, г. Москва, ул. Летниковская, д. 11</address>
+			<account>40702810438000081042</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Текстиль Региона»</name>
+			<fullName>ООО «Текстиль Региона»</fullName>
+			<inn>7604125608</inn>
+			<kpp>760401001</kpp>
+			<okpo>69342017</okpo>
+			<address>150000, г. Ярославль, ул. Свободы, д. 15</address>
+			<account>40702810729000091067</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашний Текстиль Снаб»</name>
+			<fullName>ООО «Домашний Текстиль Снаб»</fullName>
+			<inn>5024127809</inn>
+			<kpp>502401001</kpp>
+			<okpo>27481506</okpo>
+			<address>140100, г. Раменское, ул. Михалевича, д. 4</address>
+			<account>40702810017000102073</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «ОптПолотенце»</name>
+			<fullName>ООО «ОптПолотенце»</fullName>
+			<inn>7715678904</inn>
+			<kpp>771501001</kpp>
+			<okpo>84125639</okpo>
+			<address>127018, г. Москва, ул. Складочная, д. 1</address>
+			<account>40702810338000113088</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Банный Двор»</name>
+			<fullName>ООО «Банный Двор»</fullName>
+			<inn>7801674501</inn>
+			<kpp>780101001</kpp>
+			<okpo>36509821</okpo>
+			<address>191186, г. Санкт-Петербург, ул. Казанская, д. 8</address>
+			<account>40702810629000124095</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Лавка Полотна»</name>
+			<fullName>ООО «Лавка Полотна»</fullName>
+			<inn>7726345801</inn>
+			<kpp>772601001</kpp>
+			<okpo>91827364</okpo>
+			<address>117105, г. Москва, Варшавское шоссе, д. 37</address>
+			<account>40702810917000135016</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Бельё и Дом»</name>
+			<fullName>ООО «Бельё и Дом»</fullName>
+			<inn>7731456708</inn>
+			<kpp>773101001</kpp>
+			<okpo>15263748</okpo>
+			<address>121059, г. Москва, ул. Киевская, д. 19</address>
+			<account>40702810238000146028</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Спальня Опт»</name>
+			<fullName>ООО «Спальня Опт»</fullName>
+			<inn>5406123404</inn>
+			<kpp>540601001</kpp>
+			<okpo>70615283</okpo>
+			<address>630099, г. Новосибирск, ул. Ленина, д. 12</address>
+			<account>40702810529000157034</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Домашний Комплект»</name>
+			<fullName>ООО «Домашний Комплект»</fullName>
+			<inn>1657128908</inn>
+			<kpp>165701001</kpp>
+			<okpo>42908175</okpo>
+			<address>420111, г. Казань, ул. Баумана, д. 30</address>
+			<account>40702810817000168047</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Льняной Ряд»</name>
+			<fullName>ООО «Льняной Ряд»</fullName>
+			<inn>7602456107</inn>
+			<kpp>760201001</kpp>
+			<okpo>58374620</okpo>
+			<address>150040, г. Ярославль, ул. Некрасова, д. 21</address>
+			<account>40702810138000179052</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Постель и К»</name>
+			<fullName>ООО «Постель и К»</fullName>
+			<inn>5262345700</inn>
+			<kpp>526201001</kpp>
+			<okpo>26749105</okpo>
+			<address>603005, г. Нижний Новгород, ул. Белинского, д. 16</address>
+			<account>40702810429000180069</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 43 по г. Москве</name>
+			<fullName>ИФНС России № 43 по г. Москве</fullName>
+			<inn>7743123407</inn>
+			<kpp>774301001</kpp>
+			<okpo>33445566</okpo>
+			<address>109387, г. Москва, ул. Люблинская, д. 113</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-214" account="41.01" net="147800.00" vat="29560.00" gross="177360.00">
+			<line ref="g1" qty="80" price="340" amount="27200" vat="5440.00">Полотенце махровое «Речной бриз» 50×90</line>
+			<line ref="g2" qty="40" price="680" amount="27200" vat="5440.00">Полотенце банное «Волжский край» 70×140</line>
+			<line ref="g3" qty="100" price="200" amount="20000" vat="4000.00">Полотенце для рук «Лён и хлопок»</line>
+			<line ref="g4" qty="50" price="520" amount="26000" vat="5200.00">Коврик для ванной «Тёплый пол»</line>
+			<line ref="g5" qty="30" price="1580" amount="47400" vat="9480.00">Халат махровый «Домашний»</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-218" account="41.01" net="153300.00" vat="30660.00" gross="183960.00">
+			<line ref="g1" qty="50" price="360" amount="18000" vat="3600.00">Полотенце махровое «Речной бриз» 50×90</line>
+			<line ref="g2" qty="55" price="700" amount="38500" vat="7700.00">Полотенце банное «Волжский край» 70×140</line>
+			<line ref="g3" qty="35" price="220" amount="7700" vat="1540.00">Полотенце для рук «Лён и хлопок»</line>
+			<line ref="g4" qty="45" price="540" amount="24300" vat="4860.00">Коврик для ванной «Тёплый пол»</line>
+			<line ref="g5" qty="40" price="1620" amount="64800" vat="12960.00">Халат махровый «Домашний»</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-221" account="41.01" net="103260.00" vat="20652.00" gross="123912.00">
+			<line ref="g1" qty="70" price="320" amount="22400" vat="4480.00">Полотенце махровое «Речной бриз» 50×90</line>
+			<line ref="g2" qty="30" price="660" amount="19800" vat="3960.00">Полотенце банное «Волжский край» 70×140</line>
+			<line ref="g3" qty="80" price="200" amount="16000" vat="3200.00">Полотенце для рук «Лён и хлопок»</line>
+			<line ref="g4" qty="25" price="500" amount="12500" vat="2500.00">Коврик для ванной «Тёплый пол»</line>
+			<line ref="g5" qty="22" price="1480" amount="32560" vat="6512.00">Халат махровый «Домашний»</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-17" account="10.01" net="129200.00" vat="25840.00" gross="155040.00">
+			<line ref="m1" qty="200" price="380" amount="76000" vat="15200.00">Ткань льняная</line>
+			<line ref="m2" qty="250" price="140" amount="35000" vat="7000.00">Ткань бязевая</line>
+			<line ref="m3" qty="40" price="260" amount="10400" vat="2080.00">Синтепон</line>
+			<line ref="m4" qty="80" price="60" amount="4800" vat="960.00">Нитки швейные</line>
+			<line ref="m5" qty="150" price="20" amount="3000" vat="600.00">Пуговица бельевая</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="80">Ткань льняная</line>
+				<line ref="m2" qty="100">Ткань бязевая</line>
+				<line ref="m3" qty="15">Синтепон</line>
+				<line ref="m4" qty="30">Нитки швейные</line>
+				<line ref="m5" qty="60">Пуговица бельевая</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-19" account="10.01" net="72000.00" vat="14400.00" gross="86400.00">
+			<line ref="m1" qty="60" price="400" amount="24000" vat="4800.00">Ткань льняная</line>
+			<line ref="m2" qty="180" price="160" amount="28800" vat="5760.00">Ткань бязевая</line>
+			<line ref="m3" qty="50" price="280" amount="14000" vat="2800.00">Синтепон</line>
+			<line ref="m4" qty="40" price="80" amount="3200" vat="640.00">Нитки швейные</line>
+			<line ref="m5" qty="100" price="20" amount="2000" vat="400.00">Пуговица бельевая</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="40">Ткань льняная</line>
+				<line ref="m2" qty="90">Ткань бязевая</line>
+				<line ref="m3" qty="20">Синтепон</line>
+				<line ref="m4" qty="25">Нитки швейные</line>
+				<line ref="m5" qty="40">Пуговица бельевая</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-22" account="10.01" net="57000.00" vat="11400.00" gross="68400.00">
+			<line ref="m1" qty="90" price="360" amount="32400" vat="6480.00">Ткань льняная</line>
+			<line ref="m2" qty="70" price="140" amount="9800" vat="1960.00">Ткань бязевая</line>
+			<line ref="m3" qty="30" price="240" amount="7200" vat="1440.00">Синтепон</line>
+			<line ref="m4" qty="100" price="60" amount="6000" vat="1200.00">Нитки швейные</line>
+			<line ref="m5" qty="80" price="20" amount="1600" vat="320.00">Пуговица бельевая</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="50">Ткань льняная</line>
+				<line ref="m2" qty="40">Ткань бязевая</line>
+				<line ref="m3" qty="25">Синтепон</line>
+				<line ref="m4" qty="40">Нитки швейные</line>
+				<line ref="m5" qty="30">Пуговица бельевая</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="332550.00" vatIncluded="55425.00">
+			<line ref="g1" qty="80" purchasePrice="340" retailPrice="765.00" amount="61200.00" vat="10200.00">Полотенце махровое «Речной бриз» 50×90</line>
+			<line ref="g2" qty="40" purchasePrice="680" retailPrice="1530.00" amount="61200.00" vat="10200.00">Полотенце банное «Волжский край» 70×140</line>
+			<line ref="g3" qty="100" purchasePrice="200" retailPrice="450.00" amount="45000.00" vat="7500.00">Полотенце для рук «Лён и хлопок»</line>
+			<line ref="g4" qty="50" purchasePrice="520" retailPrice="1170.00" amount="58500.00" vat="9750.00">Коврик для ванной «Тёплый пол»</line>
+			<line ref="g5" qty="30" purchasePrice="1580" retailPrice="3555.00" amount="106650.00" vat="17775.00">Халат махровый «Домашний»</line>
+		</sale>
+		<sale day="3" hour="18" amount="344925.00" vatIncluded="57487.50">
+			<line ref="g1" qty="50" purchasePrice="360" retailPrice="810.00" amount="40500.00" vat="6750.00">Полотенце махровое «Речной бриз» 50×90</line>
+			<line ref="g2" qty="55" purchasePrice="700" retailPrice="1575.00" amount="86625.00" vat="14437.50">Полотенце банное «Волжский край» 70×140</line>
+			<line ref="g3" qty="35" purchasePrice="220" retailPrice="495.00" amount="17325.00" vat="2887.50">Полотенце для рук «Лён и хлопок»</line>
+			<line ref="g4" qty="45" purchasePrice="540" retailPrice="1215.00" amount="54675.00" vat="9112.50">Коврик для ванной «Тёплый пол»</line>
+			<line ref="g5" qty="40" purchasePrice="1620" retailPrice="3645.00" amount="145800.00" vat="24300.00">Халат махровый «Домашний»</line>
+		</sale>
+		<sale day="4" hour="18" amount="232335.00" vatIncluded="38722.50">
+			<line ref="g1" qty="70" purchasePrice="320" retailPrice="720.00" amount="50400.00" vat="8400.00">Полотенце махровое «Речной бриз» 50×90</line>
+			<line ref="g2" qty="30" purchasePrice="660" retailPrice="1485.00" amount="44550.00" vat="7425.00">Полотенце банное «Волжский край» 70×140</line>
+			<line ref="g3" qty="80" purchasePrice="200" retailPrice="450.00" amount="36000.00" vat="6000.00">Полотенце для рук «Лён и хлопок»</line>
+			<line ref="g4" qty="25" purchasePrice="500" retailPrice="1125.00" amount="28125.00" vat="4687.50">Коврик для ванной «Тёплый пол»</line>
+			<line ref="g5" qty="22" purchasePrice="1480" retailPrice="3330.00" amount="73260.00" vat="12210.00">Халат махровый «Домашний»</line>
+		</sale>
+		<deposit day="4" hour="19" amount="909810.00" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="45000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="30000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="55000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="25000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="12000" spent="2880.00" returned="9120.00">
+			<line ref="o1" qty="40" price="60" amount="2400" vat="480.00">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="16000" spent="12000.00" returned="4000.00">
+			<line ref="o2" qty="25" price="400" amount="10000" vat="2000.00">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="20000" spent="12240.00" returned="7760.00">
+			<line ref="o3" qty="20" price="480" amount="9600" vat="1920.00">Бумага А4</line>
+			<line ref="o1" qty="10" price="60" amount="600" vat="120.00">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="50">Клей-карандаш</line>
+			<line ref="o2" qty="25">Степлер</line>
+			<line ref="o3" qty="20">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="18" plannedPrice="4200" amount="75600">Комплект постельного белья «Семейный лён»</line>
+				<line ref="p2" qty="10" plannedPrice="6800" amount="68000">Комплект постельного белья «Двуспальный»</line>
+				<line ref="p3" qty="8" plannedPrice="8900" amount="71200">Комплект постельного белья «Евро»</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="70">Ткань льняная</line>
+				<line ref="m2" qty="40">Ткань бязевая</line>
+				<line ref="m3" qty="12">Синтепон</line>
+				<line ref="m4" qty="20">Нитки швейные</line>
+				<line ref="m5" qty="40">Пуговица бельевая</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="50">Ткань льняная</line>
+				<line ref="m2" qty="60">Ткань бязевая</line>
+				<line ref="m3" qty="10">Синтепон</line>
+				<line ref="m4" qty="15">Нитки швейные</line>
+				<line ref="m5" qty="30">Пуговица бельевая</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="25">Ткань льняная</line>
+				<line ref="m2" qty="30">Ткань бязевая</line>
+				<line ref="m3" qty="8">Синтепон</line>
+				<line ref="m4" qty="12">Нитки швейные</line>
+				<line ref="m5" qty="20">Пуговица бельевая</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="18" price="4200" amount="75600" vat="15120">Комплект постельного белья «Семейный лён»</line>
+		<line ref="p2" qty="10" price="6800" amount="68000" vat="13600">Комплект постельного белья «Двуспальный»</line>
+		<line ref="p3" qty="8" price="8900" amount="71200" vat="14240">Комплект постельного белья «Евро»</line>
+		<total net="214800.00" vat="42960.00" gross="257760.00"/>
+		<payment day="10" hour="18" purpose="Оплата за комплекты постельного белья"/>
+	</wholesale>
+	<vatPayment amount="57563" account="68.02" kbk="10310301000011000110" output="194595.00" input="137032.00"/>
+	<cheque series="ЧЕ 4819037" amount="25000" day="20" recipientTab="0000000012" recipient="Громов Назар Евгеньевич" basis="Выдача на хозяйственные расходы"/>
+</dataset>

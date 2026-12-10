@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName></lastName>
+		<firstName></firstName>
+		<middleName></middleName>
+		<fullName></fullName>
+		<shortName></shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Светлый Контур</name>
+		<shortName>ООО «Светлый Контур»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Светлый Контур»</fullName>
+		<prefix>СВ</prefix>
+		<activityProduction>Производство светодиодных светильников</activityProduction>
+		<activityRetail>Розничная торговля лампами, бра и настольными светильниками</activityRetail>
+		<inn>7702700013</inn>
+		<kpp>770201001</kpp>
+		<ogrn>1127077461048</ogrn>
+		<okpo>10270000</okpo>
+		<okato>45203666330</okato>
+		<okonh>10270</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087270100810</pfr>
+		<fss>772701000026997</fss>
+		<taxOfficeCode>7702</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 33 по г. Москве</taxOfficeName>
+		<legalAddress>111024, Москва г, ул. Энтузиастов, дом № 7</legalAddress>
+		<actualAddress>111024, Москва г, ул. Энтузиастов, дом № 7</actualAddress>
+		<phone>8-495-673-55-81</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281001000270000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName></fullName>
+		<inn>770027000837</inn>
+		<address>111024, Москва г, ул. Энтузиастов, дом № 7</address>
+		<phone>8-495-673-55-81</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5000000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName></fullName>
+			<lastName></lastName>
+			<firstName></firstName>
+			<middleName></middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2004-07-01</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7790</identitySeries>
+			<identityNumber>438130</identityNumber>
+			<identityIssued>2024-07-01</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-040</identityDepartment>
+			<identityRegistered>2024-07-11</identityRegistered>
+			<snils>370-730-730 10</snils>
+			<salary>410000</salary>
+			<ndfl>53300</ndfl>
+			<net>356700</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Хохлова Прасковья Николаевна</fullName>
+			<lastName>Хохлова</lastName>
+			<firstName>Прасковья</firstName>
+			<middleName>Николаевна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1987-08-04</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7803</identitySeries>
+			<identityNumber>441701</identityNumber>
+			<identityIssued>2007-08-08</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-041</identityDepartment>
+			<identityRegistered>2007-08-18</identityRegistered>
+			<snils>387-753-761 17</snils>
+			<salary>110000</salary>
+			<ndfl>14300</ndfl>
+			<net>95700</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Царев Аркадий Петрович</fullName>
+			<lastName>Царев</lastName>
+			<firstName>Аркадий</firstName>
+			<middleName>Петрович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1994-09-07</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1616</identitySeries>
+			<identityNumber>445272</identityNumber>
+			<identityIssued>2014-09-15</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-042</identityDepartment>
+			<identityRegistered>2014-09-25</identityRegistered>
+			<snils>404-776-792 24</snils>
+			<salary>66000</salary>
+			<ndfl>8580</ndfl>
+			<net>57420</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Черкасова Инесса Сергеевна</fullName>
+			<lastName>Черкасова</lastName>
+			<firstName>Инесса</firstName>
+			<middleName>Сергеевна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1998-10-10</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3629</identitySeries>
+			<identityNumber>448843</identityNumber>
+			<identityIssued>2018-10-22</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-043</identityDepartment>
+			<identityRegistered>2018-10-28</identityRegistered>
+			<snils>421-799-823 31</snils>
+			<salary>69000</salary>
+			<ndfl>8970</ndfl>
+			<net>60030</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Шаров Виталий Игоревич</fullName>
+			<lastName>Шаров</lastName>
+			<firstName>Виталий</firstName>
+			<middleName>Игоревич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1991-11-13</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5242</identitySeries>
+			<identityNumber>452414</identityNumber>
+			<identityIssued>2011-11-02</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-044</identityDepartment>
+			<identityRegistered>2011-11-12</identityRegistered>
+			<snils>438-822-854 38</snils>
+			<salary>60000</salary>
+			<ndfl>7800</ndfl>
+			<net>52200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Щеглова Майя Викторовна</fullName>
+			<lastName>Щеглова</lastName>
+			<firstName>Майя</firstName>
+			<middleName>Викторовна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1991-12-16</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7655</identitySeries>
+			<identityNumber>455985</identityNumber>
+			<identityIssued>2011-12-09</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-045</identityDepartment>
+			<identityRegistered>2011-12-19</identityRegistered>
+			<snils>455-845-885 45</snils>
+			<salary>100000</salary>
+			<ndfl>13000</ndfl>
+			<net>87000</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Юрченко Пелагея Андреевна</fullName>
+			<lastName>Юрченко</lastName>
+			<firstName>Пелагея</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Сборщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1988-01-19</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7168</identitySeries>
+			<identityNumber>459556</identityNumber>
+			<identityIssued>2008-01-16</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-046</identityDepartment>
+			<identityRegistered>2008-01-26</identityRegistered>
+			<snils>472-868-916 52</snils>
+			<salary>45000</salary>
+			<ndfl>5850</ndfl>
+			<net>39150</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Яшин Леонид Олегович</fullName>
+			<lastName>Яшин</lastName>
+			<firstName>Леонид</firstName>
+			<middleName>Олегович</middleName>
+			<gender>мужской</gender>
+			<position>Сборщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>2000-02-22</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2381</identitySeries>
+			<identityNumber>463127</identityNumber>
+			<identityIssued>2020-02-23</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-047</identityDepartment>
+			<identityRegistered>2020-02-28</identityRegistered>
+			<snils>489-891-947 59</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Авдеева Фаина Максимовна</fullName>
+			<lastName>Авдеева</lastName>
+			<firstName>Фаина</firstName>
+			<middleName>Максимовна</middleName>
+			<gender>женский</gender>
+			<position>Монтажник</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1985-03-25</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6394</identitySeries>
+			<identityNumber>466698</identityNumber>
+			<identityIssued>2005-03-03</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-048</identityDepartment>
+			<identityRegistered>2005-03-13</identityRegistered>
+			<snils>506-914-978 66</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Блинов Тимур Романович</fullName>
+			<lastName>Блинов</lastName>
+			<firstName>Тимур</firstName>
+			<middleName>Романович</middleName>
+			<gender>мужской</gender>
+			<position>Монтажник</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1984-04-01</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3507</identitySeries>
+			<identityNumber>470269</identityNumber>
+			<identityIssued>2004-04-10</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-049</identityDepartment>
+			<identityRegistered>2004-04-20</identityRegistered>
+			<snils>523-937-109 73</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Воронова Зинаида Евгеньевна</fullName>
+			<lastName>Воронова</lastName>
+			<firstName>Зинаида</firstName>
+			<middleName>Евгеньевна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1996-05-04</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7720</identitySeries>
+			<identityNumber>473840</identityNumber>
+			<identityIssued>2016-05-17</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-050</identityDepartment>
+			<identityRegistered>2016-05-27</identityRegistered>
+			<snils>540-960-140 80</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Григорьев Святослав Тихонович</fullName>
+			<lastName>Григорьев</lastName>
+			<firstName>Святослав</firstName>
+			<middleName>Тихонович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1999-06-07</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6933</identitySeries>
+			<identityNumber>477411</identityNumber>
+			<identityIssued>2019-06-24</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-051</identityDepartment>
+			<identityRegistered>2019-06-28</identityRegistered>
+			<snils>557-983-171 87</snils>
+			<salary>40000</salary>
+			<ndfl>5200</ndfl>
+			<net>34800</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Дроздова Стелла Борисовна</fullName>
+			<lastName>Дроздова</lastName>
+			<firstName>Стелла</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1993-07-10</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6246</identitySeries>
+			<identityNumber>480982</identityNumber>
+			<identityIssued>2013-07-04</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-052</identityDepartment>
+			<identityRegistered>2013-07-14</identityRegistered>
+			<snils>574-106-202 94</snils>
+			<salary>42000</salary>
+			<ndfl>5460</ndfl>
+			<net>36540</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Еремин Радомир Артёмович</fullName>
+			<lastName>Еремин</lastName>
+			<firstName>Радомир</firstName>
+			<middleName>Артёмович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1993-08-13</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6759</identitySeries>
+			<identityNumber>484553</identityNumber>
+			<identityIssued>2013-08-11</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-053</identityDepartment>
+			<identityRegistered>2013-08-21</identityRegistered>
+			<snils>591-129-233 11</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Журавлёва Милена Ильинична</fullName>
+			<lastName>Журавлёва</lastName>
+			<firstName>Милена</firstName>
+			<middleName>Ильинична</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1989-09-16</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3372</identitySeries>
+			<identityNumber>488124</identityNumber>
+			<identityIssued>2009-09-18</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-054</identityDepartment>
+			<identityRegistered>2009-09-28</identityRegistered>
+			<snils>608-152-264 18</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1228000</accrued>
+		<ndfl>159640</ndfl>
+		<net>1068360</net>
+		<pfrInsurance20>245600</pfrInsurance20>
+		<pfrAccumulative6>73680</pfrAccumulative6>
+		<fss29>35612</fss29>
+		<ffoms21>25788</ffoms21>
+		<tfoms3>36840</tfoms3>
+		<accident06>7368</accident06>
+		<department name="Дирекция">
+			<accrued>715000</accrued>
+			<ndfl>92950</ndfl>
+			<net>622050</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>292000</accrued>
+			<ndfl>37960</ndfl>
+			<net>254040</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>221000</accrued>
+			<ndfl>28730</ndfl>
+			<net>192270</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="шт">
+			<name>Плата светодиодная</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="шт">
+			<name>Драйвер питания</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="шт">
+			<name>Корпус алюминиевый</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="шт">
+			<name>Рассеиватель</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="м">
+			<name>Кабель монтажный</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="шт">
+			<name>Термопаста</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="шт">
+			<name>Клемма соединительная</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Лампа LED «Уют» 9 Вт</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Бра «Контур»</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Светильник настольный</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Набор «Дом Свет»</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Лента LED 5 м</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Пульт диммера</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Блок питания 12 В</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Светильник потолочный «Семейный»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Панель LED «Офис»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Прожектор «Контур»</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Спот точечный</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Люстра мини</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «ДиодТех»</name>
+			<fullName>ООО «ДиодТех»</fullName>
+			<inn>7702700140</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270000</okpo>
+			<address>104590, г. Москва, ул. Ленина, д. 11</address>
+			<account>4070281091000270037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Плата Волга»</name>
+			<fullName>ООО «Плата Волга»</fullName>
+			<inn>7702700285</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270097</okpo>
+			<address>104681, г. Казань, ул. Советская, д. 16</address>
+			<account>4070281081000270074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Драйвер Энерго»</name>
+			<fullName>ООО «Драйвер Энерго»</fullName>
+			<inn>7702700422</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270194</okpo>
+			<address>104772, г. Самара, ул. Мира, д. 21</address>
+			<account>4070281071000270111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Рассеиватель»</name>
+			<fullName>ООО «Рассеиватель»</fullName>
+			<inn>7702700550</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270291</okpo>
+			<address>104863, г. Ярославль, пр-кт Победы, д. 26</address>
+			<account>4070281061000270148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Северный Свет»</name>
+			<fullName>ООО «Северный Свет»</fullName>
+			<inn>7702700694</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270388</okpo>
+			<address>104954, г. Нижний Новгород, ул. Садовая, д. 31</address>
+			<account>4070281051000270185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Кабель Монтаж»</name>
+			<fullName>ООО «Кабель Монтаж»</fullName>
+			<inn>7702700831</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270485</okpo>
+			<address>105045, г. Тула, ул. Гагарина, д. 36</address>
+			<account>4070281041000270222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Клемма Контакт»</name>
+			<fullName>ООО «Клемма Контакт»</fullName>
+			<inn>7702700976</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270582</okpo>
+			<address>105136, г. Воронеж, ул. Ленина, д. 41</address>
+			<account>4070281031000270259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Световые Решения»</name>
+			<fullName>ООО «Световые Решения»</fullName>
+			<inn>7702701105</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270679</okpo>
+			<address>105227, г. Тверь, ул. Советская, д. 46</address>
+			<account>4070281021000270296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Лампа Маркет»</name>
+			<fullName>ООО «Лампа Маркет»</fullName>
+			<inn>7702701240</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270776</okpo>
+			<address>105318, г. Рязань, ул. Мира, д. 51</address>
+			<account>4070281011000270333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашний Свет»</name>
+			<fullName>ООО «Домашний Свет»</fullName>
+			<inn>7702701384</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270873</okpo>
+			<address>105409, г. Иваново, пр-кт Победы, д. 56</address>
+			<account>4070281001000270370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Лента LED»</name>
+			<fullName>ООО «Лента LED»</fullName>
+			<inn>7702701514</inn>
+			<kpp>770201001</kpp>
+			<okpo>10270970</okpo>
+			<address>105500, г. Москва, ул. Садовая, д. 61</address>
+			<account>4070281091000270407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Диммер»</name>
+			<fullName>ООО «Диммер»</fullName>
+			<inn>7702701659</inn>
+			<kpp>770201001</kpp>
+			<okpo>10271067</okpo>
+			<address>105591, г. Казань, ул. Гагарина, д. 66</address>
+			<account>4070281081000270444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «ЭлектроКомпонент»</name>
+			<fullName>ООО «ЭлектроКомпонент»</fullName>
+			<inn>7702701793</inn>
+			<kpp>770201001</kpp>
+			<okpo>10271164</okpo>
+			<address>105682, г. Самара, ул. Ленина, д. 71</address>
+			<account>4070281071000270481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «ЭлектроСвет»</name>
+			<fullName>ООО «ЭлектроСвет»</fullName>
+			<inn>7702701923</inn>
+			<kpp>770201001</kpp>
+			<okpo>10271261</okpo>
+			<address>105773, г. Ярославль, ул. Советская, д. 76</address>
+			<account>4070281061000270518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «СибСвет»</name>
+			<fullName>ООО «СибСвет»</fullName>
+			<inn>7702702067</inn>
+			<kpp>770201001</kpp>
+			<okpo>10271358</okpo>
+			<address>105864, г. Нижний Новгород, ул. Мира, д. 1</address>
+			<account>4070281051000270555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Потолок Свет»</name>
+			<fullName>ООО «Потолок Свет»</fullName>
+			<inn>7702702204</inn>
+			<kpp>770201001</kpp>
+			<okpo>10271455</okpo>
+			<address>105955, г. Тула, пр-кт Победы, д. 6</address>
+			<account>4070281041000270592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Прожектор НН»</name>
+			<fullName>ООО «Прожектор НН»</fullName>
+			<inn>7702702349</inn>
+			<kpp>770201001</kpp>
+			<okpo>10271552</okpo>
+			<address>106046, г. Воронеж, ул. Садовая, д. 11</address>
+			<account>4070281031000270629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Люстра Контур»</name>
+			<fullName>ООО «Люстра Контур»</fullName>
+			<inn>7702702476</inn>
+			<kpp>770201001</kpp>
+			<okpo>10271649</okpo>
+			<address>106137, г. Тверь, ул. Гагарина, д. 16</address>
+			<account>4070281021000270666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 33 по г. Москве</name>
+			<fullName>ИФНС России № 33 по г. Москве</fullName>
+			<inn>7733100270</inn>
+			<kpp>773301001</kpp>
+			<okpo>10271746</okpo>
+			<address>125362, г. Москва, ул. Свободы, д. 30</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-234" account="41.01" net="117840.00" vat="23568.00" gross="141408.00">
+			<line ref="g1" qty="71" price="350" amount="24850" vat="4970.00">Лампа LED «Уют» 9 Вт</line>
+			<line ref="g2" qty="42" price="600" amount="25200" vat="5040.00">Бра «Контур»</line>
+			<line ref="g3" qty="93" price="140" amount="13020" vat="2604.00">Светильник настольный</line>
+			<line ref="g4" qty="42" price="510" amount="21420" vat="4284.00">Набор «Дом Свет»</line>
+			<line ref="g5" qty="23" price="1450" amount="33350" vat="6670.00">Лента LED 5 м</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-238" account="41.01" net="125290.00" vat="25058.00" gross="150348.00">
+			<line ref="g1" qty="72" price="370" amount="26640" vat="5328.00">Лампа LED «Уют» 9 Вт</line>
+			<line ref="g2" qty="43" price="620" amount="26660" vat="5332.00">Бра «Контур»</line>
+			<line ref="g3" qty="87" price="160" amount="13920" vat="2784.00">Светильник настольный</line>
+			<line ref="g4" qty="43" price="530" amount="22790" vat="4558.00">Набор «Дом Свет»</line>
+			<line ref="g5" qty="24" price="1470" amount="35280" vat="7056.00">Лента LED 5 м</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-241" account="41.01" net="129440.00" vat="25888.00" gross="155328.00">
+			<line ref="g1" qty="73" price="390" amount="28470" vat="5694.00">Лампа LED «Уют» 9 Вт</line>
+			<line ref="g2" qty="37" price="640" amount="23680" vat="4736.00">Бра «Контур»</line>
+			<line ref="g3" qty="88" price="180" amount="15840" vat="3168.00">Светильник настольный</line>
+			<line ref="g4" qty="44" price="550" amount="24200" vat="4840.00">Набор «Дом Свет»</line>
+			<line ref="g5" qty="25" price="1490" amount="37250" vat="7450.00">Лента LED 5 м</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-17" account="10.01" net="107804.00" vat="21560.80" gross="129364.80">
+			<line ref="m1" qty="181" price="380" amount="68780" vat="13756.00">Плата светодиодная</line>
+			<line ref="m2" qty="222" price="120" amount="26640" vat="5328.00">Драйвер питания</line>
+			<line ref="m3" qty="43" price="200" amount="8600" vat="1720.00">Корпус алюминиевый</line>
+			<line ref="m4" qty="67" price="60" amount="4020" vat="804.00">Рассеиватель</line>
+			<line ref="m5" qty="118" price="-2" amount="-236" vat="-47.20">Кабель монтажный</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="72">Плата светодиодная</line>
+				<line ref="m2" qty="88">Драйвер питания</line>
+				<line ref="m3" qty="17">Корпус алюминиевый</line>
+				<line ref="m4" qty="26">Рассеиватель</line>
+				<line ref="m5" qty="47">Кабель монтажный</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-19" account="10.01" net="119742.00" vat="23948.40" gross="143690.40">
+			<line ref="m1" qty="182" price="400" amount="72800" vat="14560.00">Плата светодиодная</line>
+			<line ref="m2" qty="223" price="140" amount="31220" vat="6244.00">Драйвер питания</line>
+			<line ref="m3" qty="37" price="220" amount="8140" vat="1628.00">Корпус алюминиевый</line>
+			<line ref="m4" qty="68" price="80" amount="5440" vat="1088.00">Рассеиватель</line>
+			<line ref="m5" qty="119" price="18" amount="2142" vat="428.40">Кабель монтажный</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="81">Плата светодиодная</line>
+				<line ref="m2" qty="100">Драйвер питания</line>
+				<line ref="m3" qty="16">Корпус алюминиевый</line>
+				<line ref="m4" qty="30">Рассеиватель</line>
+				<line ref="m5" qty="53">Кабель монтажный</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-22" account="10.01" net="132160.00" vat="26432.00" gross="158592.00">
+			<line ref="m1" qty="183" price="420" amount="76860" vat="15372.00">Плата светодиодная</line>
+			<line ref="m2" qty="217" price="160" amount="34720" vat="6944.00">Драйвер питания</line>
+			<line ref="m3" qty="38" price="240" amount="9120" vat="1824.00">Корпус алюминиевый</line>
+			<line ref="m4" qty="69" price="100" amount="6900" vat="1380.00">Рассеиватель</line>
+			<line ref="m5" qty="120" price="38" amount="4560" vat="912.00">Кабель монтажный</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="91">Плата светодиодная</line>
+				<line ref="m2" qty="108">Драйвер питания</line>
+				<line ref="m3" qty="19">Корпус алюминиевый</line>
+				<line ref="m4" qty="34">Рассеиватель</line>
+				<line ref="m5" qty="60">Кабель монтажный</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="265140.00" vatIncluded="44190.00">
+			<line ref="g1" qty="71" purchasePrice="350" retailPrice="787.50" amount="55912.50" vat="9318.75">Лампа LED «Уют» 9 Вт</line>
+			<line ref="g2" qty="42" purchasePrice="600" retailPrice="1350.00" amount="56700.00" vat="9450.00">Бра «Контур»</line>
+			<line ref="g3" qty="93" purchasePrice="140" retailPrice="315.00" amount="29295.00" vat="4882.50">Светильник настольный</line>
+			<line ref="g4" qty="42" purchasePrice="510" retailPrice="1147.50" amount="48195.00" vat="8032.50">Набор «Дом Свет»</line>
+			<line ref="g5" qty="23" purchasePrice="1450" retailPrice="3262.50" amount="75037.50" vat="12506.25">Лента LED 5 м</line>
+		</sale>
+		<sale day="3" hour="18" amount="281902.50" vatIncluded="46983.75">
+			<line ref="g1" qty="72" purchasePrice="370" retailPrice="832.50" amount="59940.00" vat="9990.00">Лампа LED «Уют» 9 Вт</line>
+			<line ref="g2" qty="43" purchasePrice="620" retailPrice="1395.00" amount="59985.00" vat="9997.50">Бра «Контур»</line>
+			<line ref="g3" qty="87" purchasePrice="160" retailPrice="360.00" amount="31320.00" vat="5220.00">Светильник настольный</line>
+			<line ref="g4" qty="43" purchasePrice="530" retailPrice="1192.50" amount="51277.50" vat="8546.25">Набор «Дом Свет»</line>
+			<line ref="g5" qty="24" purchasePrice="1470" retailPrice="3307.50" amount="79380.00" vat="13230.00">Лента LED 5 м</line>
+		</sale>
+		<sale day="4" hour="18" amount="291240.00" vatIncluded="48540.00">
+			<line ref="g1" qty="73" purchasePrice="390" retailPrice="877.50" amount="64057.50" vat="10676.25">Лампа LED «Уют» 9 Вт</line>
+			<line ref="g2" qty="37" purchasePrice="640" retailPrice="1440.00" amount="53280.00" vat="8880.00">Бра «Контур»</line>
+			<line ref="g3" qty="88" purchasePrice="180" retailPrice="405.00" amount="35640.00" vat="5940.00">Светильник настольный</line>
+			<line ref="g4" qty="44" purchasePrice="550" retailPrice="1237.50" amount="54450.00" vat="9075.00">Набор «Дом Свет»</line>
+			<line ref="g5" qty="25" purchasePrice="1490" retailPrice="3352.50" amount="83812.50" vat="13968.75">Лента LED 5 м</line>
+		</sale>
+		<deposit day="4" hour="19" amount="838282.50" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="40000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="35000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="50000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="20000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="7000" spent="2160.00" returned="4840.00">
+			<line ref="o1" qty="30" price="60" amount="1800" vat="360.00">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="11000" spent="8880.00" returned="2120.00">
+			<line ref="o2" qty="20" price="370" amount="7400" vat="1480.00">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="15000" spent="11316.00" returned="3684.00">
+			<line ref="o3" qty="21" price="430" amount="9030" vat="1806.00">Бумага А4</line>
+			<line ref="o1" qty="8" price="50" amount="400" vat="80.00">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="38">Клей-карандаш</line>
+			<line ref="o2" qty="20">Степлер</line>
+			<line ref="o3" qty="21">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="15" plannedPrice="4800" amount="72000">Светильник потолочный «Семейный»</line>
+				<line ref="p2" qty="10" plannedPrice="3600" amount="36000">Панель LED «Офис»</line>
+				<line ref="p3" qty="8" plannedPrice="5200" amount="41600">Прожектор «Контур»</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Плата светодиодная</line>
+				<line ref="m2" qty="25">Драйвер питания</line>
+				<line ref="m3" qty="30">Корпус алюминиевый</line>
+				<line ref="m4" qty="35">Рассеиватель</line>
+				<line ref="m5" qty="40">Кабель монтажный</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="141">Плата светодиодная</line>
+				<line ref="m2" qty="170">Драйвер питания</line>
+				<line ref="m3" qty="18">Корпус алюминиевый</line>
+				<line ref="m4" qty="39">Рассеиватель</line>
+				<line ref="m5" qty="78">Кабель монтажный</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="141">Плата светодиодная</line>
+				<line ref="m2" qty="171">Драйвер питания</line>
+				<line ref="m3" qty="18">Корпус алюминиевый</line>
+				<line ref="m4" qty="40">Рассеиватель</line>
+				<line ref="m5" qty="79">Кабель монтажный</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="15" price="4800" amount="72000" vat="14400">Светильник потолочный «Семейный»</line>
+		<line ref="p2" qty="10" price="3600" amount="36000" vat="7200">Панель LED «Офис»</line>
+		<line ref="p3" qty="8" price="5200" amount="41600" vat="8320">Прожектор «Контур»</line>
+		<total net="149600.00" vat="29920.00" gross="179520.00"/>
+		<payment day="10" hour="18" purpose="Оплата за светодиодные светильники"/>
+	</wholesale>
+	<vatPayment amount="19453" account="68.02" kbk="10310301000011000110" output="169633.75" input="150181.20"/>
+	<cheque series="ЧЕ 4003520" amount="20000" day="20" recipientTab="0000000012" recipient="Григорьев Святослав Тихонович" basis="Выдача на хозяйственные расходы"/>
+</dataset>

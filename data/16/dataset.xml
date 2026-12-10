@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName></lastName>
+		<firstName></firstName>
+		<middleName></middleName>
+		<fullName></fullName>
+		<shortName></shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Бумажный Мост</name>
+		<shortName>ООО «Бумажный Мост»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Бумажный Мост»</fullName>
+		<prefix>БМ</prefix>
+		<activityProduction>Производство тетрадей и канцелярских блоков</activityProduction>
+		<activityRetail>Розничная торговля тетрадями, блокнотами и альбомами</activityRetail>
+		<inn>7703720118</inn>
+		<kpp>770301001</kpp>
+		<ogrn>1137277461067</ogrn>
+		<okpo>10372000</okpo>
+		<okato>45205051388</okato>
+		<okonh>10372</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087372101116</pfr>
+		<fss>773721000037196</fss>
+		<taxOfficeCode>7743</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 43 по г. Москве</taxOfficeName>
+		<legalAddress>111402, Москва г, ул. Вешняковская, дом № 27</legalAddress>
+		<actualAddress>111402, Москва г, ул. Вешняковская, дом № 27</actualAddress>
+		<phone>8-495-375-48-62</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281061000372000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName></fullName>
+		<inn>773720113381</inn>
+		<address>111402, Москва г, ул. Вешняковская, дом № 27</address>
+		<phone>8-495-375-48-62</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5000000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName></fullName>
+			<lastName></lastName>
+			<firstName></firstName>
+			<middleName></middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2004-01-16</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7724</identitySeries>
+			<identityNumber>345868</identityNumber>
+			<identityIssued>2024-01-10</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-062</identityDepartment>
+			<identityRegistered>2024-01-20</identityRegistered>
+			<snils>592-868-988 22</snils>
+			<salary>390000</salary>
+			<ndfl>50700</ndfl>
+			<net>339300</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Уткина Лариса Николаевна</fullName>
+			<lastName>Уткина</lastName>
+			<firstName>Лариса</firstName>
+			<middleName>Николаевна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1987-02-19</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7837</identitySeries>
+			<identityNumber>349439</identityNumber>
+			<identityIssued>2007-02-17</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-063</identityDepartment>
+			<identityRegistered>2007-02-27</identityRegistered>
+			<snils>609-891-119 29</snils>
+			<salary>120000</salary>
+			<ndfl>15600</ndfl>
+			<net>104400</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Фомин Геннадий Петрович</fullName>
+			<lastName>Фомин</lastName>
+			<firstName>Геннадий</firstName>
+			<middleName>Петрович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1994-03-22</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1650</identitySeries>
+			<identityNumber>353010</identityNumber>
+			<identityIssued>2014-03-24</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-064</identityDepartment>
+			<identityRegistered>2014-03-28</identityRegistered>
+			<snils>626-914-150 36</snils>
+			<salary>60000</salary>
+			<ndfl>7800</ndfl>
+			<net>52200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Харитонова Олеся Сергеевна</fullName>
+			<lastName>Харитонова</lastName>
+			<firstName>Олеся</firstName>
+			<middleName>Сергеевна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1998-04-25</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3663</identitySeries>
+			<identityNumber>356581</identityNumber>
+			<identityIssued>2018-04-04</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-065</identityDepartment>
+			<identityRegistered>2018-04-14</identityRegistered>
+			<snils>643-937-181 43</snils>
+			<salary>63000</salary>
+			<ndfl>8190</ndfl>
+			<net>54810</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Цветков Андрей Игоревич</fullName>
+			<lastName>Цветков</lastName>
+			<firstName>Андрей</firstName>
+			<middleName>Игоревич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1991-05-01</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5276</identitySeries>
+			<identityNumber>360152</identityNumber>
+			<identityIssued>2011-05-11</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-066</identityDepartment>
+			<identityRegistered>2011-05-21</identityRegistered>
+			<snils>660-960-212 50</snils>
+			<salary>66000</salary>
+			<ndfl>8580</ndfl>
+			<net>57420</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Чернышёва Жанна Викторовна</fullName>
+			<lastName>Чернышёва</lastName>
+			<firstName>Жанна</firstName>
+			<middleName>Викторовна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1991-06-04</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7689</identitySeries>
+			<identityNumber>363723</identityNumber>
+			<identityIssued>2011-06-18</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-067</identityDepartment>
+			<identityRegistered>2011-06-28</identityRegistered>
+			<snils>677-983-243 57</snils>
+			<salary>90000</salary>
+			<ndfl>11700</ndfl>
+			<net>78300</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Шубина Римма Андреевна</fullName>
+			<lastName>Шубина</lastName>
+			<firstName>Римма</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Печатник</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1988-07-07</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7102</identitySeries>
+			<identityNumber>367294</identityNumber>
+			<identityIssued>2008-07-25</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-068</identityDepartment>
+			<identityRegistered>2008-07-28</identityRegistered>
+			<snils>694-106-274 64</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Щербаков Валерий Олегович</fullName>
+			<lastName>Щербаков</lastName>
+			<firstName>Валерий</firstName>
+			<middleName>Олегович</middleName>
+			<gender>мужской</gender>
+			<position>Печатник</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>2000-08-10</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2315</identitySeries>
+			<identityNumber>370865</identityNumber>
+			<identityIssued>2020-08-05</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-069</identityDepartment>
+			<identityRegistered>2020-08-15</identityRegistered>
+			<snils>711-129-305 71</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Юрченко Эмма Максимовна</fullName>
+			<lastName>Юрченко</lastName>
+			<firstName>Эмма</firstName>
+			<middleName>Максимовна</middleName>
+			<gender>женский</gender>
+			<position>Переплётчик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1985-09-13</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6328</identitySeries>
+			<identityNumber>374436</identityNumber>
+			<identityIssued>2005-09-12</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-070</identityDepartment>
+			<identityRegistered>2005-09-22</identityRegistered>
+			<snils>728-152-336 78</snils>
+			<salary>53000</salary>
+			<ndfl>6890</ndfl>
+			<net>46110</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Яшин Семён Романович</fullName>
+			<lastName>Яшин</lastName>
+			<firstName>Семён</firstName>
+			<middleName>Романович</middleName>
+			<gender>мужской</gender>
+			<position>Переплётчик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1984-10-16</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3541</identitySeries>
+			<identityNumber>378007</identityNumber>
+			<identityIssued>2004-10-19</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-071</identityDepartment>
+			<identityRegistered>2004-10-28</identityRegistered>
+			<snils>745-175-367 85</snils>
+			<salary>45000</salary>
+			<ndfl>5850</ndfl>
+			<net>39150</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Анисимова Инга Евгеньевна</fullName>
+			<lastName>Анисимова</lastName>
+			<firstName>Инга</firstName>
+			<middleName>Евгеньевна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1996-11-19</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7754</identitySeries>
+			<identityNumber>381578</identityNumber>
+			<identityIssued>2016-11-26</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-072</identityDepartment>
+			<identityRegistered>2016-11-28</identityRegistered>
+			<snils>762-198-398 92</snils>
+			<salary>45000</salary>
+			<ndfl>5850</ndfl>
+			<net>39150</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Борисов Пётр Тихонович</fullName>
+			<lastName>Борисов</lastName>
+			<firstName>Пётр</firstName>
+			<middleName>Тихонович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1999-12-22</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6967</identitySeries>
+			<identityNumber>385149</identityNumber>
+			<identityIssued>2019-12-06</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-073</identityDepartment>
+			<identityRegistered>2019-12-16</identityRegistered>
+			<snils>779-221-429 99</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Власова Раиса Борисовна</fullName>
+			<lastName>Власова</lastName>
+			<firstName>Раиса</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1993-01-25</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6280</identitySeries>
+			<identityNumber>388720</identityNumber>
+			<identityIssued>2013-01-13</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-074</identityDepartment>
+			<identityRegistered>2013-01-23</identityRegistered>
+			<snils>796-244-460 16</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Громов Юрий Артёмович</fullName>
+			<lastName>Громов</lastName>
+			<firstName>Юрий</firstName>
+			<middleName>Артёмович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1993-02-01</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6793</identitySeries>
+			<identityNumber>392291</identityNumber>
+			<identityIssued>2013-02-20</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-075</identityDepartment>
+			<identityRegistered>2013-02-28</identityRegistered>
+			<snils>813-267-491 23</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Демина Светлана Ильинична</fullName>
+			<lastName>Демина</lastName>
+			<firstName>Светлана</firstName>
+			<middleName>Ильинична</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1989-03-04</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3306</identitySeries>
+			<identityNumber>395862</identityNumber>
+			<identityIssued>2009-03-27</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-076</identityDepartment>
+			<identityRegistered>2009-03-28</identityRegistered>
+			<snils>830-290-522 30</snils>
+			<salary>40000</salary>
+			<ndfl>5200</ndfl>
+			<net>34800</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1210000</accrued>
+		<ndfl>157300</ndfl>
+		<net>1052700</net>
+		<pfrInsurance20>242000</pfrInsurance20>
+		<pfrAccumulative6>72600</pfrAccumulative6>
+		<fss29>35090</fss29>
+		<ffoms21>25410</ffoms21>
+		<tfoms3>36300</tfoms3>
+		<accident06>7260</accident06>
+		<department name="Дирекция">
+			<accrued>699000</accrued>
+			<ndfl>90870</ndfl>
+			<net>608130</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>288000</accrued>
+			<ndfl>37440</ndfl>
+			<net>250560</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>223000</accrued>
+			<ndfl>28990</ndfl>
+			<net>194010</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="кг">
+			<name>Бумага офсетная</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="кг">
+			<name>Картон обложечный</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="кг">
+			<name>Клей переплётный</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="шт">
+			<name>Скоба проволочная</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="кг">
+			<name>Краска типографская</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="м">
+			<name>Плёнка ламинационная</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="шт">
+			<name>Лента клеевая</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Тетрадь 48 л клетка</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Блокнот А5 «Мост»</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Альбом для рисования</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Набор «Школа»</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Ежедневник «Дом»</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Стикеры цветные</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Папка с файлами</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Комплект тетрадей «Семейный»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Блокнот премиум «Мост»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Альбом «Бумага» А4</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Тетрадь 12 л</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Блокнот мини</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Офсет Бумага»</name>
+			<fullName>ООО «Офсет Бумага»</fullName>
+			<inn>7703721489</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372000</okpo>
+			<address>106324, г. Самара, ул. Ленина, д. 77</address>
+			<account>4070281051000372037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Целлюлоза Волга»</name>
+			<fullName>ООО «Целлюлоза Волга»</fullName>
+			<inn>7703722852</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372097</okpo>
+			<address>106415, г. Ярославль, ул. Советская, д. 2</address>
+			<account>4070281041000372074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Переплёт Клей»</name>
+			<fullName>ООО «Переплёт Клей»</fullName>
+			<inn>7703724225</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372194</okpo>
+			<address>106506, г. Нижний Новгород, ул. Мира, д. 7</address>
+			<account>4070281031000372111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Типографская Краска»</name>
+			<fullName>ООО «Типографская Краска»</fullName>
+			<inn>7703725596</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372291</okpo>
+			<address>106597, г. Тула, пр-кт Победы, д. 12</address>
+			<account>4070281021000372148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Северная Бумага»</name>
+			<fullName>ООО «Северная Бумага»</fullName>
+			<inn>7703726960</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372388</okpo>
+			<address>106688, г. Воронеж, ул. Садовая, д. 17</address>
+			<account>4070281011000372185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Картон Обложка»</name>
+			<fullName>ООО «Картон Обложка»</fullName>
+			<inn>7703728332</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372485</okpo>
+			<address>106779, г. Тверь, ул. Гагарина, д. 22</address>
+			<account>4070281001000372222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Скоба Проволока»</name>
+			<fullName>ООО «Скоба Проволока»</fullName>
+			<inn>7703729706</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372582</okpo>
+			<address>106870, г. Рязань, ул. Ленина, д. 27</address>
+			<account>4070281091000372259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Канцтовары Центр»</name>
+			<fullName>ООО «Канцтовары Центр»</fullName>
+			<inn>7703731078</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372679</okpo>
+			<address>106961, г. Иваново, ул. Советская, д. 32</address>
+			<account>4070281081000372296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Блокнот Маркет»</name>
+			<fullName>ООО «Блокнот Маркет»</fullName>
+			<inn>7703732441</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372776</okpo>
+			<address>107052, г. Москва, ул. Мира, д. 37</address>
+			<account>4070281071000372333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашняя Канц»</name>
+			<fullName>ООО «Домашняя Канц»</fullName>
+			<inn>7703733815</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372873</okpo>
+			<address>107143, г. Казань, пр-кт Победы, д. 42</address>
+			<account>4070281061000372370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Ежедневник»</name>
+			<fullName>ООО «Ежедневник»</fullName>
+			<inn>7703735185</inn>
+			<kpp>770301001</kpp>
+			<okpo>10372970</okpo>
+			<address>107234, г. Самара, ул. Садовая, д. 47</address>
+			<account>4070281051000372407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Стикер Пад»</name>
+			<fullName>ООО «Стикер Пад»</fullName>
+			<inn>7703736559</inn>
+			<kpp>770301001</kpp>
+			<okpo>10373067</okpo>
+			<address>107325, г. Ярославль, ул. Гагарина, д. 52</address>
+			<account>4070281041000372444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Типография Мост»</name>
+			<fullName>ООО «Типография Мост»</fullName>
+			<inn>7703737922</inn>
+			<kpp>770301001</kpp>
+			<okpo>10373164</okpo>
+			<address>107416, г. Нижний Новгород, ул. Ленина, д. 57</address>
+			<account>4070281031000372481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Школьный Дом»</name>
+			<fullName>ООО «Школьный Дом»</fullName>
+			<inn>7703739292</inn>
+			<kpp>770301001</kpp>
+			<okpo>10373261</okpo>
+			<address>107507, г. Тула, ул. Советская, д. 62</address>
+			<account>4070281021000372518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «СибТетрадь»</name>
+			<fullName>ООО «СибТетрадь»</fullName>
+			<inn>7703740668</inn>
+			<kpp>770301001</kpp>
+			<okpo>10373358</okpo>
+			<address>107598, г. Воронеж, ул. Мира, д. 67</address>
+			<account>4070281011000372555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Тетрадь 48»</name>
+			<fullName>ООО «Тетрадь 48»</fullName>
+			<inn>7703742030</inn>
+			<kpp>770301001</kpp>
+			<okpo>10373455</okpo>
+			<address>107689, г. Тверь, пр-кт Победы, д. 72</address>
+			<account>4070281001000372592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Переплёт»</name>
+			<fullName>ООО «Переплёт»</fullName>
+			<inn>7703743404</inn>
+			<kpp>770301001</kpp>
+			<okpo>10373552</okpo>
+			<address>107780, г. Рязань, ул. Садовая, д. 77</address>
+			<account>4070281091000372629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «КанцСклад»</name>
+			<fullName>ООО «КанцСклад»</fullName>
+			<inn>7703744775</inn>
+			<kpp>770301001</kpp>
+			<okpo>10373649</okpo>
+			<address>107871, г. Иваново, ул. Гагарина, д. 2</address>
+			<account>4070281081000372666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 43 по г. Москве</name>
+			<fullName>ИФНС России № 43 по г. Москве</fullName>
+			<inn>7743100372</inn>
+			<kpp>774301001</kpp>
+			<okpo>10373746</okpo>
+			<address>109387, г. Москва, ул. Люблинская, д. 113</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-236" account="41.01" net="132370.00" vat="26474.00" gross="158844.00">
+			<line ref="g1" qty="68" price="372" amount="25296" vat="5059.20">Тетрадь 48 л клетка</line>
+			<line ref="g2" qty="39" price="642" amount="25038" vat="5007.60">Блокнот А5 «Мост»</line>
+			<line ref="g3" qty="90" price="192" amount="17280" vat="3456.00">Альбом для рисования</line>
+			<line ref="g4" qty="46" price="532" amount="24472" vat="4894.40">Набор «Школа»</line>
+			<line ref="g5" qty="27" price="1492" amount="40284" vat="8056.80">Ежедневник «Дом»</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-240" account="41.01" net="141100.00" vat="28220.00" gross="169320.00">
+			<line ref="g1" qty="69" price="392" amount="27048" vat="5409.60">Тетрадь 48 л клетка</line>
+			<line ref="g2" qty="40" price="662" amount="26480" vat="5296.00">Блокнот А5 «Мост»</line>
+			<line ref="g3" qty="91" price="212" amount="19292" vat="3858.40">Альбом для рисования</line>
+			<line ref="g4" qty="47" price="552" amount="25944" vat="5188.80">Набор «Школа»</line>
+			<line ref="g5" qty="28" price="1512" amount="42336" vat="8467.20">Ежедневник «Дом»</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-243" account="41.01" net="139306.00" vat="27861.20" gross="167167.20">
+			<line ref="g1" qty="70" price="412" amount="28840" vat="5768.00">Тетрадь 48 л клетка</line>
+			<line ref="g2" qty="41" price="682" amount="27962" vat="5592.40">Блокнот А5 «Мост»</line>
+			<line ref="g3" qty="92" price="232" amount="21344" vat="4268.80">Альбом для рисования</line>
+			<line ref="g4" qty="48" price="572" amount="27456" vat="5491.20">Набор «Школа»</line>
+			<line ref="g5" qty="22" price="1532" amount="33704" vat="6740.80">Ежедневник «Дом»</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-19" account="10.01" net="129236.00" vat="25847.20" gross="155083.20">
+			<line ref="m1" qty="178" price="402" amount="71556" vat="14311.20">Бумага офсетная</line>
+			<line ref="m2" qty="219" price="162" amount="35478" vat="7095.60">Картон обложечный</line>
+			<line ref="m3" qty="40" price="252" amount="10080" vat="2016.00">Клей переплётный</line>
+			<line ref="m4" qty="71" price="102" amount="7242" vat="1448.40">Скоба проволочная</line>
+			<line ref="m5" qty="122" price="40" amount="4880" vat="976.00">Краска типографская</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="71">Бумага офсетная</line>
+				<line ref="m2" qty="87">Картон обложечный</line>
+				<line ref="m3" qty="16">Клей переплётный</line>
+				<line ref="m4" qty="28">Скоба проволочная</line>
+				<line ref="m5" qty="48">Краска типографская</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-21" account="10.01" net="142894.00" vat="28578.80" gross="171472.80">
+			<line ref="m1" qty="179" price="422" amount="75538" vat="15107.60">Бумага офсетная</line>
+			<line ref="m2" qty="220" price="182" amount="40040" vat="8008.00">Картон обложечный</line>
+			<line ref="m3" qty="41" price="272" amount="11152" vat="2230.40">Клей переплётный</line>
+			<line ref="m4" qty="72" price="122" amount="8784" vat="1756.80">Скоба проволочная</line>
+			<line ref="m5" qty="123" price="60" amount="7380" vat="1476.00">Краска типографская</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="80">Бумага офсетная</line>
+				<line ref="m2" qty="99">Картон обложечный</line>
+				<line ref="m3" qty="18">Клей переплётный</line>
+				<line ref="m4" qty="32">Скоба проволочная</line>
+				<line ref="m5" qty="55">Краска типографская</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-24" account="10.01" net="156192.00" vat="31238.40" gross="187430.40">
+			<line ref="m1" qty="180" price="442" amount="79560" vat="15912.00">Бумага офсетная</line>
+			<line ref="m2" qty="221" price="202" amount="44642" vat="8928.40">Картон обложечный</line>
+			<line ref="m3" qty="42" price="292" amount="12264" vat="2452.80">Клей переплётный</line>
+			<line ref="m4" qty="73" price="142" amount="10366" vat="2073.20">Скоба проволочная</line>
+			<line ref="m5" qty="117" price="80" amount="9360" vat="1872.00">Краска типографская</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="90">Бумага офсетная</line>
+				<line ref="m2" qty="110">Картон обложечный</line>
+				<line ref="m3" qty="21">Клей переплётный</line>
+				<line ref="m4" qty="36">Скоба проволочная</line>
+				<line ref="m5" qty="58">Краска типографская</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="297832.50" vatIncluded="49638.75">
+			<line ref="g1" qty="68" purchasePrice="372" retailPrice="837.00" amount="56916.00" vat="9486.00">Тетрадь 48 л клетка</line>
+			<line ref="g2" qty="39" purchasePrice="642" retailPrice="1444.50" amount="56335.50" vat="9389.25">Блокнот А5 «Мост»</line>
+			<line ref="g3" qty="90" purchasePrice="192" retailPrice="432.00" amount="38880.00" vat="6480.00">Альбом для рисования</line>
+			<line ref="g4" qty="46" purchasePrice="532" retailPrice="1197.00" amount="55062.00" vat="9177.00">Набор «Школа»</line>
+			<line ref="g5" qty="27" purchasePrice="1492" retailPrice="3357.00" amount="90639.00" vat="15106.50">Ежедневник «Дом»</line>
+		</sale>
+		<sale day="3" hour="18" amount="317475.00" vatIncluded="52912.50">
+			<line ref="g1" qty="69" purchasePrice="392" retailPrice="882.00" amount="60858.00" vat="10143.00">Тетрадь 48 л клетка</line>
+			<line ref="g2" qty="40" purchasePrice="662" retailPrice="1489.50" amount="59580.00" vat="9930.00">Блокнот А5 «Мост»</line>
+			<line ref="g3" qty="91" purchasePrice="212" retailPrice="477.00" amount="43407.00" vat="7234.50">Альбом для рисования</line>
+			<line ref="g4" qty="47" purchasePrice="552" retailPrice="1242.00" amount="58374.00" vat="9729.00">Набор «Школа»</line>
+			<line ref="g5" qty="28" purchasePrice="1512" retailPrice="3402.00" amount="95256.00" vat="15876.00">Ежедневник «Дом»</line>
+		</sale>
+		<sale day="4" hour="18" amount="313438.50" vatIncluded="52239.75">
+			<line ref="g1" qty="70" purchasePrice="412" retailPrice="927.00" amount="64890.00" vat="10815.00">Тетрадь 48 л клетка</line>
+			<line ref="g2" qty="41" purchasePrice="682" retailPrice="1534.50" amount="62914.50" vat="10485.75">Блокнот А5 «Мост»</line>
+			<line ref="g3" qty="92" purchasePrice="232" retailPrice="522.00" amount="48024.00" vat="8004.00">Альбом для рисования</line>
+			<line ref="g4" qty="48" purchasePrice="572" retailPrice="1287.00" amount="61776.00" vat="10296.00">Набор «Школа»</line>
+			<line ref="g5" qty="22" purchasePrice="1532" retailPrice="3447.00" amount="75834.00" vat="12639.00">Ежедневник «Дом»</line>
+		</sale>
+		<deposit day="4" hour="19" amount="928746.00" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="50000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="25000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="50000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="30000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="8000" spent="3124.80" returned="4875.20">
+			<line ref="o1" qty="42" price="62" amount="2604" vat="520.80">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="12000" spent="9820.80" returned="2179.20">
+			<line ref="o2" qty="22" price="372" amount="8184" vat="1636.80">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="14000" spent="10137.60" returned="3862.40">
+			<line ref="o3" qty="19" price="412" amount="7828" vat="1565.60">Бумага А4</line>
+			<line ref="o1" qty="10" price="62" amount="620" vat="124.00">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="52">Клей-карандаш</line>
+			<line ref="o2" qty="22">Степлер</line>
+			<line ref="o3" qty="19">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="15" plannedPrice="3320" amount="49800">Комплект тетрадей «Семейный»</line>
+				<line ref="p2" qty="8" plannedPrice="3140" amount="25120">Блокнот премиум «Мост»</line>
+				<line ref="p3" qty="6" plannedPrice="3490" amount="20940">Альбом «Бумага» А4</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Бумага офсетная</line>
+				<line ref="m2" qty="25">Картон обложечный</line>
+				<line ref="m3" qty="30">Клей переплётный</line>
+				<line ref="m4" qty="35">Скоба проволочная</line>
+				<line ref="m5" qty="40">Краска типографская</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="138">Бумага офсетная</line>
+				<line ref="m2" qty="169">Картон обложечный</line>
+				<line ref="m3" qty="19">Клей переплётный</line>
+				<line ref="m4" qty="42">Скоба проволочная</line>
+				<line ref="m5" qty="80">Краска типографская</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="138">Бумага офсетная</line>
+				<line ref="m2" qty="170">Картон обложечный</line>
+				<line ref="m3" qty="19">Клей переплётный</line>
+				<line ref="m4" qty="43">Скоба проволочная</line>
+				<line ref="m5" qty="81">Краска типографская</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="15" price="3320" amount="49800" vat="9960">Комплект тетрадей «Семейный»</line>
+		<line ref="p2" qty="8" price="3140" amount="25120" vat="5024">Блокнот премиум «Мост»</line>
+		<line ref="p3" qty="6" price="3490" amount="20940" vat="4188">Альбом «Бумага» А4</line>
+		<total net="95860.00" vat="19172.00" gross="115032.00"/>
+		<payment day="10" hour="18" purpose="Оплата за тетради и блокноты"/>
+	</wholesale>
+	<vatPayment amount="1896" account="68.02" kbk="10310301000011000110" output="173963.00" input="172066.80"/>
+	<cheque series="ЧЕ 4004852" amount="30000" day="20" recipientTab="0000000012" recipient="Борисов Пётр Тихонович" basis="Выдача на хозяйственные расходы"/>
+</dataset>

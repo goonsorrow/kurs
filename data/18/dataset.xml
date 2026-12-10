@@ -1,0 +1,923 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<student>
+		<group>ЭПИ-412</group>
+		<lastName></lastName>
+		<firstName></firstName>
+		<middleName></middleName>
+		<fullName></fullName>
+		<shortName></shortName>
+		<gender>мужской</gender>
+		<tabNumber>0000000001</tabNumber>
+	</student>
+	<organization>
+		<name>Ягодный Сок</name>
+		<shortName>ООО «Ягодный Сок»</shortName>
+		<fullName>Общество с ограниченной ответственностью «Ягодный Сок»</fullName>
+		<prefix>ЯС</prefix>
+		<activityProduction>Производство ягодных соков и морсов</activityProduction>
+		<activityRetail>Розничная торговля соками, морсами и сиропами</activityRetail>
+		<inn>7704060111</inn>
+		<kpp>770401001</kpp>
+		<ogrn>1140677461066</ogrn>
+		<okpo>10406000</okpo>
+		<okato>45205513074</okato>
+		<okonh>10406</okonh>
+		<okfs>16</okfs>
+		<okfsName>Частная собственность</okfsName>
+		<pfr>087406101218</pfr>
+		<fss>774061000040596</fss>
+		<taxOfficeCode>7709</taxOfficeCode>
+		<taxOfficeName>ИФНС России № 9 по г. Москве</taxOfficeName>
+		<legalAddress>109439, Москва г, ул. Юных Ленинцев, дом № 43</legalAddress>
+		<actualAddress>109439, Москва г, ул. Юных Ленинцев, дом № 43</actualAddress>
+		<phone>8-495-654-38-71</phone>
+		<registrationDate>2026-12-01</registrationDate>
+		<bank>
+			<account>4070281081000406000</account>
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+	</organization>
+	<founder>
+		<fullName></fullName>
+		<inn>774060123576</inn>
+		<address>109439, Москва г, ул. Юных Ленинцев, дом № 43</address>
+		<phone>8-495-654-38-71</phone>
+		<contractKind>Прочее</contractKind>
+		<contractName>Вклад в уставный капитал</contractName>
+		<capital>5400000</capital>
+	</founder>
+	<employees>
+		<employee tab="0000000001" gender="Мужской" department="Дирекция" costAccount="26" sign="head">
+			<fullName></fullName>
+			<lastName></lastName>
+			<firstName></firstName>
+			<middleName></middleName>
+			<gender>мужской</gender>
+			<position>Генеральный директор</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000001</tabNumber>
+			<birthDate>2003-11-03</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7702</identitySeries>
+			<identityNumber>615114</identityNumber>
+			<identityIssued>2023-11-04</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-016</identityDepartment>
+			<identityRegistered>2023-11-14</identityRegistered>
+			<snils>966-614-174 56</snils>
+			<salary>410000</salary>
+			<ndfl>53300</ndfl>
+			<net>356700</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000002" gender="Женский" department="Дирекция" costAccount="26" sign="accountant">
+			<fullName>Фёдорова Прасковья Николаевна</fullName>
+			<lastName>Фёдорова</lastName>
+			<firstName>Прасковья</firstName>
+			<middleName>Николаевна</middleName>
+			<gender>женский</gender>
+			<position>Главный бухгалтер</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000002</tabNumber>
+			<birthDate>1986-12-06</birthDate>
+			<birthPlace>Санкт-Петербург</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7815</identitySeries>
+			<identityNumber>618685</identityNumber>
+			<identityIssued>2006-12-11</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Санкт-Петербургу и Ленинградской области</identityIssuer>
+			<identityDepartment>780-017</identityDepartment>
+			<identityRegistered>2006-12-21</identityRegistered>
+			<snils>983-637-205 63</snils>
+			<salary>115000</salary>
+			<ndfl>14950</ndfl>
+			<net>100050</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000003" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Хохлов Аркадий Петрович</fullName>
+			<lastName>Хохлов</lastName>
+			<firstName>Аркадий</firstName>
+			<middleName>Петрович</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000003</tabNumber>
+			<birthDate>1993-01-09</birthDate>
+			<birthPlace>Казань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>1628</identitySeries>
+			<identityNumber>622256</identityNumber>
+			<identityIssued>2013-01-18</identityIssued>
+			<identityIssuer>ГУ МВД России по Республике Татарстан</identityIssuer>
+			<identityDepartment>160-018</identityDepartment>
+			<identityRegistered>2013-01-28</identityRegistered>
+			<snils>100-660-236 70</snils>
+			<salary>66000</salary>
+			<ndfl>8580</ndfl>
+			<net>57420</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000004" gender="Женский" department="Дирекция" costAccount="26" sign="">
+			<fullName>Цыганова Инесса Сергеевна</fullName>
+			<lastName>Цыганова</lastName>
+			<firstName>Инесса</firstName>
+			<middleName>Сергеевна</middleName>
+			<gender>женский</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000004</tabNumber>
+			<birthDate>1997-02-12</birthDate>
+			<birthPlace>Воронеж</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3641</identitySeries>
+			<identityNumber>625827</identityNumber>
+			<identityIssued>2017-02-25</identityIssued>
+			<identityIssuer>ГУ МВД России по Воронежской области</identityIssuer>
+			<identityDepartment>360-019</identityDepartment>
+			<identityRegistered>2017-02-28</identityRegistered>
+			<snils>117-683-267 77</snils>
+			<salary>69000</salary>
+			<ndfl>8970</ndfl>
+			<net>60030</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000005" gender="Мужской" department="Дирекция" costAccount="26" sign="">
+			<fullName>Черкасов Виталий Игоревич</fullName>
+			<lastName>Черкасов</lastName>
+			<firstName>Виталий</firstName>
+			<middleName>Игоревич</middleName>
+			<gender>мужской</gender>
+			<position>Специалист</position>
+			<department>Дирекция</department>
+			<tabNumber>0000000005</tabNumber>
+			<birthDate>1990-03-15</birthDate>
+			<birthPlace>Нижний Новгород</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>5254</identitySeries>
+			<identityNumber>629398</identityNumber>
+			<identityIssued>2010-03-05</identityIssued>
+			<identityIssuer>ГУ МВД России по Нижегородской области</identityIssuer>
+			<identityDepartment>520-020</identityDepartment>
+			<identityRegistered>2010-03-15</identityRegistered>
+			<snils>134-706-298 84</snils>
+			<salary>60000</salary>
+			<ndfl>7800</ndfl>
+			<net>52200</net>
+			<costAccount>26</costAccount>
+		</employee>
+		<employee tab="0000000006" gender="Женский" department="Основное производство" costAccount="20.01" sign="advanceProduction">
+			<fullName>Шарова Майя Викторовна</fullName>
+			<lastName>Шарова</lastName>
+			<firstName>Майя</firstName>
+			<middleName>Викторовна</middleName>
+			<gender>женский</gender>
+			<position>Технолог</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000006</tabNumber>
+			<birthDate>1990-04-18</birthDate>
+			<birthPlace>Ярославль</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7667</identitySeries>
+			<identityNumber>632969</identityNumber>
+			<identityIssued>2010-04-12</identityIssued>
+			<identityIssuer>ГУ МВД России по Ярославской области</identityIssuer>
+			<identityDepartment>760-021</identityDepartment>
+			<identityRegistered>2010-04-22</identityRegistered>
+			<snils>151-729-329 91</snils>
+			<salary>100000</salary>
+			<ndfl>13000</ndfl>
+			<net>87000</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000007" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Щеглова Пелагея Андреевна</fullName>
+			<lastName>Щеглова</lastName>
+			<firstName>Пелагея</firstName>
+			<middleName>Андреевна</middleName>
+			<gender>женский</gender>
+			<position>Оператор линии</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000007</tabNumber>
+			<birthDate>1987-05-21</birthDate>
+			<birthPlace>Тула</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7180</identitySeries>
+			<identityNumber>636540</identityNumber>
+			<identityIssued>2007-05-19</identityIssued>
+			<identityIssuer>ГУ МВД России по Тульской области</identityIssuer>
+			<identityDepartment>710-022</identityDepartment>
+			<identityRegistered>2007-05-28</identityRegistered>
+			<snils>168-752-360 98</snils>
+			<salary>47000</salary>
+			<ndfl>6110</ndfl>
+			<net>40890</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000008" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Юдин Леонид Олегович</fullName>
+			<lastName>Юдин</lastName>
+			<firstName>Леонид</firstName>
+			<middleName>Олегович</middleName>
+			<gender>мужской</gender>
+			<position>Оператор линии</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000008</tabNumber>
+			<birthDate>1999-06-24</birthDate>
+			<birthPlace>Краснодар</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>2393</identitySeries>
+			<identityNumber>640111</identityNumber>
+			<identityIssued>2019-06-26</identityIssued>
+			<identityIssuer>ГУ МВД России по Краснодарскому краю</identityIssuer>
+			<identityDepartment>230-023</identityDepartment>
+			<identityRegistered>2019-06-28</identityRegistered>
+			<snils>185-775-391 15</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000009" gender="Женский" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Яковлева Фаина Максимовна</fullName>
+			<lastName>Яковлева</lastName>
+			<firstName>Фаина</firstName>
+			<middleName>Максимовна</middleName>
+			<gender>женский</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000009</tabNumber>
+			<birthDate>1984-07-27</birthDate>
+			<birthPlace>Самара</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6306</identitySeries>
+			<identityNumber>643682</identityNumber>
+			<identityIssued>2004-07-06</identityIssued>
+			<identityIssuer>ГУ МВД России по Самарской области</identityIssuer>
+			<identityDepartment>630-024</identityDepartment>
+			<identityRegistered>2004-07-16</identityRegistered>
+			<snils>202-798-422 22</snils>
+			<salary>51000</salary>
+			<ndfl>6630</ndfl>
+			<net>44370</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000010" gender="Мужской" department="Основное производство" costAccount="20.01" sign="">
+			<fullName>Абрамов Тимур Романович</fullName>
+			<lastName>Абрамов</lastName>
+			<firstName>Тимур</firstName>
+			<middleName>Романович</middleName>
+			<gender>мужской</gender>
+			<position>Фасовщик</position>
+			<department>Основное производство</department>
+			<tabNumber>0000000010</tabNumber>
+			<birthDate>1983-08-03</birthDate>
+			<birthPlace>Вологда</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3519</identitySeries>
+			<identityNumber>647253</identityNumber>
+			<identityIssued>2003-08-13</identityIssued>
+			<identityIssuer>ГУ МВД России по Вологодской области</identityIssuer>
+			<identityDepartment>350-025</identityDepartment>
+			<identityRegistered>2003-08-23</identityRegistered>
+			<snils>219-821-453 29</snils>
+			<salary>53000</salary>
+			<ndfl>6890</ndfl>
+			<net>46110</net>
+			<costAccount>20.01</costAccount>
+		</employee>
+		<employee tab="0000000011" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="cashier">
+			<fullName>Белова Зинаида Евгеньевна</fullName>
+			<lastName>Белова</lastName>
+			<firstName>Зинаида</firstName>
+			<middleName>Евгеньевна</middleName>
+			<gender>женский</gender>
+			<position>Кассир</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000011</tabNumber>
+			<birthDate>1995-09-06</birthDate>
+			<birthPlace>Москва</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>7732</identitySeries>
+			<identityNumber>650824</identityNumber>
+			<identityIssued>2015-09-20</identityIssued>
+			<identityIssuer>ГУ МВД России по г. Москве</identityIssuer>
+			<identityDepartment>770-026</identityDepartment>
+			<identityRegistered>2015-09-28</identityRegistered>
+			<snils>236-844-484 36</snils>
+			<salary>49000</salary>
+			<ndfl>6370</ndfl>
+			<net>42630</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000012" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="advanceShop">
+			<fullName>Васильев Святослав Тихонович</fullName>
+			<lastName>Васильев</lastName>
+			<firstName>Святослав</firstName>
+			<middleName>Тихонович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000012</tabNumber>
+			<birthDate>1998-10-09</birthDate>
+			<birthPlace>Тверь</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6945</identitySeries>
+			<identityNumber>654395</identityNumber>
+			<identityIssued>2018-10-27</identityIssued>
+			<identityIssuer>ГУ МВД России по Тверской области</identityIssuer>
+			<identityDepartment>690-027</identityDepartment>
+			<identityRegistered>2018-10-28</identityRegistered>
+			<snils>253-867-515 43</snils>
+			<salary>42000</salary>
+			<ndfl>5460</ndfl>
+			<net>36540</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000013" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Голубева Стелла Борисовна</fullName>
+			<lastName>Голубева</lastName>
+			<firstName>Стелла</firstName>
+			<middleName>Борисовна</middleName>
+			<gender>женский</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000013</tabNumber>
+			<birthDate>1992-11-12</birthDate>
+			<birthPlace>Рязань</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6258</identitySeries>
+			<identityNumber>657966</identityNumber>
+			<identityIssued>2012-11-07</identityIssued>
+			<identityIssuer>ГУ МВД России по Рязанской области</identityIssuer>
+			<identityDepartment>620-028</identityDepartment>
+			<identityRegistered>2012-11-17</identityRegistered>
+			<snils>270-890-546 50</snils>
+			<salary>44000</salary>
+			<ndfl>5720</ndfl>
+			<net>38280</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000014" gender="Мужской" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Дмитриев Радомир Артёмович</fullName>
+			<lastName>Дмитриев</lastName>
+			<firstName>Радомир</firstName>
+			<middleName>Артёмович</middleName>
+			<gender>мужской</gender>
+			<position>Продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000014</tabNumber>
+			<birthDate>1992-12-15</birthDate>
+			<birthPlace>Смоленск</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>6771</identitySeries>
+			<identityNumber>661537</identityNumber>
+			<identityIssued>2012-12-14</identityIssued>
+			<identityIssuer>ГУ МВД России по Смоленской области</identityIssuer>
+			<identityDepartment>670-029</identityDepartment>
+			<identityRegistered>2012-12-24</identityRegistered>
+			<snils>287-913-577 57</snils>
+			<salary>46000</salary>
+			<ndfl>5980</ndfl>
+			<net>40020</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+		<employee tab="0000000015" gender="Женский" department="Розничный магазин" costAccount="44.02" sign="">
+			<fullName>Ефимова Милена Ильинична</fullName>
+			<lastName>Ефимова</lastName>
+			<firstName>Милена</firstName>
+			<middleName>Ильинична</middleName>
+			<gender>женский</gender>
+			<position>Старший продавец</position>
+			<department>Розничный магазин</department>
+			<tabNumber>0000000015</tabNumber>
+			<birthDate>1988-01-18</birthDate>
+			<birthPlace>Владимир</birthPlace>
+			<citizenship>Россия</citizenship>
+			<disability>false</disability>
+			<identityKind>Паспорт гражданина Российской Федерации</identityKind>
+			<identitySeries>3384</identitySeries>
+			<identityNumber>665108</identityNumber>
+			<identityIssued>2008-01-21</identityIssued>
+			<identityIssuer>ГУ МВД России по Владимирской области</identityIssuer>
+			<identityDepartment>330-030</identityDepartment>
+			<identityRegistered>2008-01-28</identityRegistered>
+			<snils>304-936-608 64</snils>
+			<salary>48000</salary>
+			<ndfl>6240</ndfl>
+			<net>41760</net>
+			<costAccount>44.02</costAccount>
+		</employee>
+	</employees>
+	<payroll calculated="true">
+		<accrued>1249000</accrued>
+		<ndfl>162370</ndfl>
+		<net>1086630</net>
+		<pfrInsurance20>249800</pfrInsurance20>
+		<pfrAccumulative6>74940</pfrAccumulative6>
+		<fss29>36221</fss29>
+		<ffoms21>26229</ffoms21>
+		<tfoms3>37470</tfoms3>
+		<accident06>7494</accident06>
+		<department name="Дирекция">
+			<accrued>720000</accrued>
+			<ndfl>93600</ndfl>
+			<net>626400</net>
+		</department>
+		<department name="Основное производство">
+			<accrued>300000</accrued>
+			<ndfl>39000</ndfl>
+			<net>261000</net>
+		</department>
+		<department name="Розничный магазин">
+			<accrued>229000</accrued>
+			<ndfl>29770</ndfl>
+			<net>199230</net>
+		</department>
+	</payroll>
+	<nomenclature>
+		<item id="m1" group="Материалы" role="material" unit="кг">
+			<name>Ягоды замороженные</name>
+		</item>
+		<item id="m2" group="Материалы" role="material" unit="кг">
+			<name>Сахар-песок</name>
+		</item>
+		<item id="m3" group="Материалы" role="material" unit="кг">
+			<name>Кислота лимонная</name>
+		</item>
+		<item id="m4" group="Материалы" role="material" unit="шт">
+			<name>Бутылка стеклянная</name>
+		</item>
+		<item id="m5" group="Материалы" role="material" unit="шт">
+			<name>Крышка винтовая</name>
+		</item>
+		<item id="o1" group="Материалы" role="office" unit="шт">
+			<name>Клей-карандаш</name>
+		</item>
+		<item id="o2" group="Материалы" role="office" unit="шт">
+			<name>Степлер</name>
+		</item>
+		<item id="o3" group="Материалы" role="office" unit="шт">
+			<name>Бумага А4</name>
+		</item>
+		<item id="m6" group="Материалы" role="catalog" unit="шт">
+			<name>Фильтр-мешок</name>
+		</item>
+		<item id="m7" group="Материалы" role="catalog" unit="шт">
+			<name>Этикетка соковая</name>
+		</item>
+		<item id="g1" group="Товары" role="goods" unit="шт">
+			<name>Морс клюквенный 1 л</name>
+		</item>
+		<item id="g2" group="Товары" role="goods" unit="шт">
+			<name>Сок ягодный 0,75 л</name>
+		</item>
+		<item id="g3" group="Товары" role="goods" unit="шт">
+			<name>Сироп малиновый 0,5 л</name>
+		</item>
+		<item id="g4" group="Товары" role="goods" unit="шт">
+			<name>Набор «Ягода»</name>
+		</item>
+		<item id="g5" group="Товары" role="goods" unit="шт">
+			<name>Компот смородиновый 1 л</name>
+		</item>
+		<item id="g6" group="Товары" role="catalog" unit="шт">
+			<name>Нектар вишнёвый</name>
+		</item>
+		<item id="g7" group="Товары" role="catalog" unit="шт">
+			<name>Сироп брусничный</name>
+		</item>
+		<item id="p1" group="Продукция" role="product" unit="шт">
+			<name>Линейка «Семейный морс»</name>
+		</item>
+		<item id="p2" group="Продукция" role="product" unit="шт">
+			<name>Сок премиум «Ягода»</name>
+		</item>
+		<item id="p3" group="Продукция" role="product" unit="шт">
+			<name>Набор сиропов «Сок»</name>
+		</item>
+		<item id="p4" group="Продукция" role="catalog" unit="шт">
+			<name>Морс мини 0,3 л</name>
+		</item>
+		<item id="p5" group="Продукция" role="catalog" unit="шт">
+			<name>Сироп пробник</name>
+		</item>
+	</nomenclature>
+	<banks>
+		<bank id="vtb">
+			<bik>044525187</bik>
+			<name>Банк ВТБ (ПАО)</name>
+			<corrAccount>30101810700000000187</corrAccount>
+		</bank>
+		<bank id="alfa">
+			<bik>044525593</bik>
+			<name>АО «Альфа-Банк»</name>
+			<corrAccount>30101810200000000593</corrAccount>
+		</bank>
+		<bank id="sber">
+			<bik>044525225</bik>
+			<name>ПАО «Сбербанк»</name>
+			<corrAccount>30101810400000000225</corrAccount>
+		</bank>
+	</banks>
+	<counterparties>
+		<party id="supMat1" role="materialSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Ягодник Карелия»</name>
+			<fullName>ООО «Ягодник Карелия»</fullName>
+			<inn>7704061482</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406000</okpo>
+			<address>106902, г. Воронеж, ул. Ленина, д. 19</address>
+			<account>4070281071000406037</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat2" role="materialSupplier" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Ягодный Край»</name>
+			<fullName>ООО «Ягодный Край»</fullName>
+			<inn>7704062856</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406097</okpo>
+			<address>106993, г. Тверь, ул. Советская, д. 24</address>
+			<account>4070281061000406074</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat3" role="materialSupplier" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Сахар Кислота»</name>
+			<fullName>ООО «Сахар Кислота»</fullName>
+			<inn>7704064229</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406194</okpo>
+			<address>107084, г. Рязань, ул. Мира, д. 29</address>
+			<account>4070281051000406111</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat4" role="advanceSupplier" group="Поставщики материалов" bank="sber">
+			<name>ООО «Стеклотара Юг»</name>
+			<fullName>ООО «Стеклотара Юг»</fullName>
+			<inn>7704065590</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406291</okpo>
+			<address>107175, г. Иваново, пр-кт Победы, д. 34</address>
+			<account>4070281041000406148</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat5" role="catalog" group="Поставщики материалов" bank="alfa">
+			<name>ООО «Северная Ягода»</name>
+			<fullName>ООО «Северная Ягода»</fullName>
+			<inn>7704066963</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406388</okpo>
+			<address>107266, г. Москва, ул. Садовая, д. 39</address>
+			<account>4070281031000406185</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat6" role="catalog" group="Поставщики материалов" bank="vtb">
+			<name>ООО «Морс Заготовка»</name>
+			<fullName>ООО «Морс Заготовка»</fullName>
+			<inn>7704068336</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406485</okpo>
+			<address>107357, г. Казань, ул. Гагарина, д. 44</address>
+			<account>4070281021000406222</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supMat7" role="catalog" group="Поставщики материалов" bank="sber">
+			<name>ООО «Крышка Винт»</name>
+			<fullName>ООО «Крышка Винт»</fullName>
+			<inn>7704069700</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406582</okpo>
+			<address>107448, г. Самара, ул. Ленина, д. 49</address>
+			<account>4070281011000406259</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods1" role="goodsSupplier" group="Поставщики товаров" bank="sber">
+			<name>ООО «Морс и Сок»</name>
+			<fullName>ООО «Морс и Сок»</fullName>
+			<inn>7704071071</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406679</okpo>
+			<address>107539, г. Ярославль, ул. Советская, д. 54</address>
+			<account>4070281001000406296</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods2" role="goodsSupplier" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Сок Маркет»</name>
+			<fullName>ООО «Сок Маркет»</fullName>
+			<inn>7704072445</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406776</okpo>
+			<address>107630, г. Нижний Новгород, ул. Мира, д. 59</address>
+			<account>4070281091000406333</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods3" role="goodsSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Домашний Напиток»</name>
+			<fullName>ООО «Домашний Напиток»</fullName>
+			<inn>7704073819</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406873</okpo>
+			<address>107721, г. Тула, пр-кт Победы, д. 64</address>
+			<account>4070281081000406370</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods4" role="catalog" group="Поставщики товаров" bank="sber">
+			<name>ООО «Брусника»</name>
+			<fullName>ООО «Брусника»</fullName>
+			<inn>7704075189</inn>
+			<kpp>770401001</kpp>
+			<okpo>10406970</okpo>
+			<address>107812, г. Воронеж, ул. Садовая, д. 69</address>
+			<account>4070281071000406407</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supGoods5" role="catalog" group="Поставщики товаров" bank="alfa">
+			<name>ООО «Вишня Нектар»</name>
+			<fullName>ООО «Вишня Нектар»</fullName>
+			<inn>7704076552</inn>
+			<kpp>770401001</kpp>
+			<okpo>10407067</okpo>
+			<address>107903, г. Тверь, ул. Гагарина, д. 74</address>
+			<account>4070281061000406444</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="supAdvance" role="advanceSupplier" group="Поставщики товаров" bank="vtb">
+			<name>ООО «Соковая База»</name>
+			<fullName>ООО «Соковая База»</fullName>
+			<inn>7704077926</inn>
+			<kpp>770401001</kpp>
+			<okpo>10407164</okpo>
+			<address>107994, г. Рязань, ул. Ленина, д. 79</address>
+			<account>4070281051000406481</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Розничная покупка</contractName>
+		</party>
+		<party id="buyer1" role="buyer" group="Покупатели" bank="sber">
+			<name>ООО «Напитки Регион»</name>
+			<fullName>ООО «Напитки Регион»</fullName>
+			<inn>7704079296</inn>
+			<kpp>770401001</kpp>
+			<okpo>10407261</okpo>
+			<address>108085, г. Иваново, ул. Советская, д. 4</address>
+			<account>4070281041000406518</account>
+			<contractKind>СПокупателем</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer2" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «СибСок»</name>
+			<fullName>ООО «СибСок»</fullName>
+			<inn>7704080661</inn>
+			<kpp>770401001</kpp>
+			<okpo>10407358</okpo>
+			<address>108176, г. Москва, ул. Мира, д. 9</address>
+			<account>4070281031000406555</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer3" role="catalog" group="Покупатели" bank="vtb">
+			<name>ООО «Клюква Морс»</name>
+			<fullName>ООО «Клюква Морс»</fullName>
+			<inn>7704082034</inn>
+			<kpp>770401001</kpp>
+			<okpo>10407455</okpo>
+			<address>108267, г. Казань, пр-кт Победы, д. 14</address>
+			<account>4070281021000406592</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer4" role="catalog" group="Покупатели" bank="sber">
+			<name>ООО «Сироп Малина»</name>
+			<fullName>ООО «Сироп Малина»</fullName>
+			<inn>7704083408</inn>
+			<kpp>770401001</kpp>
+			<okpo>10407552</okpo>
+			<address>108358, г. Самара, ул. Садовая, д. 19</address>
+			<account>4070281011000406629</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="buyer5" role="catalog" group="Покупатели" bank="alfa">
+			<name>ООО «Компот Юг»</name>
+			<fullName>ООО «Компот Юг»</fullName>
+			<inn>7704084779</inn>
+			<kpp>770401001</kpp>
+			<okpo>10407649</okpo>
+			<address>108449, г. Ярославль, ул. Гагарина, д. 24</address>
+			<account>4070281001000406666</account>
+			<contractKind>СПоставщиком</contractKind>
+			<contractName>Основной договор</contractName>
+		</party>
+		<party id="tax" role="tax" group="Налоговые органы" bank="vtb">
+			<name>ИФНС России № 9 по г. Москве</name>
+			<fullName>ИФНС России № 9 по г. Москве</fullName>
+			<inn>7709100406</inn>
+			<kpp>770901001</kpp>
+			<okpo>10407746</okpo>
+			<address>109147, г. Москва, ул. Марксистская, д. 34</address>
+			<account>40101810800000010043</account>
+			<contractKind>Прочее</contractKind>
+			<contractName>Расчеты с бюджетом</contractName>
+		</party>
+	</counterparties>
+	<purchases>
+		<purchase kind="goods" day="2" hour="12" supplier="supGoods1" incoming="МХ-220" account="41.01" net="121200.00" vat="24240.00" gross="145440.00">
+			<line ref="g1" qty="67" price="346" amount="23182" vat="4636.40">Морс клюквенный 1 л</line>
+			<line ref="g2" qty="38" price="606" amount="23028" vat="4605.60">Сок ягодный 0,75 л</line>
+			<line ref="g3" qty="89" price="176" amount="15664" vat="3132.80">Сироп малиновый 0,5 л</line>
+			<line ref="g4" qty="45" price="506" amount="22770" vat="4554.00">Набор «Ягода»</line>
+			<line ref="g5" qty="26" price="1406" amount="36556" vat="7311.20">Компот смородиновый 1 л</line>
+		</purchase>
+		<purchase kind="goods" day="3" hour="12" supplier="supGoods2" incoming="МХ-224" account="41.01" net="129640.00" vat="25928.00" gross="155568.00">
+			<line ref="g1" qty="68" price="366" amount="24888" vat="4977.60">Морс клюквенный 1 л</line>
+			<line ref="g2" qty="39" price="626" amount="24414" vat="4882.80">Сок ягодный 0,75 л</line>
+			<line ref="g3" qty="90" price="196" amount="17640" vat="3528.00">Сироп малиновый 0,5 л</line>
+			<line ref="g4" qty="46" price="526" amount="24196" vat="4839.20">Набор «Ягода»</line>
+			<line ref="g5" qty="27" price="1426" amount="38502" vat="7700.40">Компот смородиновый 1 л</line>
+		</purchase>
+		<purchase kind="goods" day="4" hour="12" supplier="supGoods3" incoming="МХ-227" account="41.01" net="138280.00" vat="27656.00" gross="165936.00">
+			<line ref="g1" qty="69" price="386" amount="26634" vat="5326.80">Морс клюквенный 1 л</line>
+			<line ref="g2" qty="40" price="646" amount="25840" vat="5168.00">Сок ягодный 0,75 л</line>
+			<line ref="g3" qty="91" price="216" amount="19656" vat="3931.20">Сироп малиновый 0,5 л</line>
+			<line ref="g4" qty="47" price="546" amount="25662" vat="5132.40">Набор «Ягода»</line>
+			<line ref="g5" qty="28" price="1446" amount="40488" vat="8097.60">Компот смородиновый 1 л</line>
+		</purchase>
+		<purchase kind="materials" day="3" hour="12" supplier="supMat1" incoming="ТН-23" account="10.01" net="113628.00" vat="22725.60" gross="136353.60">
+			<line ref="m1" qty="177" price="376" amount="66552" vat="13310.40">Ягоды замороженные</line>
+			<line ref="m2" qty="218" price="136" amount="29648" vat="5929.60">Сахар-песок</line>
+			<line ref="m3" qty="39" price="236" amount="9204" vat="1840.80">Кислота лимонная</line>
+			<line ref="m4" qty="70" price="76" amount="5320" vat="1064.00">Бутылка стеклянная</line>
+			<line ref="m5" qty="121" price="24" amount="2904" vat="580.80">Крышка винтовая</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="70">Ягоды замороженные</line>
+				<line ref="m2" qty="87">Сахар-песок</line>
+				<line ref="m3" qty="15">Кислота лимонная</line>
+				<line ref="m4" qty="28">Бутылка стеклянная</line>
+				<line ref="m5" qty="48">Крышка винтовая</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="4" hour="12" supplier="supMat2" incoming="ТН-25" account="10.01" net="127076.00" vat="25415.20" gross="152491.20">
+			<line ref="m1" qty="178" price="396" amount="70488" vat="14097.60">Ягоды замороженные</line>
+			<line ref="m2" qty="219" price="156" amount="34164" vat="6832.80">Сахар-песок</line>
+			<line ref="m3" qty="40" price="256" amount="10240" vat="2048.00">Кислота лимонная</line>
+			<line ref="m4" qty="71" price="96" amount="6816" vat="1363.20">Бутылка стеклянная</line>
+			<line ref="m5" qty="122" price="44" amount="5368" vat="1073.60">Крышка винтовая</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="80">Ягоды замороженные</line>
+				<line ref="m2" qty="98">Сахар-песок</line>
+				<line ref="m3" qty="18">Кислота лимонная</line>
+				<line ref="m4" qty="31">Бутылка стеклянная</line>
+				<line ref="m5" qty="54">Крышка винтовая</line>
+			</requirement>
+		</purchase>
+		<purchase kind="materials" day="5" hour="12" supplier="supMat3" incoming="ТН-28" account="10.01" net="140724.00" vat="28144.80" gross="168868.80">
+			<line ref="m1" qty="179" price="416" amount="74464" vat="14892.80">Ягоды замороженные</line>
+			<line ref="m2" qty="220" price="176" amount="38720" vat="7744.00">Сахар-песок</line>
+			<line ref="m3" qty="41" price="276" amount="11316" vat="2263.20">Кислота лимонная</line>
+			<line ref="m4" qty="72" price="116" amount="8352" vat="1670.40">Бутылка стеклянная</line>
+			<line ref="m5" qty="123" price="64" amount="7872" vat="1574.40">Крышка винтовая</line>
+			<requirement hour="12" minute="30" department="Основное производство" costAccount="20.01">
+				<line ref="m1" qty="89">Ягоды замороженные</line>
+				<line ref="m2" qty="110">Сахар-песок</line>
+				<line ref="m3" qty="20">Кислота лимонная</line>
+				<line ref="m4" qty="36">Бутылка стеклянная</line>
+				<line ref="m5" qty="61">Крышка винтовая</line>
+			</requirement>
+		</purchase>
+	</purchases>
+	<retail>
+		<sale day="2" hour="18" amount="272700.00" vatIncluded="45450.00">
+			<line ref="g1" qty="67" purchasePrice="346" retailPrice="778.50" amount="52159.50" vat="8693.25">Морс клюквенный 1 л</line>
+			<line ref="g2" qty="38" purchasePrice="606" retailPrice="1363.50" amount="51813.00" vat="8635.50">Сок ягодный 0,75 л</line>
+			<line ref="g3" qty="89" purchasePrice="176" retailPrice="396.00" amount="35244.00" vat="5874.00">Сироп малиновый 0,5 л</line>
+			<line ref="g4" qty="45" purchasePrice="506" retailPrice="1138.50" amount="51232.50" vat="8538.75">Набор «Ягода»</line>
+			<line ref="g5" qty="26" purchasePrice="1406" retailPrice="3163.50" amount="82251.00" vat="13708.50">Компот смородиновый 1 л</line>
+		</sale>
+		<sale day="3" hour="18" amount="291690.00" vatIncluded="48615.00">
+			<line ref="g1" qty="68" purchasePrice="366" retailPrice="823.50" amount="55998.00" vat="9333.00">Морс клюквенный 1 л</line>
+			<line ref="g2" qty="39" purchasePrice="626" retailPrice="1408.50" amount="54931.50" vat="9155.25">Сок ягодный 0,75 л</line>
+			<line ref="g3" qty="90" purchasePrice="196" retailPrice="441.00" amount="39690.00" vat="6615.00">Сироп малиновый 0,5 л</line>
+			<line ref="g4" qty="46" purchasePrice="526" retailPrice="1183.50" amount="54441.00" vat="9073.50">Набор «Ягода»</line>
+			<line ref="g5" qty="27" purchasePrice="1426" retailPrice="3208.50" amount="86629.50" vat="14438.25">Компот смородиновый 1 л</line>
+		</sale>
+		<sale day="4" hour="18" amount="311130.00" vatIncluded="51855.00">
+			<line ref="g1" qty="69" purchasePrice="386" retailPrice="868.50" amount="59926.50" vat="9987.75">Морс клюквенный 1 л</line>
+			<line ref="g2" qty="40" purchasePrice="646" retailPrice="1453.50" amount="58140.00" vat="9690.00">Сок ягодный 0,75 л</line>
+			<line ref="g3" qty="91" purchasePrice="216" retailPrice="486.00" amount="44226.00" vat="7371.00">Сироп малиновый 0,5 л</line>
+			<line ref="g4" qty="47" purchasePrice="546" retailPrice="1228.50" amount="57739.50" vat="9623.25">Набор «Ягода»</line>
+			<line ref="g5" qty="28" purchasePrice="1446" retailPrice="3253.50" amount="91098.00" vat="15183.00">Компот смородиновый 1 л</line>
+		</sale>
+		<deposit day="4" hour="19" amount="875520.00" basis="Взнос выручки от розничной продажи"/>
+	</retail>
+	<cash>
+		<withdrawal day="10" hour="12" amount="45000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="11" hour="13" amount="35000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="12" hour="14" amount="70000" basis="Получение наличных в банке на хозяйственные расходы"/>
+		<withdrawal day="20" hour="11" amount="25000" basis="Выдача на хозяйственные расходы"/>
+		<advance day="17" hour="12" tab="0000000006" supplier="supAdvance" issued="7000" spent="2083.20" returned="4916.80">
+			<line ref="o1" qty="31" price="56" amount="1736" vat="347.20">Клей-карандаш</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000011" supplier="supMat4" issued="14000" spent="11107.20" returned="2892.80">
+			<line ref="o2" qty="26" price="356" amount="9256" vat="1851.20">Степлер</line>
+		</advance>
+		<advance day="18" hour="12" tab="0000000012" supplier="supMat4" issued="14000" spent="10782.00" returned="3218.00">
+			<line ref="o3" qty="21" price="406" amount="8526" vat="1705.20">Бумага А4</line>
+			<line ref="o1" qty="9" price="51" amount="459" vat="91.80">Клей-карандаш</line>
+		</advance>
+		<writeOff day="18" hour="15" department="Розничный магазин" costAccount="44.01">
+			<line ref="o1" qty="40">Клей-карандаш</line>
+			<line ref="o2" qty="26">Степлер</line>
+			<line ref="o3" qty="21">Бумага А4</line>
+		</writeOff>
+	</cash>
+	<production>
+		<release day="10" hour="16">
+			<output>
+				<line ref="p1" qty="19" plannedPrice="1980" amount="37620">Линейка «Семейный морс»</line>
+				<line ref="p2" qty="10" plannedPrice="1720" amount="17200">Сок премиум «Ягода»</line>
+				<line ref="p3" qty="8" plannedPrice="2280" amount="18240">Набор сиропов «Сок»</line>
+			</output>
+			<materials>
+				<line ref="m1" qty="20">Ягоды замороженные</line>
+				<line ref="m2" qty="25">Сахар-песок</line>
+				<line ref="m3" qty="30">Кислота лимонная</line>
+				<line ref="m4" qty="35">Бутылка стеклянная</line>
+				<line ref="m5" qty="40">Крышка винтовая</line>
+			</materials>
+		</release>
+		<release day="11" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="137">Ягоды замороженные</line>
+				<line ref="m2" qty="168">Сахар-песок</line>
+				<line ref="m3" qty="18">Кислота лимонная</line>
+				<line ref="m4" qty="41">Бутылка стеклянная</line>
+				<line ref="m5" qty="81">Крышка винтовая</line>
+			</materials>
+		</release>
+		<release day="12" hour="16">
+			<output>
+			</output>
+			<materials>
+				<line ref="m1" qty="138">Ягоды замороженные</line>
+				<line ref="m2" qty="169">Сахар-песок</line>
+				<line ref="m3" qty="19">Кислота лимонная</line>
+				<line ref="m4" qty="42">Бутылка стеклянная</line>
+				<line ref="m5" qty="82">Крышка винтовая</line>
+			</materials>
+		</release>
+	</production>
+	<wholesale day="10" hour="17" buyer="buyer1" account="43">
+		<line ref="p1" qty="19" price="1980" amount="37620" vat="7524">Линейка «Семейный морс»</line>
+		<line ref="p2" qty="10" price="1720" amount="17200" vat="3440">Сок премиум «Ягода»</line>
+		<line ref="p3" qty="8" price="2280" amount="18240" vat="3648">Набор сиропов «Сок»</line>
+		<total net="73060.00" vat="14612.00" gross="87672.00"/>
+		<payment day="10" hour="18" purpose="Оплата за ягодные соки"/>
+	</wholesale>
+	<vatPayment amount="2427" account="68.02" kbk="10310301000011000110" output="160532.00" input="158105.00"/>
+	<cheque series="ЧЕ 4005296" amount="25000" day="20" recipientTab="0000000012" recipient="Васильев Святослав Тихонович" basis="Выдача на хозяйственные расходы"/>
+</dataset>
