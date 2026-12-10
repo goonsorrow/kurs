@@ -16,3 +16,6 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# False-positive secret scan on embedded binary layout
+confxml/Отчет.АнализСостоянияНалоговогоУчетаПоНалогуНаПрибыль.Макет.РасчетНалогаНаПрибыль.Макет.mxl

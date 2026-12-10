@@ -1,0 +1,25 @@
+﻿<HTML xmlns:o = "urn:schemas-microsoft-com:office:office"><HEAD>
+<META content="text/html; charset=utf-8" http-equiv=Content-Type></META><LINK rel=stylesheet type=text/css href="v8help://service_book/service_style"></LINK>
+<META name=GENERATOR content="MSHTML 11.00.10570.1001"></META></BASE></HEAD>
+<BODY>
+<H1>Форма "Настройки файла обновления конфигурации"</H1>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>С помощью этой формы&nbsp;можно настроить формирование bat-файла автоматического обновления конфигурации для узлов распределенной информационной базы.<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>Форма предназначена для редактирования константы "Настройка файла обновления конфигурации". Константа используется механизмом автоматического обмена данными.<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT size=2><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">&nbsp;</FONT><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">При обмене данными между узлами распределенной информационной базы данных возможен случай, когда файл обмена содержит информацию об изменении метаданных конфигурации. Для внесения изменений&nbsp;в информационную базу из такого файла можно поступить следующим образом. После чтения из файла закрыть программу, запустить конфигуратор, принять изменения метаданных которые были внесены, вновь загрузить программу и выполнить повторное чтение данных (при первом чтении данных автоматически невозможно применить все изменения для текущей информационной базы, так как файл обмена содержит информацию об изменении метаданных).<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>Для автоматизации такого процесса и существует данная настройка. После проведения обмена данными может быть создан bat-файл исполняющий следующие действия:<o:p></o:p></FONT></FONT></P>
+<BLOCKQUOTE style="MARGIN-RIGHT: 0px" dir=ltr>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>1. Завершение работы всех пользователей с программой (выполняется под логином администратора информационной базы)<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>2. Запуск конфигуратора и применение всех изменений (выполняется под логином администратора информационной базы)<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>3. Разрешение работы пользователям с программой (выполняется под логином администратора информационной базы)<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>4. Запуск программы под пользователем, под которым производился обмен данными<o:p></o:p></FONT></FONT></P></BLOCKQUOTE>
+<P style="MARGIN: auto 0cm"><FONT size=2><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">&nbsp;</FONT><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">Существует 2 варианта настройки такого bat-файла:<o:p></o:p></FONT></FONT></P>
+<BLOCKQUOTE style="MARGIN-RIGHT: 0px" dir=ltr>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>1. Настройка с последующим автоматическим формированием bat-файла<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>2. Настройка с сохранением текста bat-файла<o:p></o:p></FONT></FONT></P></BLOCKQUOTE>
+<P style="MARGIN: auto 0cm"><FONT size=2><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">&nbsp;</FONT><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">При настройке bat-файла, текст которого будет сгенерирован автоматически при работе программы имеются следующие настройки:<o:p></o:p></FONT></FONT></P>
+<BLOCKQUOTE style="MARGIN-RIGHT: 0px" dir=ltr>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>1. Администратор информационной базы данных - логин администратора информационной базы данных<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT face="Tahoma ￏ￮￫￦￨￭￻￩"><FONT size=2>2. Имя файла для записи ошибок - файл, в который будут записываться все ошибки и сообщения при изменении конфигурации информационной базы<o:p></o:p></FONT></FONT></P></BLOCKQUOTE>
+<P style="MARGIN: auto 0cm"><FONT size=2><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">&nbsp;</FONT><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">При настройке с сохранением текста bat-файла необходимо указать полный текст bat-файл, который должен создаваться для обновления конфигурации.<o:p></o:p></FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT size=2><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">&nbsp;</FONT><FONT face="Tahoma ￏ￮￫￦￨￭￻￩">После выполнения настройки имеется возможность посмотреть сам bat-файл, который будет создаваться при применении изменений к конфигурации.</FONT></FONT></P>
+<P style="MARGIN: auto 0cm"><FONT size=2>Выполнить действия по автоматическому изменении конфигурации можно в форме "Выполнение обмена данными" при нажатии на кнопку "Применить изменения конфигурации"</FONT></P></BODY></HTML>
